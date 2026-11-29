@@ -397,8 +397,23 @@ def questao_em_imagem(q, codigo, paginas_pdf, letras):
                 for c in partes:
                     del grupos[(pag, c)]
                 grupos[(pag, 'F')] = juntos
+    # rodapé da página ("4 Cursos técnicos ... Edital nº ...") que grudou na questão não vira recorte
+    rodape = re.compile(r'(Edital n|Processo seletivo para ingresso|Instituto Federal de Educa|Cursos t[ée]cnicos)', re.I)
+    for chave in [k for k in grupos if k[1] == 'F']:
+        if all(rodape.search(i.get('texto') or '') for i in grupos[chave]):
+            del grupos[chave]
+
+    # ordem de leitura: na mesma página, faixa inteira de cima, depois coluna esquerda, direita e faixa de baixo
+    def ordem(kv):
+        (pag, col), its = kv
+        topo = min(i['top'] for i in its)
+        colunas = [min(i['top'] for i in g) for (p, c), g in grupos.items() if p == pag and c != 'F']
+        if col == 'F':
+            return (pag, 0 if not colunas or topo < min(colunas) else 3, topo)
+        return (pag, 1 if col == 'L' else 2, topo)
+
     imagens = []
-    for (pag, col), its in sorted(grupos.items(), key=lambda kv: (kv[0][0], min(i['top'] for i in kv[1]))):
+    for (pag, col), its in sorted(grupos.items(), key=ordem):
         pagina = paginas_pdf[pag]
         vao = its[0].get('vao') or pagina.width / 2
         x0 = 20 if col in 'LF' else vao - 4

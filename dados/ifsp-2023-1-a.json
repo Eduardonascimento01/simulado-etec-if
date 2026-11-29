@@ -286,24 +286,30 @@
   {
    "numero": 16,
    "apoio": null,
-   "enunciado": "Um estudante interessado em voos deseja imprimir em 3D o modelo de uma asa delta. Para iniciar seus estudos e a modelagem da impressão, desenhou um triângulo isósceles ABC , com AC = BC .\n\nA partir dos ângulos e , o estudante de senhou, respectivamente, as bissetrizes AP e BP, conforme figura a seguir.\n\nFonte: IFSP, 2021.\n\nSabendo-se que a medida do ângulo vale 140°, a medida do ângulo vale:\n\n10°",
+   "enunciado": "",
    "alternativas": {
-    "A": "20°",
-    "B": "30°",
-    "C": "40°",
+    "A": "",
+    "B": "",
+    "C": "",
     "D": ""
    },
    "figuras": [
     {
-     "arquivo": "ifsp-2023-1-a-q16-07-0648.png",
-     "largura": 281,
-     "altura": 130
+     "arquivo": "ifsp-2023-1-a-q16-inteira-07m0.png",
+     "largura": 273,
+     "altura": 265
+    },
+    {
+     "arquivo": "ifsp-2023-1-a-q16-inteira-07m1.png",
+     "largura": 274,
+     "altura": 107
     }
    ],
    "paginas": [
     7
    ],
-   "resposta": "B"
+   "resposta": "B",
+   "modo": "imagem"
   },
   {
    "numero": 17,
@@ -370,18 +376,25 @@
   {
    "numero": 20,
    "apoio": null,
-   "enunciado": "Em uma aula multidisciplinar de Geografia, Sociologia e Matemática, foram apresentados os seguintes dados aos estudantes:\n\n- 8 bilhões de pessoas vivem hoje no planeta. - Pouco mais de 215 milhões de pessoas vivem no Brasil.\n\n- 828 milhões de pessoas passavam fome no mundo em 2021.\n\n- 33,1 milhões de brasileiros estão passando fome. Fontes: ONU, Disponível em: https://news.un.org/ pt/story/2022/11/1805342 e https://news.un.org/pt/ story/2022/07/1794722 Acesso em: 22 nov. 2022. IBGE, Disponível em: https://www.ibge.gov.br/. Acesso em: 22 nov. 2022. Olhe para a fome, Disponível em: https://olheparaafome. com.br/ Acesso em: 22 nov. 2022. De acordo com o texto, os números que represen tam a quantidade de pessoas que vivem no planeta, que vivem no Brasil e de brasileiros que estão pas sando fome, respectivamente:",
+   "enunciado": "",
    "alternativas": {
-    "A": "8.109; 215.106; 33,1.107",
-    "B": "800.106; 215.106; 3,31.106",
-    "C": "8.109; 2,15.108; 3,31.107",
-    "D": "80.108; 215.109; 33,1.109"
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "ifsp-2023-1-a-q20-inteira-09l.png",
+     "largura": 272,
+     "altura": 363
+    }
+   ],
    "paginas": [
     9
    ],
-   "resposta": "C"
+   "resposta": "C",
+   "modo": "imagem"
   },
   {
    "numero": 21,
@@ -491,18 +504,25 @@
   {
    "numero": 26,
    "apoio": null,
-   "enunciado": "Um professor de ciências elaborou uma ex periência sobre difração de ondas para sua turma. Nesse experimento, explicou que seria possível medir a espessura de um fio de cabelo e que a uni dade de medida utilizada seria o micrômetro ( m). Para demonstrar o experimento, o professor mediu 𝜇 de três formas distintas um mesmo fio de cabelo. Os valores encontrados foram: 45,2 m, 48,5 m, 53,9 m.\n\n𝜇 𝜇 𝜇 10-6 Sabendo-se que 1 m equivale a m, pode-se afirmar que a média aritmética dessas três medidas 𝜇 equivale a:\n\n.\n\n49,2 10-2 m",
+   "enunciado": "",
    "alternativas": {
-    "A": ". 1,476 10-4 m",
-    "B": ". 4,92 10-5 m",
-    "C": ". 147,6 10-6 m",
+    "A": "",
+    "B": "",
+    "C": "",
     "D": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "ifsp-2023-1-a-q26-inteira-11l.png",
+     "largura": 272,
+     "altura": 253
+    }
+   ],
    "paginas": [
     11
    ],
-   "resposta": "C"
+   "resposta": "C",
+   "modo": "imagem"
   },
   {
    "numero": 27,
@@ -539,24 +559,25 @@
   {
    "numero": 29,
    "apoio": null,
-   "enunciado": "O cálculo da área de regiões irregulares pode ser realizado por meio da composição e decomposição de áreas de regiões regulares. A habilidade de utilizar expressões algébricas para calcular áreas, ainda que irregulares, pode ser muito útil em situações cotidianas. Um exemplo é o controle de desperdício de matéria-prima em processos produtivos que envolvem cortes circu lares em regiões planas.\n\nNa figura a seguir, as regiões sombreadas represen tam três cortes em uma placa (retângulo ABCD) e a região listrada, o material que será descartado da placa, após os cortes.\n\nFonte: IFSP, 2021. Lembre-se: Área de um círculo = π r2 Sabendo que, nesse caso, a razão entre o compri mento x e a largura y da placa retangular é igual a 5, a área da região listrada, denotada por AL , é: 3 .",
+   "enunciado": "",
    "alternativas": {
-    "A": "**A )** AL = x2 ( 30-7π ) 18 .",
-    "B": "AL = x2 ( 30-7π ) 50 .",
-    "C": "AL = x2 ( 21π ) 50 .",
-    "D": "AL = x2 ( 15-14π ) 50"
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": ""
    },
    "figuras": [
     {
-     "arquivo": "ifsp-2023-1-a-q29-11-0249.png",
-     "largura": 198,
-     "altura": 149
+     "arquivo": "ifsp-2023-1-a-q29-inteira-11r.png",
+     "largura": 291,
+     "altura": 651
     }
    ],
    "paginas": [
     11
    ],
-   "resposta": "B"
+   "resposta": "B",
+   "modo": "imagem"
   },
   {
    "numero": 30,

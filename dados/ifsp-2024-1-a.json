@@ -7,18 +7,25 @@
   {
    "numero": 1,
    "apoio": null,
-   "enunciado": "Leia os textos e responda ao que se pede. Texto 1 **Temporal devastador no Litoral Norte de SP completa um mês** […] A tragédia que devastou o **Litoral Norte de São Paulo** completa exatamente um mês neste domingo (19). Durante a madrugada do dia 19 de fevereiro, deslizamentos de terra provocados por um temporal histórico causaram mortes e destruição na região.\n\nDisponível em: https://g1.globo.com/sp/vale-do-paraibaregiao/noticia/2023/03/19/temporal-devastador-no-litoralnorte-de-sp-completa-um-mes-confira-um-resumo-datragedia.ghtml. Acesso em: 30 jul. 2023. Texto 2 São Sebastião, no litoral paulista, teve a maior área [de Mata Atlântica] devastada no estado de São Paulo. Em fevereiro, a região foi atingida por um grande volume de chuva, que provocou deslizamento de áreas de floresta; 64 pessoas morreram. Disponível em: https://g1.globo.com/jornal-nacional/ noticia/2023/07/28/destruicao-da-mata-atlantica-tem-quedasurpreendente-nos-primeiros-5-meses-de-2023.ghtml. Acesso em: 30 jul. 2023. Com base na leitura de ambos os textos, assinale a alternativa em que a palavra ou expressão é menos neutra.",
+   "enunciado": "",
    "alternativas": {
-    "A": "tragédia (texto 1). deslizamentos (texto 1).",
+    "A": "",
     "B": "",
-    "C": "atingida (texto 2).",
-    "D": "grande volume de chuva (texto 2)."
+    "C": "",
+    "D": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "ifsp-2024-1-a-q01-inteira-02l.png",
+     "largura": 294,
+     "altura": 497
+    }
+   ],
    "paginas": [
     2
    ],
-   "resposta": "A"
+   "resposta": "A",
+   "modo": "imagem"
   },
   {
    "numero": 2,
@@ -268,19 +275,31 @@
   {
    "numero": 16,
    "apoio": null,
-   "enunciado": "Fahrenheit é uma escala de temperatura proposta por Daniel Gabriel Fahrenheit em 1724 e que é muito utilizada por países que fo ram colonizados pelos britânicos. Sua unidade é o grau Fahrenheit (símbolo: °F). Nesta escala, o ponto de fusão da água é de 32°F e o ponto de ebulição é de 212°F. Para converter graus Celsius em graus Fahrenheit, usa-se a fórmula 8 Processo seletivo para ingresso nos cursos técnicos - Edital nº 449/2023 5 C = ( F - 32) onde **F** é a temperatura em graus 9 Fahrenheit e **C** é a temperatura em graus Celsius.\n\nNos Estados Unidos, uma determinada empresa importa carne brasileira e exige a temperatura de 29,3ºF durante o seu processo de logística.\n\nA temperatura em graus Celsius (°C) exigida por essa empresa é:",
+   "enunciado": "",
    "alternativas": {
-    "A": "12,72°C",
-    "B": "– 0,3°C",
-    "C": "– 1,5°C",
-    "D": "– 13,5°C"
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "ifsp-2024-1-a-q16-inteira-08r.png",
+     "largura": 269,
+     "altura": 126
+    },
+    {
+     "arquivo": "ifsp-2024-1-a-q16-inteira-09l.png",
+     "largura": 272,
+     "altura": 176
+    }
+   ],
    "paginas": [
     8,
     9
    ],
-   "resposta": "C"
+   "resposta": "C",
+   "modo": "imagem"
   },
   {
    "numero": 17,
@@ -307,34 +326,53 @@
   {
    "numero": 18,
    "apoio": null,
-   "enunciado": "Os destroços do navio Titanic estão acerca de 2²⁹⁷⁴ 250 metros de profundidade no fundo do Oceano Atlântico. Titan, um submarino que fazia uma excursão aos destroços do Titanic recentemente implodiu, devido à alta pressão no fundo do oceano. Supondo que o submarino Titan tenha começado a ter sérios problemas quando estava na metade da profundidade, responda: qual a distância da superfície em que Titan começou a ter esses problemas?",
+   "enunciado": "",
    "alternativas": {
-    "A": "1¹⁴⁸⁷ 125",
-    "B": "2¹⁴⁸⁷ 125",
-    "C": "1²⁹⁷⁴ 250",
-    "D": "2²⁷²⁴ 250"
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "ifsp-2024-1-a-q18-inteira-09l.png",
+     "largura": 272,
+     "altura": 147
+    },
+    {
+     "arquivo": "ifsp-2024-1-a-q18-inteira-09r.png",
+     "largura": 291,
+     "altura": 87
+    }
+   ],
    "paginas": [
     9
    ],
-   "resposta": "D"
+   "resposta": "D",
+   "modo": "imagem"
   },
   {
    "numero": 19,
    "apoio": null,
-   "enunciado": "A potência de Dez é um recurso matemático utilizado para representar de forma simplificada quantidades muito grandes ou muito pequenas por meio da multiplicação de um algarismo significa tivo pela base dez elevada a um expoente positivo ou negativo. Essa maneira de expressar quantidades é denominada notação científica. Com base nessa informação, identifique qual das potências representa de forma simplificada a expressão 50000x35000 0,0007",
+   "enunciado": "",
    "alternativas": {
-    "A": "2,5 x 1017",
-    "B": "2,5 x 1012",
-    "C": "2,5 x 1011",
-    "D": "2,5 x 10⁴"
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "ifsp-2024-1-a-q19-inteira-09r.png",
+     "largura": 291,
+     "altura": 253
+    }
+   ],
    "paginas": [
     9
    ],
-   "resposta": "B"
+   "resposta": "B",
+   "modo": "imagem"
   },
   {
    "numero": 20,
@@ -386,24 +424,14 @@
    },
    "figuras": [
     {
-     "arquivo": "ifsp-2024-1-a-q22-inteira-10l.png",
-     "largura": 286,
-     "altura": 30
+     "arquivo": "ifsp-2024-1-a-q22-inteira-10m0.png",
+     "largura": 545,
+     "altura": 560
     },
     {
-     "arquivo": "ifsp-2024-1-a-q22-inteira-10f.png",
-     "largura": 555,
-     "altura": 576
-    },
-    {
-     "arquivo": "ifsp-2024-1-a-q22-inteira-10r.png",
-     "largura": 277,
-     "altura": 22
-    },
-    {
-     "arquivo": "ifsp-2024-1-a-q22-inteira-11f.png",
-     "largura": 555,
-     "altura": 758
+     "arquivo": "ifsp-2024-1-a-q22-inteira-11m1.png",
+     "largura": 545,
+     "altura": 765
     }
    ],
    "paginas": [
@@ -416,24 +444,25 @@
   {
    "numero": 23,
    "apoio": null,
-   "enunciado": "Carlinhos ganhou de sua mãe R$100,00. Ao invés de guardar o dinheiro, ele decidiu comprar um saquinho de figurinhas da Copa do Mundo por dia até acabar o dinheiro. Cada saquinho custa R$4,00. A tabela a seguir mostra a quantidade de pacotes comprada(p) e a quantia de dinheiro(D) que Carlinhos possui após a compra do pacote de figurinhas.\n\nAssinale a alternativa que apresenta a expressão correta da relação existente entre D e a quantidades de pacotes de figurinhas e quantos pacotes ele precisou comprar para ter D=R$40,00.",
+   "enunciado": "",
    "alternativas": {
-    "A": "D=100-p, 60 pacotes",
-    "B": "D=100-2p, 30 pacotes D=100-3p, 20 pacotes",
+    "A": "",
+    "B": "",
     "C": "",
-    "D": "**D )** D=100-4p, 15 pacotes"
+    "D": ""
    },
    "figuras": [
     {
-     "arquivo": "ifsp-2024-1-a-q23-12-0175.png",
-     "largura": 157,
-     "altura": 107
+     "arquivo": "ifsp-2024-1-a-q23-inteira-12l.png",
+     "largura": 294,
+     "altura": 364
     }
    ],
    "paginas": [
     12
    ],
-   "resposta": "D"
+   "resposta": "D",
+   "modo": "imagem"
   },
   {
    "numero": 24,
@@ -482,18 +511,25 @@
   {
    "numero": 26,
    "apoio": null,
-   "enunciado": "Uma promoção de um mercado define que a cada 50 reais em compras, o cliente recebe 1 cupom para participar de um sorteio de um vale-compras de 500 reais. Os cupons são recebidos na hora do pagamento da compra no caixa e os valores que não foram convertidos em cupons não são cumulativos. Sendo x o valor da compra do cliente e y o número de cupons que o cliente recebe, qual a função que mostra a relação entre as variáveis x e y e que cal cula a quantia de cupons a ser recebido pelo cliente a cada compra?",
+   "enunciado": "",
    "alternativas": {
-    "A": "y(x) = 50 x",
-    "B": "y(x) = 50 + x",
-    "C": "y(x) = 50 - x x",
-    "D": "y(x) = 50"
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "ifsp-2024-1-a-q26-inteira-12r.png",
+     "largura": 269,
+     "altura": 234
+    }
+   ],
    "paginas": [
     12
    ],
-   "resposta": "D"
+   "resposta": "D",
+   "modo": "imagem"
   },
   {
    "numero": 27,
@@ -507,29 +543,14 @@
    },
    "figuras": [
     {
-     "arquivo": "ifsp-2024-1-a-q27-inteira-12r.png",
-     "largura": 269,
-     "altura": 168
+     "arquivo": "ifsp-2024-1-a-q27-inteira-12m0.png",
+     "largura": 277,
+     "altura": 155
     },
     {
-     "arquivo": "ifsp-2024-1-a-q27-inteira-12f.png",
-     "largura": 555,
-     "altura": 22
-    },
-    {
-     "arquivo": "ifsp-2024-1-a-q27-inteira-13f.png",
-     "largura": 555,
-     "altura": 743
-    },
-    {
-     "arquivo": "ifsp-2024-1-a-q27-inteira-13l.png",
-     "largura": 334,
-     "altura": 564
-    },
-    {
-     "arquivo": "ifsp-2024-1-a-q27-inteira-14f.png",
-     "largura": 555,
-     "altura": 24
+     "arquivo": "ifsp-2024-1-a-q27-inteira-13m1.png",
+     "largura": 547,
+     "altura": 757
     }
    ],
    "paginas": [
@@ -543,24 +564,30 @@
   {
    "numero": 28,
    "apoio": null,
-   "enunciado": "cídio o feminicídio. Feminicídio é o homicídio cometido contra mulheres que é motivado por violência doméstica ou discriminação de gênero. Em março/2023 foram divulgados números do Monitor da Violência, do portal G1, em parceria com o Núcleo de Estudos da Violência da USP (NEV-USP) e o Fórum Brasileiro de Segurança Pública (FBV). O estudo mostra uma preocupação, já que os casos de assassinatos de mulheres pelo fato de serem mulheres crescem em um cenário no qual os homicídios, como um todo, têm caído. O gráfico abaixo compara entre os anos de 2017 e 2022 o número total de mulheres assassinadas (homicídio doloso) e o número de assassinatos causados por feminicídios:\n\n*3 estados não contabilizavam dados de feminicídio em 2017.\n\nMonitor da Violência/G1. Disponível em: https://g1.globo.com/monitor-da-violencia/noticia/2023/03/08/brasil-bate-recordede-feminicidios-em-2022-com-uma-mulher-morta-a-cada-6-horas.ghtml . Acesso em: 24 jul. 2023 (adaptado). Pode-se concluir que nos últimos quatro anos a maior proporção de feminicídios em relação ao número total de mulheres assassinadas foi de aproximadamente 35,9%, no ano de:",
+   "enunciado": "",
    "alternativas": {
-    "A": "2022",
-    "B": "2021",
-    "C": "2020",
-    "D": "2019"
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": ""
    },
    "figuras": [
     {
-     "arquivo": "ifsp-2024-1-a-q28-14-0181.png",
-     "largura": 350,
-     "altura": 212
+     "arquivo": "ifsp-2024-1-a-q28-inteira-14l.png",
+     "largura": 293,
+     "altura": 491
+    },
+    {
+     "arquivo": "ifsp-2024-1-a-q28-inteira-14f.png",
+     "largura": 555,
+     "altura": 416
     }
    ],
    "paginas": [
     14
    ],
-   "resposta": "A"
+   "resposta": "A",
+   "modo": "imagem"
   },
   {
    "numero": 29,

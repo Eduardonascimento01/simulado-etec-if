@@ -110,19 +110,31 @@
   {
    "numero": 7,
    "apoio": null,
-   "enunciado": "A regência do verbo assistir é feita conforme o sentido que o verbo apresenta. Com base nessa informação, leia a seguir o fragmento de uma reportagem para responder à questão.\n\nUma pessoa claustrofóbica não necessariamente precisa estar em um lugar apertado para se sentir nervosa. Basta ela se imaginar nesse tipo de situação para começar a se sentir mal — e ler uma notícia, **assistir** a uma cena de um filme ou, segundo Siqueira, em alguns casos 4 Cursos técnicos concomitantes/subsequentes e integrados ao Ensino Médio – Edital nº 088/2024 mais graves, simplesmente ouvir uma história, podem causar isso. Os sintomas incluem falta de ar, hiperventilação, tontura, desmaios, taquicardia, sudorese.\n\nSUBMARINO desaparecido: por que algumas pessoas sentem claustrofobia e ansiedade ao ler notícias sobre o caso? O Globo. 22 de jun. 2023. Disponível em: https:// oglobo.globo.com/saude/noticia/2023/06/submarinodesaparecido-por-que-algumas-pessoas-sentemclaustrofobia-e-ansiedade-ao-ler-noticias-sobre-o-caso.\n\nghtml. Acesso em: 07 de jul. 2023.\n\nConsiderando a norma-padrão da língua portuguesa em relação às regras de regência, assinale a alternativa em que o verbo “assistir” apresenta o mesmo sentido do verbo destacado no texto da questão.\n\nO enfermeiro assistiu a paciente.",
+   "enunciado": "",
    "alternativas": {
-    "A": "A gerente assistiu a funcionária nova.",
+    "A": "",
     "B": "",
-    "C": "A mulher assistiu a todos os jogos de seu time. O menino assistiu a senhora que atravessava",
-    "D": "a rua."
+    "C": "",
+    "D": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "ifsp-2025-1-b-q07-inteira-04r.png",
+     "largura": 275,
+     "altura": 170
+    },
+    {
+     "arquivo": "ifsp-2025-1-b-q07-inteira-05l.png",
+     "largura": 282,
+     "altura": 309
+    }
+   ],
    "paginas": [
     4,
     5
    ],
-   "resposta": "C"
+   "resposta": "C",
+   "modo": "imagem"
   },
   {
    "numero": 8,
@@ -221,18 +233,25 @@
   {
    "numero": 13,
    "apoio": null,
-   "enunciado": "Considerando que o Novo Acordo Ortográfico determinou o emprego do hífen em palavras compostas, qual sequência de palavras hifenizadas está totalmente correta?",
+   "enunciado": "",
    "alternativas": {
-    "A": "Contra-regra / antissemita / microondas.",
-    "B": "Autoaprendizagem / pré-história / micro-ondas.",
-    "C": "Auto-aprendizagem / mini-saia / portarretrato. Semi-histórico / semi-novo / semi-final.",
+    "A": "",
+    "B": "",
+    "C": "",
     "D": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "ifsp-2025-1-b-q13-inteira-08l.png",
+     "largura": 288,
+     "altura": 127
+    }
+   ],
    "paginas": [
     8
    ],
-   "resposta": "B"
+   "resposta": "B",
+   "modo": "imagem"
   },
   {
    "numero": 14,
@@ -269,25 +288,31 @@
   {
    "numero": 16,
    "apoio": null,
-   "enunciado": "O dominó é um jogo tradicionalmente formado por 28 peças com formatos retangulares. Cada peça é constituída por duas seções de formatos quadrangulares, nos quais os pontos são marcados por pequenos círculos. Cada formato quadrangular comporta de 0 a 6 círculos.\n\nAo pegar quatro peças do jogo, um estudante percebeu uma regularidade entre os pontos das quatro peças de dominó. A imagem seguinte apresenta as quatro peças, na ordem em que o estudante identificou a regularidade:\n\nSe o estudante quiser manter a regularidade, para a quinta peça, ele deverá escolher:\n\nqualquer peça em que a soma dos pontos",
+   "enunciado": "",
    "alternativas": {
-    "A": "seja 9. qualquer peça em que a soma dos pontos",
-    "B": "seja um número par. 8 Cursos técnicos concomitantes/subsequentes e integrados ao Ensino Médio – Edital nº 088/2024",
-    "C": "uma peça em que a soma dos pontos seja 11.",
-    "D": "uma peça em que a soma dos pontos seja 12."
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": ""
    },
    "figuras": [
     {
-     "arquivo": "ifsp-2025-1-b-q16-08-0616.png",
-     "largura": 169,
-     "altura": 76
+     "arquivo": "ifsp-2025-1-b-q16-inteira-08r.png",
+     "largura": 275,
+     "altura": 366
+    },
+    {
+     "arquivo": "ifsp-2025-1-b-q16-inteira-09l.png",
+     "largura": 282,
+     "altura": 38
     }
    ],
    "paginas": [
     8,
     9
    ],
-   "resposta": "D"
+   "resposta": "D",
+   "modo": "imagem"
   },
   {
    "numero": 17,
@@ -308,24 +333,25 @@
   {
    "numero": 18,
    "apoio": null,
-   "enunciado": "Em um terreno com a forma de um trapézio retângulo, um empreiteiro deseja construir um galpão cuja planta baixa tem o formato de um retângulo. A figura a seguir ilustra o projeto e apresenta algumas medidas.\n\nFonte: IFSP, 2023. O empreiteiro decidiu que um terço da área externa (região cinza) ao galpão será pavimentado e o restante será coberto com grama. Deste modo, a área que o gramado ocupará na área externa, em m², é igual a:",
+   "enunciado": "",
    "alternativas": {
-    "A": "300",
-    "B": "150",
-    "C": "100",
+    "A": "",
+    "B": "",
+    "C": "",
     "D": ""
    },
    "figuras": [
     {
-     "arquivo": "ifsp-2025-1-b-q18-09-0436.png",
-     "largura": 163,
-     "altura": 189
+     "arquivo": "ifsp-2025-1-b-q18-inteira-09l.png",
+     "largura": 282,
+     "altura": 450
     }
    ],
    "paginas": [
     9
    ],
-   "resposta": "C"
+   "resposta": "C",
+   "modo": "imagem"
   },
   {
    "numero": 19,
@@ -346,35 +372,54 @@
   {
    "numero": 20,
    "apoio": null,
-   "enunciado": "Leia o texto a seguir sobre as distâncias entre a Terra e Marte.\n\n“ (...) Marte é o segundo planeta mais próximo do nosso, depois de Vênus. Marte está localizado a 220 milhões de quilômetros do Sol (a Terra está a 150 milhões de quilômetros). O cálculo, portanto, parece simples: a distância entre a Terra e Marte é de 70 milhões de quilômetros. Mas, na realidade, os dois planetas estão em movimento ao redor do Sol, e em órbitas que não são circulares, mas elípticas. Teoricamente, a aproximação máxima que pode existir entre o Planeta Vermelho e a Terra é de 54,6 milhões de quilômetros (...)”\n\nFonte: https://socientifica.com.br/viagem-a-marte-quantotempo-leva-para-chegar-la . (modificado). Acesso em: 21 jul. 2023. Imagine que fosse possível viajar da Terra até Marte aproveitando que os planetas estejam na situação de aproximação máxima. Calcule, em notação científica, o total de quilômetros percorridos em uma viagem de ida e volta, de acordo com o fragmento de texto acima.",
+   "enunciado": "",
    "alternativas": {
-    "A": "7,000 x 107",
-    "B": "5,460 x 107",
-    "C": "1,400 x 108",
-    "D": "1,092 x 108"
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "ifsp-2025-1-b-q20-inteira-09r.png",
+     "largura": 281,
+     "altura": 408
+    }
+   ],
    "paginas": [
     9
    ],
-   "resposta": "D"
+   "resposta": "D",
+   "modo": "imagem"
   },
   {
    "numero": 21,
    "apoio": null,
-   "enunciado": "Ao saltar de um avião, um Paraquedista aterrissou exatamente na metade do percurso entre uma árvore representada pelo ponto A (2, 3) e um rochedo representado pelo ponto B (4, -5). Utilizando os conhecimentos de geometria analítica, calcule o ponto médio M (Xm, Ym) onde o Paraquedista aterrissou.\n\nM (3, -1)",
+   "enunciado": "",
    "alternativas": {
-    "A": "M (3, 4)",
-    "B": "M (5, -1)",
-    "C": "M (3, -4)",
-    "D": "As Tranças Nagô (Figura 1) são um tipo de trança africana feita rente ao couro cabeludo. Nagô era o"
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "ifsp-2025-1-b-q21-inteira-09r.png",
+     "largura": 281,
+     "altura": 169
+    },
+    {
+     "arquivo": "ifsp-2025-1-b-q21-inteira-10f.png",
+     "largura": 555,
+     "altura": 24
+    }
+   ],
    "paginas": [
     9,
     10
    ],
-   "resposta": "A"
+   "resposta": "A",
+   "modo": "imagem"
   },
   {
    "numero": 22,
@@ -470,46 +515,53 @@
   {
    "numero": 27,
    "apoio": null,
-   "enunciado": "Um professor realizou uma pesquisa em uma turma composta por 40 alunos, perguntando a quantidade de livros que cada um leu no ano anterior. O quadro a seguir mostra o resultado desta pesquisa:\n\nSendo Y e Z, respectivamente, a mediana e a moda da quantidade de livros lidos no ano anterior pelos alunos desta turma, tem-se que Y+Z é igual a:",
+   "enunciado": "",
    "alternativas": {
-    "A": "7,0",
-    "B": "7,5",
+    "A": "",
+    "B": "",
     "C": "",
-    "D": "10,5"
+    "D": ""
    },
    "figuras": [
     {
-     "arquivo": "ifsp-2025-1-b-q27-12-0130.png",
-     "largura": 249,
-     "altura": 134
+     "arquivo": "ifsp-2025-1-b-q27-inteira-12l.png",
+     "largura": 288,
+     "altura": 339
     }
    ],
    "paginas": [
     12
    ],
-   "resposta": "B"
+   "resposta": "B",
+   "modo": "imagem"
   },
   {
    "numero": 28,
    "apoio": null,
-   "enunciado": "Observe o fluxograma abaixo. Siga os pas sos indicados e encontre uma expressão para Tn. Fonte: IFSP, 2023. Se n assumir os valores 1, 2, 3, 4, ... na expressão encontrada para Tn, obtém-se uma sequência de números (T₁, T₂, T₃, T₄, ...). Qual das alternativas a seguir apresenta 3 termos consecutivos dessa sequência?",
+   "enunciado": "",
    "alternativas": {
-    "A": "3, 9, 27 2 2 2",
-    "B": "9, 18, 27 2 2 2",
-    "C": "27, 57, 99 2 2 2",
-    "D": "9, 57, 153 2 2 2"
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": ""
    },
    "figuras": [
     {
-     "arquivo": "ifsp-2025-1-b-q28-12-0436.png",
-     "largura": 197,
-     "altura": 223
+     "arquivo": "ifsp-2025-1-b-q28-inteira-12l.png",
+     "largura": 288,
+     "altura": 399
+    },
+    {
+     "arquivo": "ifsp-2025-1-b-q28-inteira-12r.png",
+     "largura": 275,
+     "altura": 92
     }
    ],
    "paginas": [
     12
    ],
-   "resposta": "C"
+   "resposta": "C",
+   "modo": "imagem"
   },
   {
    "numero": 29,

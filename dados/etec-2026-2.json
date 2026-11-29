@@ -328,14 +328,14 @@
    },
    "figuras": [
     {
-     "arquivo": "etec-2026-2-q13-inteira-07r.png",
-     "largura": 254,
-     "altura": 165
-    },
-    {
      "arquivo": "etec-2026-2-q13-inteira-07l.png",
      "largura": 295,
      "altura": 154
+    },
+    {
+     "arquivo": "etec-2026-2-q13-inteira-07r.png",
+     "largura": 254,
+     "altura": 165
     },
     {
      "arquivo": "etec-2026-2-q13-inteira-07f.png",
@@ -599,7 +599,7 @@
   {
    "numero": 27,
    "apoio": null,
-   "enunciado": "A eritropoietina (EPO), produzida principalmente pelos rins, é um hormônio que induz naturalmente a produção de glóbulos vermelhos, responsáveis pelo transporte de oxigênio para os tecidos e os órgãos.\n\nExiste uma forma sintética de EPO para tratar anemias, por exemplo. Mas também há o uso indevido de EPO para melhora do desempenho de um atleta. Seu uso deve ser cuidadosamente monitorado devido ao risco de efeitos colaterais, como aumento da viscosidade sanguínea e trombose.\n\nEstima-se que o mercado de EPO deverá apresentar um crescimento acelerado nos próximos anos, conforme mostrado no gr áfico.\n\n**Crescimento previsto do mercado de EPO em bilhões de dólares americanos (2026)**\n\n2025 2026 2027 2028 2029 2030 <https://tinyurl.com/2w28p4x5> Acesso em: 28.03.2026. Traduzido e adaptado.\n\nAssinale a alternativa que contém o valor médio do tamanho do mercado de EPO durante o período de 2025 a 2030, em bilhões de dólares americanos.",
+   "enunciado": "",
    "alternativas": {
     "A": "",
     "B": "",
@@ -609,15 +609,21 @@
    },
    "figuras": [
     {
-     "arquivo": "etec-2026-2-q27-13-0156.png",
-     "largura": 198,
-     "altura": 135
+     "arquivo": "etec-2026-2-q27-inteira-13l.png",
+     "largura": 266,
+     "altura": 375
+    },
+    {
+     "arquivo": "etec-2026-2-q27-inteira-13f.png",
+     "largura": 541,
+     "altura": 270
     }
    ],
    "paginas": [
     13
    ],
    "resposta": "D",
+   "modo": "imagem",
    "competencia": "C1"
   },
   {

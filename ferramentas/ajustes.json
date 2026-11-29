@@ -2,7 +2,8 @@
  "_comentario": "Ajustes por questão. \"imagem\" = mostra a questão recortada do caderno (fórmulas, tabelas). \"figuras-da-N\" = usa também as figuras da questão N (gráfico que vale para duas). Formato: {\"codigo\": {\"numero\": \"regra\"}} \"recorte:pag,x0,topo,x1,base;...\" = recorte manual em pontos do PDF. \"extra:pag,x0,topo,x1,base\" = acrescenta uma figura recortada à mão (a questão continua em texto).",
  "etec-2026-2": {
   "10": "imagem",
-  "13": "imagem"
+  "13": "imagem",
+  "27": "imagem"
  },
  "etec-2026-1": {
   "3": "imagem",
@@ -47,5 +48,88 @@
   "22": "figuras-da-21",
   "36": "imagem",
   "37": "imagem"
+ },
+ "ifsp-2023-1-a": {
+  "16": "recorte:7,25,520,298,785;7,298,25,572,132",
+  "26": "imagem",
+  "20": "imagem",
+  "29": "imagem"
+ },
+ "ifsp-2023-1-b": {
+  "15": "recorte:8,25,636,298,790;8,298,25,572,466",
+  "16": "imagem",
+  "17": "recorte:9,25,285,298,790;9,298,25,572,465",
+  "28": "imagem",
+  "25": "imagem",
+  "27": "imagem",
+  "8": "recorte:5,25,45,298,342;5,298,45,572,342",
+  "9": "recorte:5,25,345,572,790"
+ },
+ "ifsp-2023-2": {
+  "30": "imagem",
+  "13": "imagem",
+  "18": "imagem",
+  "26": "recorte:11,25,722,298,790;11,298,415,572,790;12,25,25,298,568"
+ },
+ "ifsp-2024-1-a": {
+  "1": "imagem",
+  "23": "imagem",
+  "16": "imagem",
+  "18": "imagem",
+  "19": "imagem",
+  "26": "imagem",
+  "28": "imagem",
+  "22": "recorte:10,25,222,570,782;11,25,30,570,795",
+  "27": "recorte:12,295,621,572,776;13,25,25,572,782"
+ },
+ "ifsp-2024-1-b": {
+  "27": "imagem",
+  "29": "imagem",
+  "30": "imagem",
+  "1": "imagem",
+  "2": "imagem",
+  "10": "imagem",
+  "22": "imagem",
+  "25": "imagem",
+  "28": "imagem"
+ },
+ "ifsp-2024-2": {
+  "3": "imagem",
+  "25": "imagem",
+  "30": "imagem"
+ },
+ "ifsp-2025-1-a": {
+  "16": "imagem",
+  "17": "imagem",
+  "19": "imagem",
+  "21": "imagem",
+  "23": "imagem",
+  "9": "imagem",
+  "13": "imagem",
+  "26": "imagem",
+  "30": "imagem"
+ },
+ "ifsp-2025-1-b": {
+  "7": "imagem",
+  "13": "imagem",
+  "18": "imagem",
+  "27": "imagem",
+  "16": "imagem",
+  "20": "imagem",
+  "21": "imagem",
+  "28": "imagem"
+ },
+ "ifsp-2025-2": {
+  "21": "imagem",
+  "26": "imagem",
+  "3": "imagem",
+  "10": "imagem",
+  "16": "imagem",
+  "17": "imagem",
+  "29": "imagem"
+ },
+ "ifsp-2027-1": {
+  "19": "imagem",
+  "23": "imagem"
  }
 }

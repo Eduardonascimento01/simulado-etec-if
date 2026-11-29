@@ -367,19 +367,26 @@
   {
    "numero": 19,
    "apoio": null,
-   "enunciado": "Uma fração que corresponde ao valor da expressão (0,333…)² + 0,52222… é:",
+   "enunciado": "",
    "alternativas": {
     "A": "",
     "B": "",
     "C": "",
-    "D": "99 143",
+    "D": "",
     "E": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "ifsp-2027-1-q19-inteira-08r.png",
+     "largura": 281,
+     "altura": 225
+    }
+   ],
    "paginas": [
     8
    ],
    "resposta": "A",
+   "modo": "imagem",
    "disciplina": "Matemática"
   },
   {
@@ -451,19 +458,26 @@
   {
    "numero": 23,
    "apoio": null,
-   "enunciado": "a² − b² O valor numérico da expressão quana² + 2 ab + b² do a = 45 e b = 55 é:",
+   "enunciado": "",
    "alternativas": {
-    "A": "− 10",
-    "B": "−0,1",
+    "A": "",
+    "B": "",
     "C": "",
-    "D": "0,1",
+    "D": "",
     "E": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "ifsp-2027-1-q23-inteira-09r.png",
+     "largura": 281,
+     "altura": 155
+    }
+   ],
    "paginas": [
     9
    ],
    "resposta": "B",
+   "modo": "imagem",
    "disciplina": "Matemática"
   },
   {

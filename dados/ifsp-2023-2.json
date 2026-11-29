@@ -233,18 +233,30 @@
   {
    "numero": 13,
    "apoio": null,
-   "enunciado": "petidas sem sequer as pessoas perceberem aquilo que significam. Leia, abaixo, os ditados populares e os __exemplos que os acompanham.__\n\nI. “Nem tudo que reluz é ouro” João __________ leal, mas é um traidor.\n\nII. “Água mole em pedra dura Persistente que __________, Luísa passou no vestibular.\n\ntanto bate até que fura”\n\nIII. “Quando a esmola é demais Joana me deu um ótimo presente de aniversário. Se a conheço bem, até santo desconfia” ela __________ interessada em favores.\n\nIV. “Há males que vêm para bem” Depois do acidente grave, o motorista __________ mais responsável. V. “A pressa é a inimiga da Rita começou a prova há mais de duas horas e __________ na sala. perfeição”\n\nA alternativa que apresenta a ordem correta dos verbos de ligação a serem preenchidos na segunda coluna acima é",
+   "enunciado": "",
    "alternativas": {
-    "A": "É — está — permanece — parece — ficou.",
-    "B": "Parece — é — ficou — permanece — está.",
-    "C": "Parece — é — está — ficou — permanece.",
-    "D": "É — está — ficou — parece — permanece."
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "ifsp-2023-2-q13-inteira-07l.png",
+     "largura": 288,
+     "altura": 342
+    },
+    {
+     "arquivo": "ifsp-2023-2-q13-inteira-07f.png",
+     "largura": 555,
+     "altura": 267
+    }
+   ],
    "paginas": [
     7
    ],
-   "resposta": "C"
+   "resposta": "C",
+   "modo": "imagem"
   },
   {
    "numero": 14,
@@ -325,18 +337,25 @@
   {
    "numero": 18,
    "apoio": null,
-   "enunciado": "Assinale com verdadeiro ou falso :\n\n( )\n\n( ) Sendo “ a ” um numero real maior que 0 então √ a < a ( ) onde x > 0",
+   "enunciado": "",
    "alternativas": {
-    "A": "F; V; F.",
-    "B": "V; V; F.",
-    "C": "F; F; V.",
-    "D": "V; F; V. 8 Cursos Técnicos Concomitantes/Subsequentes ao Ensino Médio - Edital nº 261/2023"
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "ifsp-2023-2-q18-inteira-08r.png",
+     "largura": 281,
+     "altura": 169
+    }
+   ],
    "paginas": [
     8
    ],
-   "resposta": "D"
+   "resposta": "D",
+   "modo": "imagem"
   },
   {
    "numero": 19,
@@ -500,14 +519,19 @@
    },
    "figuras": [
     {
-     "arquivo": "ifsp-2023-2-q26-inteira-11f.png",
-     "largura": 555,
-     "altura": 422
+     "arquivo": "ifsp-2023-2-q26-inteira-11m0.png",
+     "largura": 273,
+     "altura": 68
     },
     {
-     "arquivo": "ifsp-2023-2-q26-inteira-12l.png",
-     "largura": 282,
-     "altura": 503
+     "arquivo": "ifsp-2023-2-q26-inteira-11m1.png",
+     "largura": 274,
+     "altura": 375
+    },
+    {
+     "arquivo": "ifsp-2023-2-q26-inteira-12m2.png",
+     "largura": 273,
+     "altura": 543
     }
    ],
    "paginas": [
@@ -574,18 +598,25 @@
   {
    "numero": 30,
    "apoio": null,
-   "enunciado": "Nas Paralimpíadas de Tóquio em 2021, o Brasil terminou na sétima colocação do quadro ge ral de medalhas. Com essa conquista, a delegação brasileira conseguiu igualar a melhor colocação de todos os tempos, alcançada em 2012 em Londres. Em Tóquio, considerando apenas ouros e pratas, o total de medalhas foi de 42. Se, hipoteticamente, a quantidade de ouros fosse o dobro do que a delegação conquistou e a quantidade de medalhas de prata permanecesse a mesma, o Brasil conseguiria a segunda colocação no quadro de medalhas com um total de 64, entre ouros e pratas, e ficaria apenas atrás da China.\n\nCaso essa hipótese se concretizasse, quantas medalhas de ouro seriam necessárias para o Brasil conquistar o segundo lugar no quadro de medalhas?",
+   "enunciado": "",
    "alternativas": {
     "A": "",
     "B": "",
     "C": "",
-    "D": "64 12 Cursos Técnicos Concomitantes/Subsequentes ao Ensino Médio - Edital nº 261/2023"
+    "D": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "ifsp-2023-2-q30-inteira-12r.png",
+     "largura": 281,
+     "altura": 295
+    }
+   ],
    "paginas": [
     12
    ],
-   "resposta": "C"
+   "resposta": "C",
+   "modo": "imagem"
   }
  ],
  "gabarito": "2023-2-concomitante-gabarito.pdf"

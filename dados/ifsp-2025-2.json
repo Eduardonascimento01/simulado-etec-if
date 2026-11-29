@@ -50,18 +50,30 @@
   {
    "numero": 3,
    "apoio": null,
-   "enunciado": "Leia atentamente o texto a seguir e responda à questão:\n\nEm textos expositivos e argumentativos, a utilização de pistas linguísticas, como “em primeiro lugar”, “por outro lado”, “dito de outro modo”\n\ne “por exemplo”, ajuda a organizar as ideias e a hierarquizar as proposições. Essas expressões indicam a ordem de apresentação dos argumentos, contraposições, reformulações e exemplificações, facilitando a compreensão e síntese do conteúdo pelo leitor.\n\nConsidere o seguinte parágrafo:\n\n“A prática regular de atividades físicas traz inúmeros benefícios à saúde. Em primeiro lugar, ela ajuda a manter o peso corporal adequado, prevenindo a obesidade. Em segundo lugar, melhora a saúde cardiovascular, reduzindo o risco de doenças cardíacas. Por outro lado, é importante lembrar que exercícios físicos devem ser realizados com moderação e sob orientação profissional, para evitar lesões. Dito de outro modo, os benefícios da prática regular de atividades físicas são muitos, mas devem ser equilibrados com cuidados adequados.” Fonte: Silva, Maria. Os Benefícios da Atividade Física para a Saúde. Editora Saúde & Bem-Estar, 2022. Qual das alternativas a seguir melhor sintetiza o conteúdo do parágrafo?",
+   "enunciado": "",
    "alternativas": {
-    "A": "É necessário realizar exercícios físicos de forma muito intensa, pois eles trazem inúmeros benefícios.",
-    "B": "Exercícios físicos são essenciais a todos, independente das condições físicas, logo, devem ser realizados mesmo sem orientação.",
-    "C": "Exercícios físicos melhoram a saúde cardiovascular, por isso, é desnecessário equilíbrio na prática. A prática de exercícios é extremamente be-",
-    "D": "néfica, mas é importante ter moderação e buscar auxílio técnico."
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "ifsp-2025-2-q03-inteira-03l.png",
+     "largura": 272,
+     "altura": 278
+    },
+    {
+     "arquivo": "ifsp-2025-2-q03-inteira-03r.png",
+     "largura": 291,
+     "altura": 346
+    }
+   ],
    "paginas": [
     3
    ],
-   "resposta": "D"
+   "resposta": "D",
+   "modo": "imagem"
   },
   {
    "numero": 4,
@@ -183,18 +195,25 @@
   {
    "numero": 10,
    "apoio": null,
-   "enunciado": "Leia o poema a seguir:\n\n**Canção da Garoa** Em cima do telhado Pirulin lulin lulin, Um anjo, todo molhado, Soluça no seu fl autim.\n\nO relógio vai bater:\n\nAs molas rangem sem fi m.\n\nO retrato na parede Fica olhando para mim.\n\nE chove sem saber por quê...\n\nE tudo foi sempre assim!\n\nParece que vou sofrer:\n\nPirulin lulin lulin...\n\nQuintana, Mario. Nariz de vidro. São Paulo: Moderna, 1984. Marque a fi gura de linguagem cuja associação com os versos do poema está indicada corretamente:\n\nComparação: “Um anjo, todo molhado,/ so-",
+   "enunciado": "",
    "alternativas": {
-    "A": "luça no seu fl autim”. Prosopopeia: “O retrato na parede/ fi ca",
-    "B": "olhando para mim”. Metáfora: “Em cima do telhado/ pirulin lulin",
-    "C": "lulin”. Metonímia: “Parece que vou sofrer:/ Pirulin",
-    "D": "lulin lulin....”."
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "ifsp-2025-2-q10-inteira-08l.png",
+     "largura": 282,
+     "altura": 455
+    }
+   ],
    "paginas": [
     8
    ],
-   "resposta": "B"
+   "resposta": "B",
+   "modo": "imagem"
   },
   {
    "numero": 11,
@@ -286,34 +305,48 @@
   {
    "numero": 16,
    "apoio": null,
-   "enunciado": "Durante uma atividade de Matemática, os alunos estão aprendendo sobre números irracionais e suas características únicas. A professora propôs a seguinte questão para verificar o entendimento dos alunos: Um dos números a seguir é irracional. Qual o número irracional e sua respectiva localização na reta numérica?\n\nQual alternativa a seguir responde corretamente à questão da professora?",
+   "enunciado": "",
    "alternativas": {
-    "A": "0,75 - Entre 0 e 1",
-    "B": "1,5 - Entre 1 e 2",
-    "C": "- Entre 2 e 3",
-    "D": "0,333... - Entre 0 e 1 √7"
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "ifsp-2025-2-q16-inteira-09r.png",
+     "largura": 291,
+     "altura": 221
+    }
+   ],
    "paginas": [
     9
    ],
-   "resposta": "C"
+   "resposta": "C",
+   "modo": "imagem"
   },
   {
    "numero": 17,
    "apoio": null,
-   "enunciado": "Dois irmãos ficaram jogando um jogo de tabuleiro durante uma tarde em que havia ocorrido uma queda de energia no bairro. Depois de certo tempo, fizeram a contagem dos pontos para ver quem havia ganhado o duelo de irmãos. Perceberam que a quantidade de pontos de um deles era o dobro da quantidade de pontos do outro. Somando a pontuação dos dois, foram obtidos 150 pontos. O sistema de equações do 1º grau que melhor representa a situação apresentada é:",
+   "enunciado": "",
    "alternativas": {
-    "A": "x + 2y = 150 x - y = 0",
-    "B": "⎨ x + y = 2x",
-    "C": "⎨ x - 2 y = 0 2x = y",
-    "D": "⎨ x + 2 y = 1 5 0 x + y = 150 ⎨ x - 2 y = 0"
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "ifsp-2025-2-q17-inteira-10l.png",
+     "largura": 282,
+     "altura": 334
+    }
+   ],
    "paginas": [
     10
    ],
-   "resposta": "D"
+   "resposta": "D",
+   "modo": "imagem"
   },
   {
    "numero": 18,
@@ -366,24 +399,25 @@
   {
    "numero": 21,
    "apoio": null,
-   "enunciado": "Uma festa junina foi organizada em um terreno no formato de um losango. A figura a seguir ilustra a organização das atrações. As linhas na parte interna do terreno são perpendiculares e mostram os caminhos disponíveis para caminhar entre as atrações, já que os outros espaços serão preenchidos com mesas. Sabe-se que a distância entre as barracas de churros e milho é de 12m e de 4m entre a de bingo e a de pastel.\n\nQual a distância, em metros, entre a barraca de churros e a de pesca?",
+   "enunciado": "",
    "alternativas": {
     "A": "",
     "B": "",
-    "C": "2√13",
-    "D": "4√10 10 12"
+    "C": "",
+    "D": ""
    },
    "figuras": [
     {
-     "arquivo": "ifsp-2025-2-q21-11-0172.png",
-     "largura": 251,
-     "altura": 181
+     "arquivo": "ifsp-2025-2-q21-inteira-11l.png",
+     "largura": 272,
+     "altura": 428
     }
    ],
    "paginas": [
     11
    ],
-   "resposta": "A"
+   "resposta": "A",
+   "modo": "imagem"
   },
   {
    "numero": 22,
@@ -464,18 +498,25 @@
   {
    "numero": 26,
    "apoio": null,
-   "enunciado": "Uma professora está organizando um concurso de talentos e precisa formar grupos para as apresentações. Estão disponíveis 3 cantores, 2 dançarinos e 4 músicos. De quantas maneiras diferentes ela pode formar um grupo, combinando um cantor, um dançarino e um músico.",
+   "enunciado": "",
    "alternativas": {
     "A": "",
     "B": "",
     "C": "",
     "D": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "ifsp-2025-2-q26-inteira-12r.png",
+     "largura": 281,
+     "altura": 169
+    }
+   ],
    "paginas": [
     12
    ],
-   "resposta": "D"
+   "resposta": "D",
+   "modo": "imagem"
   },
   {
    "numero": 27,
@@ -518,24 +559,25 @@
   {
    "numero": 29,
    "apoio": null,
-   "enunciado": "Leia:\n\nA prefeitura da cidade de Espumoso - RS mapeou o bairro Martini em relação ao nível do rio Jacuí. A figura a seguir apresenta o resultado desse mapeamento, representando o bairro em sub-regiões; cada sub-região é um quadrado cujo valor numérico corresponde à sua elevação em metros em relação ao rio Jacuí. O valor 0 está relacionado às sub-regiões onde o rio passa e não há elevação nas localidades:\n\nFonte: IFSP, 2024. Em um dia de chuva, a prefeitura avaliou que, nas 5 horas seguintes, o rio haveria de subir 1 centímetro por minuto. Dessa forma, a cidade emitiu um alerta aos habitantes do bairro, especificando que uma proporção de",
+   "enunciado": "",
    "alternativas": {
-    "A": "das sub-regiões do bairro Martini serão alagadas após 5 horas de chuva. 14 64",
-    "B": "das sub-regiões do bairro Martini serão alagadas após 5 horas de chuva. 15 32",
-    "C": "das sub-regiões do bairro Martini serão alagadas após 5 horas de chuva. 61 64",
-    "D": "**d )** das sub-regiões do bairro Martini serão alagadas após 5 horas de chuva. 25 32 No século III a.C., o matemático grego Euclides escreveu “Os Elementos”, uma das obras mais"
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": ""
    },
    "figuras": [
     {
-     "arquivo": "ifsp-2025-2-q29-13-0132.png",
-     "largura": 498,
-     "altura": 246
+     "arquivo": "ifsp-2025-2-q29-inteira-13f.png",
+     "largura": 555,
+     "altura": 607
     }
    ],
    "paginas": [
     13
    ],
-   "resposta": "D"
+   "resposta": "D",
+   "modo": "imagem"
   },
   {
    "numero": 30,

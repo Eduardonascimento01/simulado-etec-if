@@ -147,9 +147,14 @@
    },
    "figuras": [
     {
-     "arquivo": "ifsp-2023-1-b-q08-inteira-05l.png",
-     "largura": 272,
-     "altura": 266
+     "arquivo": "ifsp-2023-1-b-q08-inteira-05m0.png",
+     "largura": 273,
+     "altura": 297
+    },
+    {
+     "arquivo": "ifsp-2023-1-b-q08-inteira-05m1.png",
+     "largura": 274,
+     "altura": 297
     }
    ],
    "paginas": [
@@ -170,19 +175,9 @@
    },
    "figuras": [
     {
-     "arquivo": "ifsp-2023-1-b-q09-inteira-05r.png",
-     "largura": 291,
-     "altura": 275
-    },
-    {
-     "arquivo": "ifsp-2023-1-b-q09-inteira-05l.png",
-     "largura": 272,
-     "altura": 446
-    },
-    {
-     "arquivo": "ifsp-2023-1-b-q09-inteira-05f.png",
-     "largura": 555,
-     "altura": 360
+     "arquivo": "ifsp-2023-1-b-q09-inteira-05m0.png",
+     "largura": 547,
+     "altura": 445
     }
    ],
    "paginas": [
@@ -286,40 +281,7 @@
   {
    "numero": 15,
    "apoio": null,
-   "enunciado": "Leia o texto e responda à questão:\n\nUma abordagem truculenta e covarde de guardas municipais feita a um adolescente que vendia doces em uma rua de Itajaí será investigada pela prefeitura.\n\nUm vídeo que mostra os abusos cometidos por agentes da Guarda Municipal repercute no início desta semana. As imagens mostram, primeiro, os profissionais tentando imobilizar o rapaz, que resiste e pede ajuda. Depois, com ele já algemado, um guarda o joga no chão com um golpe “mata- -leão”. Indignadas, testemunhas que tentavam ajudar o garoto foram contidas com spray de pimenta. O episódio aconteceu na tarde desta segun da-feira (13), na Rua Hercílio Luz, no Centro de Itajaí. Segundo o pai do vendedor, o garoto diariamente vende alfajores na região central da cidade para ajudar a família e poder guardar dinheiro para custear um curso. Ele sonha em ser militar do Exército e aprendeu a fazer os doces em uma aula on-line de confeitaria. (...)\n\nBERTOLI, Bianca. **Vendedor de alfajor é vítima de ação truculenta e covarde de guardas em Itajaí** ; 14 set. 2021. Disponível em: https://www.nsctotal.com.br/noticias/ vendedor-de-alfajor-e-vitima-de-acao-truculenta-e-covardede-guardas-em-itajai-veja-video. Acesso em: 03 out. 2021. Fragmento. Espera-se que o jornalismo informativo seja marcado por caráter objetivo, neutro, ou bem pró ximo disso. Entretanto, por mais que as notícias pareçam ter essas características, elas podem conter posicionamentos e impressões pessoais de quem as escreve. No texto, esse fato pode ser constatado Pelo uso dos verbos “vendia” e “mostra”.",
-   "alternativas": {
-    "A": "",
-    "B": "Pelo registro do relato do pai do vendedor.",
-    "C": "Pela escolha dos adjetivos “truculenta”, “covarde” e “indignadas”.",
-    "D": "Pela presença de detalhes a respeito de onde o episódio aconteceu."
-   },
-   "figuras": [],
-   "paginas": [
-    8
-   ],
-   "resposta": "C"
-  },
-  {
-   "numero": 16,
-   "apoio": null,
-   "enunciado": "Os estudantes brasileiros ficaram em 38° lu gar entre jovens de 44 países em um teste de solução de problemas matemáticos realizado pela OCDE (Organização para a Cooperação e Desenvolvimento Econômico) e divulgado nesta terça- -feira (1°). Enquanto os alunos de outros países da OCDE tiveram média de 500 pontos na avaliação realizada em 2012, os jovens brasileiros atingiram em média apenas 428 pontos. O relatório mostra ainda que 47,3% dos brasileiros tiveram baixa performance e só 1,8% conseguiu solucionar proble mas complexos de matemática.\n\nDisponível em: http://educacao.uol.com.br/ noticias/2014/04/01/brasil-fica-em-38-em-rankingeducacional-que-testa-de-solucao-de-problemas.htm. Acesso em: 05 out. 2021 Nesse texto são apresentadas porcentagens, que frequentemente aparecem com valores arredondados por serem dízimas periódicas. Sabe-se 8 Cursos técnicos integrados ao Ensino Médio - Edital nº 609/2022 - PROVA B que números racionais podem sempre ser expressos na forma de frações, nas quais o numerador e o denominador são números inteiros. As dízimas periódicas são exemplos de números racionais.\n\nAssim, qual das alternativas porta uma fração irredutível que representa o número 0,363636... ?",
-   "alternativas": {
-    "A": "",
-    "B": "",
-    "C": "",
-    "D": ""
-   },
-   "figuras": [],
-   "paginas": [
-    8,
-    9
-   ],
-   "resposta": "anulada"
-  },
-  {
-   "numero": 17,
-   "apoio": null,
-   "enunciado": "Um professor é contratado para dar aulas em uma escola de reforço de modo que seu salário bruto, sem considerar os descontos legais, vai depender proporcionalmente apenas do número de horas trabalhadas. Qual dos gráficos abaixo me lhor representa o salário bruto deste professor em relação à sua carga de trabalho?",
+   "enunciado": "",
    "alternativas": {
     "A": "",
     "B": "",
@@ -328,30 +290,78 @@
    },
    "figuras": [
     {
-     "arquivo": "ifsp-2023-1-b-q17-09-0401.png",
-     "largura": 191,
-     "altura": 187
+     "arquivo": "ifsp-2023-1-b-q15-inteira-08m0.png",
+     "largura": 273,
+     "altura": 154
     },
     {
-     "arquivo": "ifsp-2023-1-b-q17-09-0606.png",
-     "largura": 181,
-     "altura": 179
+     "arquivo": "ifsp-2023-1-b-q15-inteira-08m1.png",
+     "largura": 274,
+     "altura": 441
+    }
+   ],
+   "paginas": [
+    8
+   ],
+   "resposta": "C",
+   "modo": "imagem"
+  },
+  {
+   "numero": 16,
+   "apoio": null,
+   "enunciado": "",
+   "alternativas": {
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": ""
+   },
+   "figuras": [
+    {
+     "arquivo": "ifsp-2023-1-b-q16-inteira-08r.png",
+     "largura": 294,
+     "altura": 292
     },
     {
-     "arquivo": "ifsp-2023-1-b-q17-09-0046.png",
-     "largura": 202,
-     "altura": 195
+     "arquivo": "ifsp-2023-1-b-q16-inteira-09l.png",
+     "largura": 272,
+     "altura": 214
+    }
+   ],
+   "paginas": [
+    8,
+    9
+   ],
+   "resposta": "anulada",
+   "modo": "imagem"
+  },
+  {
+   "numero": 17,
+   "apoio": null,
+   "enunciado": "",
+   "alternativas": {
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": ""
+   },
+   "figuras": [
+    {
+     "arquivo": "ifsp-2023-1-b-q17-inteira-09m0.png",
+     "largura": 273,
+     "altura": 505
     },
     {
-     "arquivo": "ifsp-2023-1-b-q17-09-0254.png",
-     "largura": 202,
-     "altura": 197
+     "arquivo": "ifsp-2023-1-b-q17-inteira-09m1.png",
+     "largura": 274,
+     "altura": 440
     }
    ],
    "paginas": [
     9
    ],
-   "resposta": "A"
+   "resposta": "A",
+   "modo": "imagem"
   },
   {
    "numero": 18,
@@ -518,18 +528,25 @@
   {
    "numero": 25,
    "apoio": null,
-   "enunciado": "O popular tênis de praia ( Beach Tennis ) é uma modalidade esportiva que virou tendência nas cidades, principalmente em São Paulo, onde o jogo atrai cada vez mais simpatizantes. O gerente de uma academia deseja construir uma quadra de tênis de praia e oferecer aulas para seus alunos. Para decidir os melhores dias e turnos, realizou-se uma pesquisa com 115 alunos. O quadro a seguir apresenta o resultado dessa pesquisa.\n\n**__Dia Matutino Tarde Noite__ __Segunda-feira__** 1 0 4 **__Terça-feira__** 8 3 6 **__Quarta-feira__** 10 7 15 12 10 9 **__Quinta-feira__ __Sexta-feira__** 4 6 20 Fonte: IFSP, 2021. Inicialmente, serão ofertadas três aulas na semana, sendo que o objetivo é atingir o maior nú mero de alunos. Com base nos dados do quadro anterior, os dias e os turnos das aulas serão:",
+   "enunciado": "",
    "alternativas": {
-    "A": "Quarta-feira – Matutino, Quarta-feira – Tarde e Quarta-feira – Noite.",
-    "B": "Quinta-feira – Matutino, Quinta-feira – Tarde e Quarta-feira – Noite.",
-    "C": "Sexta-feira – Matutino, Sexta-feira – Tarde e Sexta-feira – Noite",
-    "D": "Sexta-feira – Noturno, Quarta-feira – Noturno e Quinta-feira – Matutino."
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "ifsp-2023-1-b-q25-inteira-13l.png",
+     "largura": 272,
+     "altura": 490
+    }
+   ],
    "paginas": [
     13
    ],
-   "resposta": "D"
+   "resposta": "D",
+   "modo": "imagem"
   },
   {
    "numero": 26,
@@ -556,34 +573,7 @@
   {
    "numero": 27,
    "apoio": null,
-   "enunciado": "Números reais que apresentam muitos algarismos podem dificultar a visualização, a compa ração e a operacionalização entre eles. Chama-se notação científica an apresentação de um número real na forma a x 10 , com 1 ≤ a < 10 e n Z. As figuras abaixo apresentam exemplos de ∈ medidas e suas respectivas apresentações em notação científica:\n\nSuperinteressante -- Blog Super Interessante: A distância entre o Sol e a Terra? (adaptada). Disponível em: blogsuperinteressante.blogspot.com. Acesso em: 22 out. 2021. Assinale a alternativa que apresenta o resultado da expressão 3000 + 500000 × 0,007, em notação científica:",
-   "alternativas": {
-    "A": "3,521 × 103",
-    "B": "65 × 102",
-    "C": "6,5 × 103",
-    "D": "3,521 × 10-3"
-   },
-   "figuras": [
-    {
-     "arquivo": "ifsp-2023-1-b-q27-14-0174.png",
-     "largura": 243,
-     "altura": 94
-    },
-    {
-     "arquivo": "ifsp-2023-1-b-q27-14-0269.png",
-     "largura": 164,
-     "altura": 98
-    }
-   ],
-   "paginas": [
-    14
-   ],
-   "resposta": "C"
-  },
-  {
-   "numero": 28,
-   "apoio": null,
-   "enunciado": "Após ventos fortes atingirem uma grande ci dade do interior do estado de São Paulo, no fim do mês de setembro de 2021, houve o rompimento de um poste, como ilustra a figura a seguir:\n\nFonte: IFSP, 2021.\n\nEntre as alternativas a seguir, qual a que mais se aproxima da altura do poste em metros, antes do rompimento, respeitando os critérios de arredondamento de números decimais?",
+   "enunciado": "",
    "alternativas": {
     "A": "",
     "B": "",
@@ -592,15 +582,44 @@
    },
    "figuras": [
     {
-     "arquivo": "ifsp-2023-1-b-q28-14-0620.png",
-     "largura": 249,
-     "altura": 151
+     "arquivo": "ifsp-2023-1-b-q27-inteira-14l.png",
+     "largura": 269,
+     "altura": 475
     }
    ],
    "paginas": [
     14
    ],
-   "resposta": "A"
+   "resposta": "C",
+   "modo": "imagem"
+  },
+  {
+   "numero": 28,
+   "apoio": null,
+   "enunciado": "",
+   "alternativas": {
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": ""
+   },
+   "figuras": [
+    {
+     "arquivo": "ifsp-2023-1-b-q28-inteira-14l.png",
+     "largura": 269,
+     "altura": 240
+    },
+    {
+     "arquivo": "ifsp-2023-1-b-q28-inteira-14r.png",
+     "largura": 294,
+     "altura": 123
+    }
+   ],
+   "paginas": [
+    14
+   ],
+   "resposta": "A",
+   "modo": "imagem"
   },
   {
    "numero": 29,

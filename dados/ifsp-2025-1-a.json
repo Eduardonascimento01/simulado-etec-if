@@ -150,24 +150,30 @@
   {
    "numero": 9,
    "apoio": null,
-   "enunciado": "transmitir uma ideia ou um conceito, como acontece, por exemplo, na propaganda política. Leia o texto a seguir e responda:\n\nFonte: https://agenciabrasil.ebc.com.br/geral/noticia/2015-06/ascensao-de-familias-classe-media-deve-ser-associada-ao- Transcrição dos textos do anúncio: “Repense a água em garrafinhas” “Quando você usa uma gar rafa de água reutilizável em lugar de comprar mais uma garrafinha plástica, você economiza 3 litros de água para cada litro que bebe.”\n\nNa oração “você economiza 3 litros de água para cada litro que bebe”, há a ideia de proporcionalidade. Qual das alternativas a seguir tem esse mesmo sentido de proporção?",
+   "enunciado": "",
    "alternativas": {
-    "A": "Ora bebo água em garrafa, ora em copos.",
-    "B": "Embora eu não goste de água em garrafas plásticas, aqui não há bebedouros disponíveis. Como não há bebedouro disponível, terei de",
-    "C": "comprar uma garrafa de água.",
-    "D": "Quanto mais bebo água, mais sede eu tenho."
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": ""
    },
    "figuras": [
     {
-     "arquivo": "ifsp-2025-1-a-q09-06-0101.png",
-     "largura": 513,
-     "altura": 306
+     "arquivo": "ifsp-2025-1-a-q09-inteira-06l.png",
+     "largura": 283,
+     "altura": 662
+    },
+    {
+     "arquivo": "ifsp-2025-1-a-q09-inteira-06f.png",
+     "largura": 555,
+     "altura": 383
     }
    ],
    "paginas": [
     6
    ],
-   "resposta": "D"
+   "resposta": "D",
+   "modo": "imagem"
   },
   {
    "numero": 10,
@@ -227,18 +233,25 @@
   {
    "numero": 13,
    "apoio": null,
-   "enunciado": "Leia o texto:\n\nEu ia correndo à vida. Aos sete, a gente é assim. Pula de um doce pra um brinquedo. De um brinquedo pra uma tristeza. Tudo rápido, no demorado da infância. O pai chegava, Olha o que eu trouxe pra você!, e abria a mão: um punhado de balas Chita! O mundo, então, era aquele sabor em minha boca, eu concentrado em mastigar, querendo outra, e mais outra, satisfeito de estar ali, fiel ao meu instante.\n\nCarrascoza, João Anzanello. Aos 7 e aos 40. 1. ed. Rio de Janeiro: Alfaguara, 2016. p. 8. Sobre o texto de João Anzanello Carrascoza, é correto afirmar que:",
+   "enunciado": "",
    "alternativas": {
-    "A": "O texto explora a ideia de que a infância é um período rápido e cheio de transições emocionais. O autor descreve sua infância como um perí-",
-    "B": "odo tranquilo e sem grandes mudanças emocionais.",
-    "C": "Aos sete anos, o autor já tinha uma visão crítica e madura sobre a vida e seus desafios.",
-    "D": "O autor reflete sobre a complexidade dos re lacionamentos familiares na adolescência."
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "ifsp-2025-1-a-q13-inteira-08r.png",
+     "largura": 281,
+     "altura": 378
+    }
+   ],
    "paginas": [
     8
    ],
-   "resposta": "A"
+   "resposta": "A",
+   "modo": "imagem"
   },
   {
    "numero": 14,
@@ -276,40 +289,48 @@
   {
    "numero": 16,
    "apoio": null,
-   "enunciado": "Em uma aula de matemática, a professora passou para sua turma uma lista de exercícios, na qual era necessário calcular o valor decimal de √ 7 e era permitido aos alunos o uso da calculadora. Um aluno falou que não iria conseguir realizar a atividade, pois a tecla de calcular raiz quadrada de sua calculadora estava quebrada. A professora sugeriu, então, que ele transformasse a raiz em potência com expoente fracionário. Qual a representação de √ 7 que o aluno precisa utilizar? 1 2 7",
+   "enunciado": "",
    "alternativas": {
     "A": "",
-    "B": "2 2 7 1",
-    "C": "1 7 2",
+    "B": "",
+    "C": "",
     "D": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "ifsp-2025-1-a-q16-inteira-09r.png",
+     "largura": 281,
+     "altura": 307
+    }
+   ],
    "paginas": [
     9
    ],
-   "resposta": "D"
+   "resposta": "D",
+   "modo": "imagem"
   },
   {
    "numero": 17,
    "apoio": null,
-   "enunciado": "O jogo de xadrez possui peças brancas e pretas. Entre elas, existem as torres que se movimentam em linhas retas, tanto na vertical quanto na horizontal, quantas casas o jogador quiser. Na imagem a seguir é possível ver um tabuleiro especial de xadrez, 4 por 4, contendo 16 casas e uma configuração na qual as referidas peças não estão alinhadas na vertical e nem na horizontal.\n\nFonte: IFSP, 2023. A quantidade de maneiras que podemos colocar uma torre branca e outra torre preta nesse tabuleiro de modo que não estejam alinhadas na vertical ou na horizontal, impossibilitando um ataque mútuo, é:",
+   "enunciado": "",
    "alternativas": {
     "A": "",
-    "B": "112",
-    "C": "144",
-    "D": "160"
+    "B": "",
+    "C": "",
+    "D": ""
    },
    "figuras": [
     {
-     "arquivo": "ifsp-2025-1-a-q17-10-0155.png",
-     "largura": 189,
-     "altura": 180
+     "arquivo": "ifsp-2025-1-a-q17-inteira-10l.png",
+     "largura": 282,
+     "altura": 437
     }
    ],
    "paginas": [
     10
    ],
-   "resposta": "C"
+   "resposta": "C",
+   "modo": "imagem"
   },
   {
    "numero": 18,
@@ -336,7 +357,7 @@
   {
    "numero": 19,
    "apoio": null,
-   "enunciado": "Um professor desenvolveu um dispositivo eletrônico, parecido com o ilustrado na figura a seguir, para utilizar em uma atividade com seus alunos. Fonte: IFSP, 2023. O dispositivo é composto por um botão (B) e um retângulo dividido em 6 partes de tamanhos iguais, numeradas de 1 a 6. Cada vez que o botão é pressionado, uma única parte do retângulo fica ilumina da. Cada uma das partes com um número par tem probabilidade P de ficar iluminada e cada uma das partes com um número ímpar tem probabilidade 3P de ficar iluminada. Dessa maneira, quando o profes sor pressionar o botão, a probabilidade de que uma parte com um número primo fique iluminada é:",
+   "enunciado": "",
    "alternativas": {
     "A": "",
     "B": "",
@@ -345,15 +366,16 @@
    },
    "figuras": [
     {
-     "arquivo": "ifsp-2025-1-a-q19-10-0209.png",
-     "largura": 249,
-     "altura": 57
+     "arquivo": "ifsp-2025-1-a-q19-inteira-10r.png",
+     "largura": 281,
+     "altura": 450
     }
    ],
    "paginas": [
     10
    ],
-   "resposta": "A"
+   "resposta": "A",
+   "modo": "imagem"
   },
   {
    "numero": 20,
@@ -375,7 +397,7 @@
   {
    "numero": 21,
    "apoio": null,
-   "enunciado": "Seja 2 x - 2 y = 4 uma equação linear de grau 1. A representação gráfica dessa equação no plano cartesiano é:",
+   "enunciado": "",
    "alternativas": {
     "A": "",
     "B": "",
@@ -384,30 +406,16 @@
    },
    "figuras": [
     {
-     "arquivo": "ifsp-2025-1-a-q21-11-0321.png",
-     "largura": 214,
-     "altura": 212
-    },
-    {
-     "arquivo": "ifsp-2025-1-a-q21-11-0565.png",
-     "largura": 214,
-     "altura": 215
-    },
-    {
-     "arquivo": "ifsp-2025-1-a-q21-11-0043.png",
-     "largura": 223,
-     "altura": 231
-    },
-    {
-     "arquivo": "ifsp-2025-1-a-q21-11-0320.png",
-     "largura": 221,
-     "altura": 220
+     "arquivo": "ifsp-2025-1-a-q21-inteira-11f.png",
+     "largura": 555,
+     "altura": 740
     }
    ],
    "paginas": [
     11
    ],
-   "resposta": "D"
+   "resposta": "D",
+   "modo": "imagem"
   },
   {
    "numero": 22,
@@ -429,24 +437,25 @@
   {
    "numero": 23,
    "apoio": null,
-   "enunciado": "taurante estudantil do IFSP. Certo dia, ela percebeu que para 210 alunos foram consumidos apenas 126kg de alimentos. Com base nessas informações, ela elaborou o seguinte gráfico que relaciona a quantidade de alimentos (em kg) e a quantidade de alunos:\n\nFonte: IFSP, 2023. Com base no gráfico, é possível determinar que a quantidade de alimento consumido por aluno, em gramas, é de:",
+   "enunciado": "",
    "alternativas": {
     "A": "",
-    "B": "600",
-    "C": "1.667",
-    "D": "26.460 Uma balança digital, comum em estabelecimentos comerciais, é um instrumento que além de calcu-"
+    "B": "",
+    "C": "",
+    "D": ""
    },
    "figuras": [
     {
-     "arquivo": "ifsp-2025-1-a-q23-12-0103.png",
-     "largura": 401,
-     "altura": 317
+     "arquivo": "ifsp-2025-1-a-q23-inteira-12f.png",
+     "largura": 555,
+     "altura": 541
     }
    ],
    "paginas": [
     12
    ],
-   "resposta": "B"
+   "resposta": "B",
+   "modo": "imagem"
   },
   {
    "numero": 24,
@@ -495,24 +504,25 @@
   {
    "numero": 26,
    "apoio": null,
-   "enunciado": "Observe atentamente os triângulos ABC e DEF representados na figura a seguir:\n\nFonte: IFSP, 2023. Estes triângulos foram construídos de maneira que DE = 2.AB, DF = 2.AC e FE = 2.BC. Considerando essa informação, podemos afirmar que ABC e DEF são triângulos semelhantes porque:",
+   "enunciado": "",
    "alternativas": {
-    "A": "as medidas dos lados do triângulo ABC são proporcionais às medidas dos lados do triângulo DEF. nenhum dos dois triângulos possui um de",
-    "B": "seus ângulos internos igual a um ângulo reto.",
-    "C": "a medida da área do triângulo DEF é quatro vezes maior que a medida da área do triângulo ABC.",
-    "D": "a medida do perímetro do triângulo DEF é o dobro da medida do perímetro do triângulo ABC."
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": ""
    },
    "figuras": [
     {
-     "arquivo": "ifsp-2025-1-a-q26-14-0071.png",
-     "largura": 251,
-     "altura": 147
+     "arquivo": "ifsp-2025-1-a-q26-inteira-14l.png",
+     "largura": 282,
+     "altura": 423
     }
    ],
    "paginas": [
     14
    ],
-   "resposta": "A"
+   "resposta": "A",
+   "modo": "imagem"
   },
   {
    "numero": 27,
@@ -577,18 +587,25 @@
   {
    "numero": 30,
    "apoio": null,
-   "enunciado": "Para responder uma questão encaminhada por seu professor de matemática, um estudante recorreu a um chatbot online de inteligência artifi cial. Ele digitou “Quais são as unidades de armazenamento de informações?” e obteve a seguinte resposta:\n\nAs unidades de armazenamento de informações são dispositivos ou meios utilizados para armazenar dados, seja em formato digital ou analógico.\n\nElas são usadas para guardar arquivos, programas, documentos, mídias e qualquer tipo de informação que precise ser preservada. As principais unidades de armazenamento de informações incluem:\n\n**Bit:** A menor unidade de informação em um computador, representada como 0 ou 1.\n\n**Byte:** É composto por 8 bits e pode representar um caractere, como uma letra, número ou símbolo.\n\n**Kilobyte** (KB): Equivale a 1024 bytes, ou seja, 210 bytes.\n\n**Megabyte** (MB): Equivale a 1024 kilobytes ou 220 bytes. É comumente usado para descrever o tamanho de arquivos e documentos.\n\n**Gigabyte** (GB): Equivale a 1024 megabytes ou 230 bytes. É frequentemente utilizado para medir a capacidade de armazenamento de dispositivos como pen drives, discos rígidos e cartões de memória.\n\n**Terabyte** (TB): Equivale a 1024 gigabytes ou 240 bytes. É comum encontrar discos rígidos com capacidades na faixa dos terabytes.\n\n**Petabyte** (PB): Equivale a 1024 terabytes ou 250 bytes. É uma unidade de armazenamento de dados muito grande, geralmente associada a centros de dados e armazenamento em nuvem.\n\n**Exabyte** (EB): Equivale a 1024 petabytes ou 260 bytes. É uma quantidade massiva de dados e geralmente é associada a grandes operações de armazenamento de dados.\n\n**Zettabyte** (ZB): Equivale a 1024 exabytes ou 270 bytes. A quantidade de dados que atingem essa escala é difícil de imaginar.\n\n**Yottabyte** (YB): Equivale a 1024 zettabytes ou 280 bytes. Atualmente, ainda não há dispositivos de armazenamento comercial que alcancem essa magnitude.\n\nEssas unidades de armazenamento são usadas para medir a quantidade de dados que podem ser armazenados em diferentes dispositivos e sistemas de computadores. É importante notar que o padrão binário é utilizado na computação, onde cada nível sucessivo é multiplicado por 1024, devido à natureza da base binária dos sistemas de computador. Isso pode levar a algumas diferenças quando comparado ao sistema decimal, que é utilizado em muitas outras áreas.\n\nNa tentativa de estabelecer relações entre as quantidades de bytes das unidades de medida presentes na resposta apresentada pelo chatbot online de inteligência artificial, o estudante escreveu qua tro afirmações e entregou para seu professor de matemática. Das quatro, a única afirmação correta identificada pelo professor foi:",
+   "enunciado": "",
    "alternativas": {
-    "A": "Dois Terabytes têm 280 bytes .",
-    "B": "Um Gigabyte tem a metade da quantidade de bytes de um Exabyte .",
-    "C": "Um Megabyte tem o dobro da quantidade de bytes de um Kilobyte .",
-    "D": "Um Petabyte tem mais bytes que a soma de um Gigabyte com um Terabyte ."
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "ifsp-2025-1-a-q30-inteira-15f.png",
+     "largura": 555,
+     "altura": 757
+    }
+   ],
    "paginas": [
     15
    ],
-   "resposta": "D"
+   "resposta": "D",
+   "modo": "imagem"
   }
  ],
  "gabarito": "2025-1-gabarito-A.pdf"

@@ -39,24 +39,25 @@
   {
    "numero": 3,
    "apoio": null,
-   "enunciado": "Leia a charge Disponível em: https://www.otempo.com.br/charges/ charge-super-fc-12-11-2019-1.2260795. Acesso em: 04 out. 2021. O uso do ponto de exclamação na charge pode: Manifestar uma teoria do árbitro.",
+   "enunciado": "",
    "alternativas": {
-    "A": "Confirmar uma ideia do árbitro.",
-    "B": "Esclarecer uma opinião do árbitro.",
-    "C": "Provar uma posição do árbitro.",
+    "A": "",
+    "B": "",
+    "C": "",
     "D": ""
    },
    "figuras": [
     {
-     "arquivo": "ifsp-2024-2-q03-02-0361.png",
-     "largura": 251,
-     "altura": 208
+     "arquivo": "ifsp-2024-2-q03-inteira-02r.png",
+     "largura": 281,
+     "altura": 363
     }
    ],
    "paginas": [
     2
    ],
-   "resposta": "C"
+   "resposta": "C",
+   "modo": "imagem"
   },
   {
    "numero": 4,
@@ -322,11 +323,6 @@
      "altura": 140
     },
     {
-     "arquivo": "ifsp-2024-2-q18-inteira-08f.png",
-     "largura": 555,
-     "altura": 22
-    },
-    {
      "arquivo": "ifsp-2024-2-q18-inteira-09l.png",
      "largura": 272,
      "altura": 285
@@ -476,24 +472,25 @@
   {
    "numero": 25,
    "apoio": null,
-   "enunciado": "Um terreno triangular ABC será dividido em duas partes: o triângulo CDE e o trapézio ABED. Deseja-se construir uma cerca com três voltas de arame em torno do terreno CDE. Sabendo que DE é paralelo a AB, determine quantos metros de arame devem ser comprados.\n\nFonte: IFSP, 2021.",
+   "enunciado": "",
    "alternativas": {
     "A": "",
     "B": "",
     "C": "",
-    "D": "25 10 Processo seletivo para ingresso nos cursos técnicos - Edital nº 19/2024"
+    "D": ""
    },
    "figuras": [
     {
-     "arquivo": "ifsp-2024-2-q25-10-0551.png",
-     "largura": 249,
-     "altura": 141
+     "arquivo": "ifsp-2024-2-q25-inteira-10r.png",
+     "largura": 281,
+     "altura": 328
     }
    ],
    "paginas": [
     10
    ],
-   "resposta": "A"
+   "resposta": "A",
+   "modo": "imagem"
   },
   {
    "numero": 26,
@@ -574,24 +571,25 @@
   {
    "numero": 30,
    "apoio": null,
-   "enunciado": "Um grupo de alunos do IFSP desenvolveu um robô que se move de acordo com os comandos dados por seu controlador através de uma placa contendo dois botões: **Translação** e **Rotação** . Ao manter pressionado o botão **Translação,** o robô se deslocará para a direção à sua frente. Ao manter pressionado o botão **Rotação,** o robô realizará uma mudança de 1/4 de volta, no sentido horário, em torno do seu centro. Os dois botões não podem ser pressionados ao mesmo tempo.\n\nPara testar o funcionamento desse robô, o grupo utilizou o labirinto conforme a figura abaixo. Fonte: IFSP, 2021. Para sair do ponto **A** e chegar até a posição **B** , qual menor número de vezes que o controlador aperta o botão **Rotação** ?",
+   "enunciado": "",
    "alternativas": {
     "A": "",
     "B": "",
     "C": "",
-    "D": "29 12 Processo seletivo para ingresso nos cursos técnicos - Edital nº 19/2024"
+    "D": ""
    },
    "figuras": [
     {
-     "arquivo": "ifsp-2024-2-q30-12-0436.png",
-     "largura": 229,
-     "altura": 216
+     "arquivo": "ifsp-2024-2-q30-inteira-12l.png",
+     "largura": 299,
+     "altura": 535
     }
    ],
    "paginas": [
     12
    ],
-   "resposta": "C"
+   "resposta": "C",
+   "modo": "imagem"
   }
  ],
  "gabarito": "2024-2-concomitante-gabarito-A.pdf"
