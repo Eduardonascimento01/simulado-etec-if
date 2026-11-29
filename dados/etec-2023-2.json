@@ -272,9 +272,9 @@
    },
    "figuras": [
     {
-     "arquivo": "etec-2023-2-q11-inteira-05l.png",
-     "largura": 283,
-     "altura": 191
+     "arquivo": "etec-2023-2-q11-inteira-05m0.png",
+     "largura": 545,
+     "altura": 200
     }
    ],
    "paginas": [
@@ -297,9 +297,9 @@
    },
    "figuras": [
     {
-     "arquivo": "etec-2023-2-q12-inteira-05f.png",
-     "largura": 555,
-     "altura": 434
+     "arquivo": "etec-2023-2-q12-inteira-05m0.png",
+     "largura": 545,
+     "altura": 254
     }
    ],
    "paginas": [
@@ -312,19 +312,26 @@
   {
    "numero": 13,
    "apoio": null,
-   "enunciado": "A Companhia Ambiental do Estado de São Paulo (CETESB) é a agência do Governo do Estado responsável pelo controle, pela fiscalização, pelo monitoramento e pelo licenciamento de atividades geradoras de poluição.\n\nEm relação à qualidade do ar, há monitoramento automático para a avaliação de SO2, de material particulado inalável (MP10), de ozônio (O3), de óxidos de nitrogênio (NO e NO2 – NOx), de monóxido de carbono (CO) e de hidrocarbonetos não-metânicos (NMHC); além disso, monitoramse os parâmetros meteorológicos, como direção e velocidade do vento, temperatura e umidade relativa do ar.\n\n<https://tinyurl.com/496kkmmb> Acesso em: 01.03.23. Adaptado. Entre as substâncias monitoradas pela CETESB, temos o",
+   "enunciado": "",
    "alternativas": {
-    "A": "SO2, formado por átomos de 3 elementos químicos.",
-    "B": "O , formado por 3 átomos de 1 elemento químico.",
-    "C": "NO2, formado por átomos de 3 elementos químicos.",
-    "D": "NO e o NO2, que diferem por 1 elemento químico.",
-    "E": "CO, que, diferentemente do CO2, é formado por 2 elementos químicos."
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": "",
+    "E": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2023-2-q13-inteira-06l.png",
+     "largura": 282,
+     "altura": 364
+    }
+   ],
    "paginas": [
     6
    ],
    "resposta": "B",
+   "modo": "imagem",
    "competencia": "C2"
   },
   {
@@ -409,19 +416,26 @@
   {
    "numero": 18,
    "apoio": null,
-   "enunciado": "O cloreto de sódio é o sal mais abundante nas águas do Oceano Atlântico, que também contém cloreto de potássio e cloreto de magnésio. <https://tinyurl.com/udtxz52v> Acesso em: 28.02.23. Adaptado. Os sais são formados por cátions (íons positivos) e ânions (íons negativos).\n\nSaiba que as representações dos íons presentes nos sais citados no texto são:\n\nCátions: Na+, K+ e Mg2+ Ânion: C l – Assinale a alternativa que apresenta a fórmula correta para os sais presentes no texto.",
+   "enunciado": "",
    "alternativas": {
-    "A": "NaC l , KC l , MgC l l l l",
-    "B": "NaC , KC , MgC 2",
-    "C": "NaC l , KC l , Mg2C l",
-    "D": "C l Na, C l K, C l 2Mg",
-    "E": "C l Na, C l K, C l Mg"
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": "",
+    "E": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2023-2-q18-inteira-08l.png",
+     "largura": 282,
+     "altura": 330
+    }
+   ],
    "paginas": [
     8
    ],
    "resposta": "B",
+   "modo": "imagem",
    "competencia": "C4"
   },
   {
@@ -505,19 +519,26 @@
   {
    "numero": 23,
    "apoio": "texto-21",
-   "enunciado": "A vazão (z) é a rapidez com que o volume (v) de um determinado fluido escoa ao longo do tempo (t), v ou seja, z .\n\nt De acordo com o texto, podemos considerar que a vazão de água potável da Sabesp é de aproximadamente 1,2 105 L/s.\n\n× Para determinar o volume tratado em 1 minuto, temos que:\n\nv v 105 105 106 z → 1,2 105 → v = (1,2 × L/s) × 60 s → v = 72 × L = 7,2 × L.\n\n× L/s t 60s Dessa forma, ao fim de um dia, a Sabesp terá tratado um volume, em litros, de aproximadamente",
+   "enunciado": "",
    "alternativas": {
-    "A": "1,0 107. ×",
-    "B": "1,0 108. ×",
-    "C": "1,0 109. ×",
-    "D": "1,0 1010. ×",
-    "E": "1,0 1011. ×"
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": "",
+    "E": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2023-2-q23-inteira-10f.png",
+     "largura": 555,
+     "altura": 251
+    }
+   ],
    "paginas": [
     10
    ],
    "resposta": "D",
+   "modo": "imagem",
    "competencia": "C3"
   },
   {
@@ -1006,25 +1027,26 @@
   {
    "numero": 49,
    "apoio": null,
-   "enunciado": "Uma das principais atrações turísticas da cidade de Boituva, no estado de São Paulo, é o passeio de balão de ar quente. O princípio de funcionamento desses balões está relacionado ao aumento ou à diminuição da densidade média do balão resultantes do resfriamento ou do aquecimento do ar em seu interior, respectivamente.\n\nDessa forma, para iniciar um passeio, o balonista deve __(__ I __)__\n\no ar no interior do balão. Assim, o ar irá se ( II ) , ( III ) a densidade média do balão e, consequentemente, fazendo-o subir.\n\nAssinale a alternativa que completa correta e respectivamente as lacunas do texto.",
+   "enunciado": "",
    "alternativas": {
-    "A": "__aquecer expandir__",
-    "B": "__resfriar expandir__",
-    "C": "__aquecer expandir__",
-    "D": "__resfriar contrair__",
-    "E": "__aquecer contrair__"
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": "",
+    "E": ""
    },
    "figuras": [
     {
-     "arquivo": "etec-2023-2-q49-22-0575.png",
-     "largura": 350,
-     "altura": 140
+     "arquivo": "etec-2023-2-q49-inteira-22f.png",
+     "largura": 555,
+     "altura": 286
     }
    ],
    "paginas": [
     22
    ],
    "resposta": "A",
+   "modo": "imagem",
    "competencia": "C1"
   },
   {

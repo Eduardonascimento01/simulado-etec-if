@@ -516,7 +516,18 @@ def montar(itens, tipo, codigo, paginas_pdf):
         saida = {'numero': q['numero'], 'apoio': q['apoio'], 'enunciado': paragrafos(q['_linhas_enun']),
                  'alternativas': alternativas, 'figuras': q['figuras'], 'paginas': sorted(q['paginas']), 'resposta': None}
         # plano B: questão que não virou texto direito (frações, fórmulas, alternativas faltando) vai como imagem inteira
-        if forcar.get(str(q['numero'])) == 'imagem' or questao_quebrada(alternativas, letras):
+        regra = forcar.get(str(q['numero']), '')
+        if regra.startswith('recorte:'):
+            # recorte manual "recorte:pag,x0,topo,x1,base;pag,..." (em pontos do PDF), para páginas difíceis
+            imagens = []
+            for k, ret in enumerate(regra[len('recorte:'):].split(';')):
+                pag, x0, topo, x1, base = (float(v) for v in ret.split(','))
+                pagina = paginas_pdf[int(pag)]
+                nome = f"{codigo}-q{q['numero']:02d}-inteira-{int(pag):02d}m{k}.png"
+                pagina.crop((x0, topo, x1, base)).to_image(resolution=160).save(FIGURAS / nome)
+                imagens.append({'arquivo': nome, 'largura': round(x1 - x0), 'altura': round(base - topo)})
+            saida.update({'modo': 'imagem', 'enunciado': '', 'figuras': imagens, 'alternativas': {l: '' for l in letras}})
+        elif regra == 'imagem' or questao_quebrada(alternativas, letras):
             saida.update(questao_em_imagem(q, codigo, paginas_pdf, letras))
         saida_q.append(saida)
     # ajuste "figuras-da-28": a questão usa as mesmas figuras de outra (gráfico que vale para duas questões)

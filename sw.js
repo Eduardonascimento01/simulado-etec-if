@@ -1,6 +1,6 @@
 // sw.js - Service Worker do Simulado ETEC e IF
 
-const CACHE_NAME = 'simulado-v7';
+const CACHE_NAME = 'simulado-v8';
 const ASSETS = [
   './',
   './index.html',
