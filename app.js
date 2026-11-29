@@ -47,8 +47,10 @@
         throw new Error('Proibido usar estilo inline via el(). Use classes CSS.');
       } else if (key.startsWith('on') && typeof val === 'function') {
         element.addEventListener(key.slice(2).toLowerCase(), val);
+      } else if (val === null || val === undefined || val === false || val === 'false') {
+        // atributo "desligado": não grava nada (disabled="null" travava o botão Anterior para sempre)
       } else {
-        element.setAttribute(key, val);
+        element.setAttribute(key, val === true ? '' : val);
       }
     }
     if (children) {
