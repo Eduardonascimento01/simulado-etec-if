@@ -575,7 +575,7 @@
   {
    "numero": 26,
    "apoio": null,
-   "enunciado": "com a fauna silvestre, como, por exemplo, as cercas. Elas são estruturas instaladas entre a rodovia e o ambiente para impedir o acesso dos animais à pista de rodagem e conduzi-los às passagens de fauna. No caso de cercamentos associados a passagens de fauna, recomenda-se o mínimo de 500 m de cercamento para cada lado da passagem de fauna.\n\nObserve o esquema de como cada trecho de cerca deve ser construído:\n\n1,70 m 0,5 m <https://tinyurl.com/z7cr39t> Acesso em: 28.03.2026. Adaptado. Assinale a alternativa que apresenta a área total aproximada de cercamento a ser construído para cada lado da passagem de fauna.",
+   "enunciado": "Além das passagens de fauna, existem outras medidas que visam à redução de colisões veiculares com a fauna silvestre, como, por exemplo, as cercas. Elas são estruturas instaladas entre a rodovia e o ambiente para impedir o acesso dos animais à pista de rodagem e conduzi-los às passagens de fauna. No caso de cercamentos associados a passagens de fauna, recomenda-se o mínimo de 500 m de cercamento para cada lado da passagem de fauna.\n\nObserve o esquema de como cada trecho de cerca deve ser construído:\n\nSolo 1,70 m 0,5 m <https://tinyurl.com/z7cr39t> Acesso em: 28.03.2026. Adaptado. Assinale a alternativa que apresenta a área total aproximada de cercamento a ser construído para cada lado da passagem de fauna.",
    "alternativas": {
     "A": "1 700 m2",
     "B": "1 400 m2",
@@ -585,19 +585,9 @@
    },
    "figuras": [
     {
-     "arquivo": "etec-2026-2-q26-12-0029.png",
-     "largura": 513,
-     "altura": 44
-    },
-    {
      "arquivo": "etec-2026-2-q26-12-0172.png",
      "largura": 399,
      "altura": 245
-    },
-    {
-     "arquivo": "etec-2026-2-q26-12-0389.png",
-     "largura": 437,
-     "altura": 55
     }
    ],
    "paginas": [

@@ -12,18 +12,44 @@
    "figuras": []
   },
   {
+   "id": "texto-05",
+   "de": 5,
+   "ate": 6,
+   "chamada": "Leia o texto para responder às questões 05 e 06.",
+   "texto": "Estamos longe de compreender a complexidade dos oceanos. Nesse sentido, Aquaman, herdeiro do trono de Atlantis, está entre os super-heróis que mais têm conhecimento sobre essa parte do nosso planeta. Além disso, o personagem já apareceu em filmes promovendo a coexistência entre diferentes povos, bem como a preservação do meio ambiente.\n\nNas suas histórias, existem relatos de que o herói é capaz de atingir a velocidade de 3 mil metros por segundo quando está nadando, o que exigiria um gasto de 240 milhões de quilocalorias a cada segundo.",
+   "figuras": []
+  },
+  {
+   "id": "texto-13",
+   "de": 13,
+   "ate": 14,
+   "chamada": "Leia o texto para responder às questões 13 e 14.",
+   "texto": "Uma das importâncias dos oceanos está no sequestro de carbono, que ocorre de forma natural quando o carbono é capturando a partir da absorção de CO .\n\nEssa absorção pode ser:\n\nr física: devido à circulação das águas oceânicas causada pela diferença de densidade entre as massas de água. Essa circulação é relacionada às alterações na densidade de uma massa de água por causa do seu aquecimento/resfriamento; e dos processos de evaporação, de precipitação (chuva, neve); da influência de descarga fluvial e da formação de gelo na superfície do oceano, que alteram a salinidade da água. Essa movimentação é predominante no oceano profundo e não transporta somente água, mas também calor, sal, oxigênio, dióxido de carbono, nutrientes e outras propriedades.\n\nr biológica: em que o fitoplâncton retira CO da água do oceano para realizar o processo da fotossíntese. Alguns animais marinhos convertem o bicarbonato, formado pela reação do CO com água, em carbonato de cálcio (CaCO ), presente em conchas e em recifes de 2 3 corais.\n\n<https://tinyurl.com/89kypyvr> Acesso em: 13.09.2022. Adaptado.",
+   "figuras": []
+  },
+  {
+   "id": "texto-31",
+   "de": 31,
+   "ate": 32,
+   "chamada": "Leia o texto para responder às questões 31 e 32.",
+   "texto": "Golfinhos são exemplos de animais que utilizam a ecolocalização para detectar obstáculos em ambientes pouco iluminados. Esses animais emitem ondas sonoras cuja frequência os seres humanos não conseguem ouvir. Essas ondas são refletidas quando surgem obstáculos à frente, possibilitando a estimativa de distância, tamanho, velocidade e até mesmo textura de objetos que possuam dimensões iguais ou maiores do que o comprimento de onda da onda emitida por eles. Na propagação das ondas, verificamos que existe uma relação fundamental entre o comprimento de onda (λ), a frequência de vibração (f) e a velocidade de propagação (v): v = λ f.\n\nSe considerarmos uma onda sonora se propagando na água, a velocidade de propagação será de aproximadamente 1 400 m/s. Por exemplo, uma onda cuja frequência de vibração seja de 7 000 Hz terá um comprimento de onda igual a 0,2 m, ou seja, 1 400 : 7 000 = 0,2 m.",
+   "figuras": []
+  },
+  {
+   "id": "texto-34",
+   "de": 34,
+   "ate": 35,
+   "chamada": "Leia o texto para responder às questões 34 e 35.",
+   "texto": "**Texto I** Tô enfiado na lama.\n\nÉ um bairro sujo, onde os urubus têm casas e eu não tenho asas, mas estou aqui em minha casa onde os urubus têm asas.\n\nVou pintando, segurando a parede, no mangue do meu quintal Manguetown.\n\nCHICO SCIENCE & NAÇÃO ZUMBI. “Manguetown”, in.:\n\nAfrociberdelia. Rio de Janeiro: Chaos, 1996. Adaptado.\n\n**Vocabulário Texto II** Da lama ao caos, do caos à lama (...)\n\nEu vi um chié andando devagar, e um aratu pra lá e pra cá, e um caranguejo andando pro sul, saiu do mangue, virou gabiru.\n\nÔ Josué, eu nunca vi tamanha desgraça, quanto mais miséria tem, mais urubu ameaça. CHICO SCIENCE & NAÇÃO ZUMBI. Da lama ao caos. Rio de Janeiro: Chaos, 1994. Adaptado.\n\nChié: pequeno caranguejo também conhecido como chama-maré.\n\nAratu: outra espécie de caranguejo.",
+   "figuras": []
+  },
+  {
    "id": "texto-36",
    "de": 36,
    "ate": 37,
    "chamada": "Leia o texto para responder às questões 36 e 37.",
    "texto": "Existe, no fundo dos oceanos, uma rede de cabos submarinos que viabilizam serviços de comunicação. O primeiro cabo submarino transatlântico metálico data de 1858 e ligava a Inglaterra à América do Norte. Ele permitia o envio de duas palavras por minuto. Contudo, hoje existem cerca de 436 cabos espalhados pelos oceanos, somando aproximadamente 1,3 milhão de quilômetros, e que têm capacidade de transmitir até trilhões de palavras por segundo.",
-   "figuras": [
-    {
-     "arquivo": "etec-2023-1-texto-36-21-0149.png",
-     "largura": 527,
-     "altura": 48
-    }
-   ]
+   "figuras": []
   }
  ],
  "questoes": [
@@ -48,7 +74,7 @@
   {
    "numero": 2,
    "apoio": "texto-01",
-   "enunciado": "levando-se em consideração os elementos formadores do ato de comunicação, como o público-alvo, o contexto social, o código de composição e o canal de circulação da mensagem.\n\nCom base nessas informações, assinale a alternativa que apresenta uma análise correta sobre o texto lido.",
+   "enunciado": "Para alcançar o objetivo comunicativo de um texto, várias estratégias são utilizadas. Elas são escolhidas levando-se em consideração os elementos formadores do ato de comunicação, como o público-alvo, o contexto social, o código de composição e o canal de circulação da mensagem.\n\nCom base nessas informações, assinale a alternativa que apresenta uma análise correta sobre o texto lido.",
    "alternativas": {
     "A": "O uso recorrente do presente do indicativo evidencia que as ações realizadas são atemporais, ou seja, verdadeiras e imutáveis independentemente do momento em que estamos.",
     "B": "O texto, embora informativo, traz frases longas e linguagem difícil que o tornam inacessível a um público leigo, já que é destinado a pesquisadores acadêmicos.",
@@ -56,13 +82,7 @@
     "D": "A narração predomina no texto, e o narrador procura facilitar a construção das imagens relacionadas às ações dos oceanos expostas por ele.",
     "E": "A hashtag (#), utilizada pelo autor, fere a gramática normativa adequada ao gênero desenvolvido, pois o texto deve circular em canais de comunicação formais como revistas científicas."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2023-1-q02-02-0483.png",
-     "largura": 527,
-     "altura": 48
-    }
-   ],
+   "figuras": [],
    "paginas": [
     2
    ],
@@ -80,13 +100,7 @@
     "D": "anúncio publicitário, por tentar convencer os consumidores a comprarem produtos feitos de materiais reutilizáveis.",
     "E": "campanha social, por apresentar informações a fim de mobilizar o público sobre a necessidade de proteger os oceanos."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2023-1-q03-03-0046.png",
-     "largura": 527,
-     "altura": 48
-    }
-   ],
+   "figuras": [],
    "paginas": [
     3
    ],
@@ -102,19 +116,18 @@
     "B": "os mares são mais profundos que os oceanos, cujas profundezas são conhecidas.",
     "C": "os termos “oceanos” e “mares” são sinônimos, pois representam territórios com formas e tamanhos similares.",
     "D": "os mares concentram todas as águas existentes no planeta Terra, daí o nome Planeta Azul.",
-    "E": "os oceanos se diferenciam dos mares, pois aqueles têm maiores extensões que estes. Estamos longe de compreender a complexidade dos oceanos. Nesse sentido, Aquaman, herdeiro do trono de Atlantis, está entre os super-heróis que mais têm conhecimento sobre essa parte do nosso planeta. Além disso, o personagem já apareceu em filmes promovendo a coexistência entre diferentes povos, bem como a preservação do meio ambiente. Nas suas histórias, existem relatos de que o herói é capaz de atingir a velocidade de 3 mil metros por segundo quando está nadando, o que exigiria um gasto de 240 milhões de quilocalorias a cada segundo."
+    "E": "os oceanos se diferenciam dos mares, pois aqueles têm maiores extensões que estes."
    },
    "figuras": [],
    "paginas": [
-    3,
-    4
+    3
    ],
    "resposta": "E",
    "competencia": "C1"
   },
   {
    "numero": 5,
-   "apoio": null,
+   "apoio": "texto-05",
    "enunciado": "Cada alternativa apresenta um resumo biográfico. Assinale aquela em que se identifica a mesma mensagem positiva defendida pelo Aquaman em filmes, conforme descrito no texto.",
    "alternativas": {
     "A": "Getúlio Dornelles Vargas, presidente do Brasil. Entre suas realizações, instituiu uma série de direitos aos trabalhadores, como carteira profissional, salário-mínimo, 13o salário e férias remuneradas, motivo pelo qual passou a ser chamado de “o pai dos pobres”.",
@@ -123,18 +136,7 @@
     "D": "Isabel Cristina Leopoldina Augusta Micaela Gabriela Rafaela Gonzaga, a Princesa Isabel. Foi a responsável pela assinatura das leis do Ventre Livre e Áurea que, respectivamente, libertava os filhos de escravizados nascidos no Brasil e abolia a escravidão no país.",
     "E": "Bruno da Cunha Araújo Pereira, indigenista brasileiro, dedicou-se à proteção dos povos indígenas e da Floresta Amazônica, combatendo ações ilegais de invasores, como garimpeiros e madeireiros, a fim de promover a garantia de direitos a esses povos, como saúde, educação e autonomia."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2023-1-q05-04-0029.png",
-     "largura": 384,
-     "altura": 55
-    },
-    {
-     "arquivo": "etec-2023-1-q05-04-0184.png",
-     "largura": 527,
-     "altura": 48
-    }
-   ],
+   "figuras": [],
    "paginas": [
     4
    ],
@@ -143,7 +145,7 @@
   },
   {
    "numero": 6,
-   "apoio": null,
+   "apoio": "texto-05",
    "enunciado": "Entre os peixes mais velozes do mundo, encontra-se o marlim-negro, que pode atingir a velocidade máxima de 129 km/h.\n\nConsidere que o Aquaman esteja em uma missão. Para passar despercebido pelo sistema de monitoração por sonar de um navio, o herói precisa nadar na mesma velocidade máxima que esse peixe. Admitindo que o consumo de calorias é diretamente proporcional à velocidade, para manter a velocidade mencionada, o Aquaman gasta, em milhões de quilocalorias, por segundo, aproximadamente,",
    "alternativas": {
     "A": "2,9.",
@@ -152,13 +154,7 @@
     "D": "20,1.",
     "E": "37,1."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2023-1-q06-04-0474.png",
-     "largura": 527,
-     "altura": 48
-    }
-   ],
+   "figuras": [],
    "paginas": [
     4
    ],
@@ -168,7 +164,7 @@
   {
    "numero": 7,
    "apoio": null,
-   "enunciado": "força de resistência que atrapalha o movimento de um corpo em um fluido. A força de arrasto, por sua vez, é diretamente proporcional à densidade do fluido.\n\nSabendo que a densidade da água do oceano aumenta com a profundidade, a maneira mais eficiente para que o Aquaman reduza seu gasto calórico, sem diminuir a sua velocidade, é nadar",
+   "enunciado": "O gasto calórico mencionado no texto está relacionado, entre outros fatores, à força de arrasto, que é uma força de resistência que atrapalha o movimento de um corpo em um fluido. A força de arrasto, por sua vez, é diretamente proporcional à densidade do fluido.\n\nSabendo que a densidade da água do oceano aumenta com a profundidade, a maneira mais eficiente para que o Aquaman reduza seu gasto calórico, sem diminuir a sua velocidade, é nadar",
    "alternativas": {
     "A": "mais próximo ao fundo do oceano.",
     "B": "mais próximo à superfície do oceano.",
@@ -176,13 +172,7 @@
     "D": "no ponto médio entre o fundo e a superfície do oceano.",
     "E": "batendo apenas os pés, mas mantendo os braços junto ao corpo."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2023-1-q07-05-0018.png",
-     "largura": 527,
-     "altura": 48
-    }
-   ],
+   "figuras": [],
    "paginas": [
     5
    ],
@@ -202,19 +192,9 @@
    },
    "figuras": [
     {
-     "arquivo": "etec-2023-1-q08-05-0205.png",
-     "largura": 524,
-     "altura": 55
-    },
-    {
      "arquivo": "etec-2023-1-q08-05-0209.png",
      "largura": 518,
      "altura": 306
-    },
-    {
-     "arquivo": "etec-2023-1-q08-05-0484.png",
-     "largura": 527,
-     "altura": 48
     }
    ],
    "paginas": [
@@ -234,13 +214,7 @@
     "D": "os peixes pequenos e as lulas competem com a baleia azul e com as focas pelo seu alimento.",
     "E": "os pinguins se alimentam principalmente de copépodes e de peixes pequenos."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2023-1-q09-06-0046.png",
-     "largura": 527,
-     "altura": 48
-    }
-   ],
+   "figuras": [],
    "paginas": [
     6
    ],
@@ -259,11 +233,6 @@
     "E": "autonomia, pois, diante do constrangimento de ver crianças descalças, ele doa seu tênis."
    },
    "figuras": [
-    {
-     "arquivo": "etec-2023-1-q10-06-0262.png",
-     "largura": 527,
-     "altura": 48
-    },
     {
      "arquivo": "etec-2023-1-q10-06-0326.png",
      "largura": 532,
@@ -289,11 +258,6 @@
    },
    "figuras": [
     {
-     "arquivo": "etec-2023-1-q11-07-0045.png",
-     "largura": 527,
-     "altura": 48
-    },
-    {
      "arquivo": "etec-2023-1-q11-07-0110.png",
      "largura": 452,
      "altura": 405
@@ -308,36 +272,24 @@
   {
    "numero": 12,
    "apoio": null,
-   "enunciado": "",
+   "enunciado": "Leia a definição de tsunâmi, extraída do site da Comissão Brasileira de Sítios Geológicos (SIGEP). Grande onda ou sucessão de ondas marinhas que se deslocam através do oceano por milhares de quilômetros em alta velocidade (podem viajar a mais de 700 km/h). Caracteriza-se por ter grande extensão, chegando a ter mais de 100 km de comprimento, nas linhas da costa pode elevar-se a grande altura, (de 30 metros a 40 metros), e invadir violentamente as praias.\n\nTsunâmi é um dos desastres naturais que podem, com frequência, atingir dimensões catastróficas ao provocar a morte de milhares de pessoas. Um tsunâmi pode ter várias origens.\n\n<https://tinyurl.com/2p8txr42> Acesso em: 10.09.2022. Adaptado.\n\nDentre as origens desse fenômeno, é correto citar",
    "alternativas": {
-    "A": "",
-    "B": "",
-    "C": "",
-    "D": "",
-    "E": ""
+    "A": "o aquecimento anormal das águas do oceano Atlântico.",
+    "B": "os movimentos de rotação e de translação do planeta Terra.",
+    "C": "as ações de correntes marítimas frias de origem equatorial.",
+    "D": "os tremores sísmicos no assoalho oceânico e/ou vulcanismo.",
+    "E": "os deslocamentos dos oceanos existentes no núcleo interno do nosso planeta."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2023-1-q12-inteira-08l.png",
-     "largura": 365,
-     "altura": 610
-    },
-    {
-     "arquivo": "etec-2023-1-q12-inteira-08f.png",
-     "largura": 555,
-     "altura": 545
-    }
-   ],
+   "figuras": [],
    "paginas": [
     8
    ],
    "resposta": "D",
-   "modo": "imagem",
    "competencia": "C2"
   },
   {
    "numero": 13,
-   "apoio": null,
+   "apoio": "texto-13",
    "enunciado": "Sobre o processo de absorção física de sequestro de carbono, é correto afirmar que ocorre, predominantemente,",
    "alternativas": {
     "A": "próximo à costa, devido ao aumento de temperatura que ocorre em águas rasas.",
@@ -346,20 +298,8 @@
     "D": "em águas profundas, devido à alteração na densidade da água, promovida pela variação de temperatura e de salinidade da água.",
     "E": "em águas profundas, devido à circulação da água junto a outras com subâncias como NaC  , O , CO e CaCO , em temperatura constante."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2023-1-q13-08-0397.png",
-     "largura": 384,
-     "altura": 55
-    },
-    {
-     "arquivo": "etec-2023-1-q13-09-0046.png",
-     "largura": 527,
-     "altura": 48
-    }
-   ],
+   "figuras": [],
    "paginas": [
-    8,
     9
    ],
    "resposta": "D",
@@ -367,7 +307,7 @@
   },
   {
    "numero": 14,
-   "apoio": null,
+   "apoio": "texto-13",
    "enunciado": "No processo de absorção biológico do sequestro de carbono, há",
    "alternativas": {
     "A": "a retirada de dióxido de carbono da água pelo fitoplâncton por meio da fotossíntese, formando glicose.",
@@ -376,13 +316,7 @@
     "D": "o transporte de nutrientes para o zooplâncton a fim de realizar a fotossíntese e construir suas conchas.",
     "E": "a preservação na salinidade da água devido à formação de gelo, à ebulição, à precipitação e à descarga fluvial."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2023-1-q14-09-0248.png",
-     "largura": 527,
-     "altura": 48
-    }
-   ],
+   "figuras": [],
    "paginas": [
     9
    ],
@@ -400,13 +334,7 @@
     "D": "as algas sargaços são utilizadas como matéria-prima na fabricação de papel, antibióticos, cosméticos e sabão; na fermentação alcoólica para a produção de vinho e saquê; e na reciclagem do lixo.",
     "E": "as algas sargaços provocam o fenômeno denominado maré vermelha, responsável pela mortandade de peixes, de gaivotas e de outros animais, devido às substâncias tóxicas eliminadas na água."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2023-1-q15-09-0404.png",
-     "largura": 527,
-     "altura": 48
-    }
-   ],
+   "figuras": [],
    "paginas": [
     9,
     10
@@ -443,13 +371,7 @@
     "D": "jogar os esgotos sanitários nos lagos das usinas hidrelétricas.",
     "E": "tratar os esgotos sanitários antes de despejá-los no oceano."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2023-1-q17-11-0040.png",
-     "largura": 527,
-     "altura": 48
-    }
-   ],
+   "figuras": [],
    "paginas": [
     11
    ],
@@ -467,13 +389,7 @@
     "D": "A utilização de sacolinhas plásticas para empacotar as compras no supermercado, pois não prejudicam o meio ambiente e são recicladas para a alimentação da fauna marinha.",
     "E": "O estímulo à produção de objetos descartáveis a fim de diminuir o consumo de recursos naturais e de reduzir o volume de lixo no ambiente."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2023-1-q18-11-0341.png",
-     "largura": 527,
-     "altura": 48
-    }
-   ],
+   "figuras": [],
    "paginas": [
     11
    ],
@@ -545,11 +461,6 @@
      "arquivo": "etec-2023-1-q21-13-0040.png",
      "largura": 333,
      "altura": 55
-    },
-    {
-     "arquivo": "etec-2023-1-q21-13-0495.png",
-     "largura": 527,
-     "altura": 48
     }
    ],
    "paginas": [
@@ -569,13 +480,7 @@
     "D": "químico, denominado evaporação.",
     "E": "químico, denominado ebulição."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2023-1-q22-14-0041.png",
-     "largura": 527,
-     "altura": 48
-    }
-   ],
+   "figuras": [],
    "paginas": [
     14
    ],
@@ -611,13 +516,7 @@
     "D": "74 prótons.",
     "E": "127 nêutrons."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2023-1-q24-14-0499.png",
-     "largura": 527,
-     "altura": 48
-    }
-   ],
+   "figuras": [],
    "paginas": [
     14
    ],
@@ -636,11 +535,6 @@
     "E": "a dilatação sofrida por um corpo quando ele se encontra no fundo do oceano."
    },
    "figuras": [
-    {
-     "arquivo": "etec-2023-1-q25-15-0022.png",
-     "largura": 527,
-     "altura": 48
-    },
     {
      "arquivo": "etec-2023-1-q25-15-0084.png",
      "largura": 418,
@@ -700,13 +594,7 @@
     "D": "6.",
     "E": "7."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2023-1-q28-17-0023.png",
-     "largura": 527,
-     "altura": 48
-    }
-   ],
+   "figuras": [],
    "paginas": [
     17
    ],
@@ -724,13 +612,7 @@
     "D": "subir rapidamente até o nível do mar para diminuir a pressão o mais rápido possível.",
     "E": "subir lentamente até o nível do mar para que a pressão varie o mínimo possível ao longo do tempo."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2023-1-q29-17-0414.png",
-     "largura": 527,
-     "altura": 48
-    }
-   ],
+   "figuras": [],
    "paginas": [
     17
    ],
@@ -740,36 +622,24 @@
   {
    "numero": 30,
    "apoio": null,
-   "enunciado": "",
+   "enunciado": "Não é na manufatura e, sim, na indústria do transporte que iremos encontrar os resultados mais expressivos da influência concentradora da maquinaria. A substituição da carroça e da diligência pela estrada de ferro, do barco à vela pelo navio a vapor, evidencia o maior avanço do capitalismo moderno.\n\nHOBSON, John A.; A evolução do capitalismo moderno: um estudo da produção mecanizada. São Paulo: Ed. Nova Cultural, 1996. P. 130. No contexto da Segunda Revolução Industrial, o desenvolvimento dos navios a vapor",
    "alternativas": {
-    "A": "",
-    "B": "",
-    "C": "",
-    "D": "",
-    "E": ""
+    "A": "provocou um processo de ruralização da população mundial, antes concentrada nas grandes cidades, por permitir o contato rápido entre partes distantes do globo.",
+    "B": "diminuiu o tempo do transporte de matérias-primas e mercadorias, barateou o preço do frete e possibilitou a expansão dos mercados consumidores ao ligar diferentes partes do globo.",
+    "C": "concentrou a produção industrial nas manufaturas dos países periféricos do continente africano e possibilitou o aproveitamento da oferta de mão de obra barata e qualificada.",
+    "D": "favoreceu o desenvolvimento do ramo do turismo e, associado à conquista de direitos trabalhistas como férias pelos operários escravizados, foi responsável pelo aumento da circulação de pessoas nos cinco continentes.",
+    "E": "reorientou a economia inglesa, que passou a se dedicar majoritariamente à produção de insumos para a indústria naval, em detrimento da produção de tecidos e outras mercadorias que caracterizaram a Primeira Revolução Industrial."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2023-1-q30-inteira-18l.png",
-     "largura": 346,
-     "altura": 317
-    },
-    {
-     "arquivo": "etec-2023-1-q30-inteira-18f.png",
-     "largura": 555,
-     "altura": 466
-    }
-   ],
+   "figuras": [],
    "paginas": [
     18
    ],
    "resposta": "B",
-   "modo": "imagem",
    "competencia": "C3"
   },
   {
    "numero": 31,
-   "apoio": null,
+   "apoio": "texto-31",
    "enunciado": "Se um golfinho emitir ondas sonoras com frequência de 100 000 Hz, ele será capaz de perceber objetos que tenham dimensões, em metros, a partir de",
    "alternativas": {
     "A": "0,014.",
@@ -778,18 +648,7 @@
     "D": "0,200.",
     "E": "1,000."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2023-1-q31-18-0350.png",
-     "largura": 384,
-     "altura": 55
-    },
-    {
-     "arquivo": "etec-2023-1-q31-18-0558.png",
-     "largura": 527,
-     "altura": 48
-    }
-   ],
+   "figuras": [],
    "paginas": [
     18
    ],
@@ -798,7 +657,7 @@
   },
   {
    "numero": 32,
-   "apoio": null,
+   "apoio": "texto-31",
    "enunciado": "Além de possibilitar a identificação de objetos em regiões de pouca iluminação, o sistema de ecolocalização tem um tempo de resposta curto, o que permite aos animais, como o golfinho, movimentarem-se com agilidade, facilitando a obtenção de alimentos e a fuga de predadores.\n\nConsiderando a velocidade de propagação da onda sonora na água, o intervalo de tempo entre um golfinho emitir uma onda sonora, esta refletir em um peixe localizado a 140 metros de distância e o golfinho detectar o seu eco é, em segundos, de",
    "alternativas": {
     "A": "0,1.",
@@ -808,11 +667,6 @@
     "E": "0,5."
    },
    "figuras": [
-    {
-     "arquivo": "etec-2023-1-q32-19-0022.png",
-     "largura": 527,
-     "altura": 48
-    },
     {
      "arquivo": "etec-2023-1-q32-19-0098.png",
      "largura": 310,
@@ -828,42 +682,24 @@
   {
    "numero": 33,
    "apoio": null,
-   "enunciado": "",
+   "enunciado": "Iemanjá, divindade africana cuja data é celebrada em 2 de fevereiro, é a rainha das águas. Aqueles que a cultuam acreditam que ela é também uma figura materna, que irmana todas as pessoas.\n\nEm terras brasileiras, ela ganhou um significado que remete à ancestralidade.\n\nAfinal, se entendermos as costas brasileira e africana como duas margens do mesmo imenso Oceano Atlântico, é Iemanjá quem promove a união, por ser ela a divindade das águas.\n\n<https://tinyurl.com/ywpsbsr9> Acesso em: 16.09.2022. Adaptado.\n\nAssim como diversos outros aspectos das culturas africanas, o culto a Iemanjá existe no Brasil devido",
    "alternativas": {
-    "A": "",
-    "B": "",
-    "C": "",
-    "D": "",
-    "E": ""
+    "A": "aos processos de deslocamentos populacionais que levaram milhares de brasileiros para o continente africano na segunda metade do século XVI .",
+    "B": "ao isolamento geográfico entre os dois territórios, separados por um imenso oceano que impediu os contatos entre as duas margens.",
+    "C": "à intolerância religiosa, que responsabiliza Iemanjá pelos processos históricos que possibilitaram a escravização de africanos.",
+    "D": "ao período imperial do Brasil que, quando governado por Iemanjá, anexou partes importantes do território africano.",
+    "E": "à escravização e ao tráfico de mão-de-obra africana para a realização dos mais diferentes trabalhos no Brasil."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2023-1-q33-inteira-19l.png",
-     "largura": 339,
-     "altura": 327
-    },
-    {
-     "arquivo": "etec-2023-1-q33-inteira-19f.png",
-     "largura": 555,
-     "altura": 274
-    },
-    {
-     "arquivo": "etec-2023-1-q33-inteira-20f.png",
-     "largura": 555,
-     "altura": 237
-    }
-   ],
+   "figuras": [],
    "paginas": [
-    19,
-    20
+    19
    ],
    "resposta": "E",
-   "modo": "imagem",
    "competencia": "C3"
   },
   {
    "numero": 34,
-   "apoio": null,
+   "apoio": "texto-34",
    "enunciado": "Os trechos apresentados retratam um cenário caracterizado",
    "alternativas": {
     "A": "pela diversidade sociocultural, resultando em uma sociedade próspera.",
@@ -872,18 +708,7 @@
     "D": "pelo desenvolvimento urbano e socioambiental.",
     "E": "pela riqueza de oportunidades ao indivíduo."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2023-1-q34-20-0041.png",
-     "largura": 384,
-     "altura": 55
-    },
-    {
-     "arquivo": "etec-2023-1-q34-20-0356.png",
-     "largura": 527,
-     "altura": 48
-    }
-   ],
+   "figuras": [],
    "paginas": [
     20
    ],
@@ -892,7 +717,7 @@
   },
   {
    "numero": 35,
-   "apoio": null,
+   "apoio": "texto-34",
    "enunciado": "Sobre os textos, é correto afirmar que",
    "alternativas": {
     "A": "são escritos em terceira pessoa, sem envolvimento do eu lírico nas ações representadas.",
@@ -901,13 +726,7 @@
     "D": "“quanto” pode ser substituído por “embora” na passagem “quanto mais miséria tem”.",
     "E": "o gerúndio em “pintando” e “segurando” expressa ações concluídas no passado."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2023-1-q35-20-0540.png",
-     "largura": 527,
-     "altura": 48
-    }
-   ],
+   "figuras": [],
    "paginas": [
     20
    ],
@@ -917,7 +736,7 @@
   {
    "numero": 36,
    "apoio": "texto-36",
-   "enunciado": "um número.\n\nAdmita que esse número é a solução da equação: 4(n + 6) = 5n – (28 – 3n)\n\nAssinale a alternativa que apresenta o valor que deveria estar no lugar onde aparece .",
+   "enunciado": "No texto, houve um erro de impressão, uma vez que, no lugar da mancha, deveria ter sido impresso um número.\n\nAdmita que esse número é a solução da equação: 4(n + 6) = 5n – (28 – 3n)\n\nAssinale a alternativa que apresenta o valor que deveria estar no lugar onde aparece .",
    "alternativas": {
     "A": "",
     "B": "",
@@ -935,7 +754,7 @@
   {
    "numero": 37,
    "apoio": "texto-36",
-   "enunciado": "quilômetros, igual a aproximadamente",
+   "enunciado": "De acordo com o texto, é possível estimar que o comprimento médio dos cabos submarinos é, em quilômetros, igual a aproximadamente",
    "alternativas": {
     "A": "3,0×104.",
     "B": "3,0×103.",
@@ -943,13 +762,7 @@
     "D": "3,0×101.",
     "E": "3,0×100."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2023-1-q37-21-0332.png",
-     "largura": 527,
-     "altura": 48
-    }
-   ],
+   "figuras": [],
    "paginas": [
     21
    ],
@@ -988,11 +801,6 @@
    },
    "figuras": [
     {
-     "arquivo": "etec-2023-1-q39-22-0357.png",
-     "largura": 527,
-     "altura": 48
-    },
-    {
      "arquivo": "etec-2023-1-q39-22-0410.png",
      "largura": 433,
      "altura": 302
@@ -1017,11 +825,6 @@
     "E": "4."
    },
    "figuras": [
-    {
-     "arquivo": "etec-2023-1-q40-23-0175.png",
-     "largura": 527,
-     "altura": 48
-    },
     {
      "arquivo": "etec-2023-1-q40-23-0238.png",
      "largura": 561,

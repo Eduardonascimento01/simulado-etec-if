@@ -249,6 +249,11 @@ def ler_pagina(pagina, n, tipo):
             continue
         if g['bottom'] < 45 or g['top'] > pagina.height - 40 or g['top'] < 0:   # enfeite do cabeçalho/rodapé ou fora da folha
             continue
+        # faixa baixinha no topo ou no pé da página (logo "Etec 5", barra do cabeçalho): enfeite, não figura
+        if h < 60 and (g['bottom'] < pagina.height * 0.09 or g['top'] > pagina.height * 0.83):
+            continue
+        if h < 60 and w > pagina.width * 0.6:                    # faixa larga e baixa: título "Questão 09" desenhado
+            continue
         if not g['img'] and g['n'] <= 4:                         # caixa/moldura (título "Questão 01", quadro em volta de texto)
             continue
         texto_dentro = sum(len(l['texto']) for l in linhas if dentro(l, g))
@@ -514,6 +519,13 @@ def montar(itens, tipo, codigo, paginas_pdf):
         if forcar.get(str(q['numero'])) == 'imagem' or questao_quebrada(alternativas, letras):
             saida.update(questao_em_imagem(q, codigo, paginas_pdf, letras))
         saida_q.append(saida)
+    # ajuste "figuras-da-28": a questão usa as mesmas figuras de outra (gráfico que vale para duas questões)
+    for s in saida_q:
+        regra = forcar.get(str(s['numero']), '')
+        if regra.startswith('figuras-da-'):
+            outra = next((x for x in saida_q if x['numero'] == int(regra.split('-')[-1])), None)
+            if outra:
+                s['figuras'] = outra['figuras'] + s['figuras']
     saida_a = [{'id': a['id'], 'de': a['de'], 'ate': a['ate'], 'chamada': a['chamada'], 'texto': paragrafos(a['_linhas']), 'figuras': a['figuras']} for a in apoios]
     return saida_q, saida_a
 

@@ -158,15 +158,8 @@
     "D": "a Amazônia é alvo de exploração pelo caráter único de suas riquezas, ação facilitada pela ausência de medidas efetivas de proteção.",
     "E": "os ataques à Floresta Amazônica, além de esporádicos, acarretam consequências reversíveis e restritas à fauna local."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2024-1-q05-03-0714.png",
-     "largura": 75,
-     "altura": 38
-    }
-   ],
+   "figuras": [],
    "paginas": [
-    3,
     4
    ],
    "resposta": "D",
@@ -237,15 +230,8 @@
     "D": "países que emitem gases do efeito estufa em excesso podem adquirir créditos de carbono como forma de compensação.",
     "E": "cada tonelada de gases do efeito estufa não emitida, como dióxido de carbono e metano, equivale a 1 crédito de carbono."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2024-1-q09-05-0714.png",
-     "largura": 75,
-     "altura": 38
-    }
-   ],
+   "figuras": [],
    "paginas": [
-    5,
     6
    ],
    "resposta": "D",
@@ -322,15 +308,8 @@
     "D": "28.",
     "E": "32."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2024-1-q13-07-0714.png",
-     "largura": 75,
-     "altura": 38
-    }
-   ],
+   "figuras": [],
    "paginas": [
-    7,
     8
    ],
    "resposta": "B",
@@ -437,15 +416,8 @@
     "D": "a forma de divulgação da cultura dos povos originários para o restante da sociedade deve restringir-se à oralidade.",
     "E": "o equilíbrio na relação entre natureza e homem é base e garantia da manutenção da cultura Yanomami."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2024-1-q19-09-0714.png",
-     "largura": 75,
-     "altura": 38
-    }
-   ],
+   "figuras": [],
    "paginas": [
-    9,
     10
    ],
    "resposta": "E",
@@ -516,15 +488,8 @@
     "D": "os insetos transmissores, conhecidos popularmente como barbeiros, e outras várias espécies diferentes, após o desmatamento, teriam ficado altamente eficientes para a transmissão dessa doença.",
     "E": "as condições ambientais nas regiões desmatadas da floresta, tais como temperaturas muito baixas e baixos índices pluviométricos, junto com a ausência dos insetos transmissores, teriam aumentado a incidência dessa doença."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2024-1-q23-11-0714.png",
-     "largura": 75,
-     "altura": 38
-    }
-   ],
+   "figuras": [],
    "paginas": [
-    11,
     12
    ],
    "resposta": "B",
@@ -593,19 +558,26 @@
   {
    "numero": 27,
    "apoio": "texto-25",
-   "enunciado": "O Fator de Capacidade ( η ), em uma usina hidrelétrica, expressa a razão entre a capacidade real de **__Δ PU__** transformação de seu potencial energético ( **Δ PU** ) e a capacidade instalada ( **Δ PT** ), ou seja, η . **= Δ PT** Dessa forma, o fator η de capacidade da usina hidrelétrica de Balbina é de, aproximadamente,",
+   "enunciado": "",
    "alternativas": {
-    "A": "0,08.",
-    "B": "0,32.",
-    "C": "0,40.",
-    "D": "2,50.",
-    "E": "3,13."
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": "",
+    "E": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2024-1-q27-inteira-13f.png",
+     "largura": 555,
+     "altura": 170
+    }
+   ],
    "paginas": [
     13
    ],
    "resposta": "B",
+   "modo": "imagem",
    "competencia": "C4"
   },
   {
@@ -621,18 +593,12 @@
    },
    "figuras": [
     {
-     "arquivo": "etec-2024-1-q28-13-0714.png",
-     "largura": 75,
-     "altura": 38
-    },
-    {
      "arquivo": "etec-2024-1-q28-14-0041.png",
      "largura": 514,
      "altura": 323
     }
    ],
    "paginas": [
-    13,
     14
    ],
    "resposta": "E",
@@ -649,7 +615,13 @@
     "D": "3 555",
     "E": "2 283"
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2024-1-q28-14-0041.png",
+     "largura": 514,
+     "altura": 323
+    }
+   ],
    "paginas": [
     14
    ],
@@ -721,15 +693,8 @@
     "D": "aumentar o consumo de carne bovina, pois, na criação extensiva de gado, as florestas são derrubadas para dar espaço ao pasto.",
     "E": "plantar árvores nativas, com autorização de órgãos responsáveis, para ajudar no reflorestamento de áreas urbanas e rurais."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2024-1-q33-15-0714.png",
-     "largura": 75,
-     "altura": 38
-    }
-   ],
+   "figuras": [],
    "paginas": [
-    15,
     16
    ],
    "resposta": "E",
@@ -819,15 +784,8 @@
     "D": "o ápice do Ciclo da Borracha na Amazônia coincidiu com a introdução de capitais estrangeiros no Brasil, no governo de Juscelino Kubitschek, para estimular o setor de transporte, principalmente para a instalação da indústria automobilística na região metropolitana de São Paulo.",
     "E": "a alta demanda de látex da Amazônia, no período chamado de Ciclo da Borracha, deve-se à dinâmica da indústria nacional de pneus que, além de produzir para o mercado interno, também exportava seus produtos para Estados Unidos, França, Argentina e México."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2024-1-q38-17-0714.png",
-     "largura": 75,
-     "altura": 38
-    }
-   ],
+   "figuras": [],
    "paginas": [
-    17,
     18
    ],
    "resposta": "A",
@@ -854,19 +812,26 @@
   {
    "numero": 40,
    "apoio": "texto-39",
-   "enunciado": "Para estimar o volume do tronco de uma árvore, pode-se utilizar a relação **(** π **r2 ) ÷** , na qual indica o volume do tronco, **H** a altura da árvore e **r** é o raio da base da árvore.\n\n**V = H · · 3 V** Utilizando as medidas fornecidas no texto e a relação matemática dada, é correto estimar o volume mínimo do tronco de uma castanheira, em m3, em cerca de",
+   "enunciado": "",
    "alternativas": {
-    "A": "100 π **÷** 3.",
-    "B": "200 π **÷** 3.",
-    "C": "400 π **÷** 3.",
-    "D": "500 π **÷** 3.",
-    "E": "800 π **÷** 3."
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": "",
+    "E": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2024-1-q40-inteira-19f.png",
+     "largura": 555,
+     "altura": 175
+    }
+   ],
    "paginas": [
     19
    ],
    "resposta": "B",
+   "modo": "imagem",
    "competencia": "C4"
   },
   {
@@ -890,7 +855,7 @@
   {
    "numero": 42,
    "apoio": "texto-39",
-   "enunciado": "Suponha que um fruto caia de uma castanheira-do-brasil, a partir do repouso, de uma altura de 45 metros do chão, em uma queda livre de qualquer força dissipativa, e assuma que a aceleração gravitacional é igual a 10 m/s².\n\nPode-se determinar a sua velocidade ao atingir o chão por meio da equação v = √2 g H , em que a velocidade (v) depende da altura de queda (H) e da aceleração gravitacional (g).\n\nAssinale a alternativa que apresenta a velocidade, em m/s, com que o fruto de uma castanheira-do-brasil ⋅ ⋅ atingiria o chão.",
+   "enunciado": "",
    "alternativas": {
     "A": "",
     "B": "",
@@ -898,11 +863,23 @@
     "D": "",
     "E": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2024-1-q42-inteira-19l.png",
+     "largura": 349,
+     "altura": 210
+    },
+    {
+     "arquivo": "etec-2024-1-q42-inteira-19f.png",
+     "largura": 555,
+     "altura": 101
+    }
+   ],
    "paginas": [
     19
    ],
    "resposta": "A",
+   "modo": "imagem",
    "competencia": "C4"
   },
   {
@@ -916,15 +893,8 @@
     "D": "CaCO₃",
     "E": "NaC₂"
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2024-1-q43-19-0714.png",
-     "largura": 75,
-     "altura": 38
-    }
-   ],
+   "figuras": [],
    "paginas": [
-    19,
     20
    ],
    "resposta": "D",
@@ -1007,15 +977,8 @@
     "D": "pela exigência da realização de eleições diretas ao cargo de presidente da República, suspensas durante o período da ditadura civil-militar.",
     "E": "pelas demandas trabalhistas como melhores salários, jornada de trabalho de oito horas, direito a férias e fim do trabalho infantil, entre outras."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2024-1-q47-21-0714.png",
-     "largura": 75,
-     "altura": 38
-    }
-   ],
+   "figuras": [],
    "paginas": [
-    21,
     22
    ],
    "resposta": "B",

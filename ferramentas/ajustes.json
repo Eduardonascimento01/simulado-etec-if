@@ -1,5 +1,5 @@
 {
- "_comentario": "Questões que vão como imagem do caderno (fórmula, símbolo químico com números pequenos). Formato: {\"codigo\": {\"numero\": \"imagem\"}}",
+ "_comentario": "Ajustes por questão. \"imagem\" = mostra a questão recortada do caderno (fórmulas, tabelas). \"figuras-da-N\" = usa também as figuras da questão N (gráfico que vale para duas). Formato: {\"codigo\": {\"numero\": \"regra\"}}",
  "etec-2026-2": {
   "10": "imagem",
   "13": "imagem"
@@ -26,5 +26,11 @@
   "21": "imagem",
   "22": "imagem",
   "33": "imagem"
+ },
+ "etec-2024-1": {
+  "27": "imagem",
+  "40": "imagem",
+  "42": "imagem",
+  "29": "figuras-da-28"
  }
 }
