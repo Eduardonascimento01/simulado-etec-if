@@ -267,7 +267,7 @@
   {
    "numero": 11,
    "apoio": "texto-10",
-   "enunciado": "Suponha que, na região do encéfalo, • todos os gliócitos são idênticos entre si e têm a mesma massa; e • todos os neurônios são idênticos entre si e têm a mesma massa.\n\nDesse modo, e utilizando os dados relativos ao cérebro e o cerebelo, seria possível montar um sistema de equações que permite descobrir a massa exata de um bilhão de neurônios (indicada pela letra N) e de um bilhão de gliócitos (representada pela letra G).\n\nEntre os sistemas de equações apresentados nas alternativas, assinale aquele que resolve a questão proposta no enunciado.",
+   "enunciado": "",
    "alternativas": {
     "A": "",
     "B": "",
@@ -277,9 +277,19 @@
    },
    "figuras": [
     {
-     "arquivo": "etec-2024-2-q11-07-0040.png",
-     "largura": 107,
-     "altura": 184
+     "arquivo": "etec-2024-2-q11-inteira-06l.png",
+     "largura": 352,
+     "altura": 149
+    },
+    {
+     "arquivo": "etec-2024-2-q11-inteira-06f.png",
+     "largura": 541,
+     "altura": 60
+    },
+    {
+     "arquivo": "etec-2024-2-q11-inteira-07l.png",
+     "largura": 195,
+     "altura": 188
     }
    ],
    "paginas": [
@@ -287,6 +297,7 @@
     7
    ],
    "resposta": "B",
+   "modo": "imagem",
    "competencia": "C1"
   },
   {
@@ -310,7 +321,7 @@
   {
    "numero": 13,
    "apoio": null,
-   "enunciado": "Para lidar com a questão do preconceito e discriminação contra as minorias, Stan Lee e Jack Kirby criaram, no universo dos quadrinhos, os “mutantes”: seres humanos que, em virtude de uma característica genética incomum, o “gene X”, desenvolviam capacidades extraordinárias quando alcançavam a adolescência. Lee e Kirby nomearam sua criação como os X-Men , um grupo que representava todas as minorias – negros, homossexuais, imigrantes, judeus, só para citar alguns – que sofriam de preconceito pela maioria dominante. <http://tinyurl.com/yrndd5sx> Acesso em: 10.01.2024. Adaptado. Cada alternativa apresenta um dito popular e sua respectiva interpretação.\n\nAssinale a alternativa em que o dito popular aponta a melhor atitude para evitar a questão que levou à criação dos X-Men .",
+   "enunciado": "",
    "alternativas": {
     "A": "",
     "B": "",
@@ -320,39 +331,41 @@
    },
    "figuras": [
     {
-     "arquivo": "etec-2024-2-q13-07-0514.png",
-     "largura": 491,
-     "altura": 237
+     "arquivo": "etec-2024-2-q13-inteira-07f.png",
+     "largura": 541,
+     "altura": 396
     }
    ],
    "paginas": [
     7
    ],
    "resposta": "A",
+   "modo": "imagem",
    "competencia": "C5"
   },
   {
    "numero": 14,
    "apoio": null,
-   "enunciado": "A definição de pressão diz que essa grandeza é dada pela razão da intensidade da força aplicada perpendicularmente sobre uma superfície e a área de aplicação dessa força. Matematicamente, temos: F P , em que P corresponde à pressão; F corresponde à intensidade da força; e A, à área da aplicação A dessa força.\n\nPor isso, objetos pontiagudos, como facas e agulhas, conseguem perfurar a pele facilmente devido à pressão exercida sobre a pele sem que haja a necessidade de aplicar muita força.\n\nAssinale a alternativa que preenche, correta e respectivamente, o texto.\n\n**I** Quando temos a intensidade da força constante, a pressão e a área são grandezas .................. proporcionais. Nesse contexto, quando uma faca está bem afiada, temos a .................. **I I** da área de aplicação dessa força, logo a pressão será .................. **I II** .",
+   "enunciado": "",
    "alternativas": {
-    "A": "__diretamente diminuição__",
-    "B": "__diretamente aumento__",
-    "C": "__inversamente diminuição__",
-    "D": "__inversamente aumento__",
-    "E": "__inversamente diminuição__"
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": "",
+    "E": ""
    },
    "figuras": [
     {
-     "arquivo": "etec-2024-2-q14-08-0275.png",
-     "largura": 391,
-     "altura": 126
+     "arquivo": "etec-2024-2-q14-inteira-08f.png",
+     "largura": 541,
+     "altura": 351
     }
    ],
    "paginas": [
     8
    ],
    "resposta": "C",
+   "modo": "imagem",
    "competencia": "C3"
   },
   {
@@ -430,102 +443,121 @@
   {
    "numero": 19,
    "apoio": "texto-18",
-   "enunciado": "Na fórmula molecular da água, a proporção entre o número de átomos de hidrogênio e de oxigênio é, respectivamente,",
+   "enunciado": "",
    "alternativas": {
-    "A": "__1 2__",
-    "B": "__2 1__",
-    "C": "__1 1__",
-    "D": "__27 4__",
-    "E": "__9 61__"
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": "",
+    "E": ""
    },
    "figuras": [
     {
-     "arquivo": "etec-2024-2-q19-10-0350.png",
-     "largura": 294,
-     "altura": 136
+     "arquivo": "etec-2024-2-q19-inteira-10l.png",
+     "largura": 360,
+     "altura": 196
+    },
+    {
+     "arquivo": "etec-2024-2-q19-inteira-10f.png",
+     "largura": 541,
+     "altura": 22
     }
    ],
    "paginas": [
     10
    ],
    "resposta": "B",
+   "modo": "imagem",
    "competencia": "C2"
   },
   {
    "numero": 20,
    "apoio": null,
-   "enunciado": "A temperatura ambiente confortável para o ser humano fica em torno de 20 a 35 graus Celsius. Por sua vez, a temperatura ideal do corpo humano é de 36,5 a 37 graus Celsius.\n\nNo corpo humano, há receptores que captam as variações de temperatura e ativam mecanismos para regular a temperatura do corpo. Logo, para manter a temperatura corporal estável, tem-se que produzir ou perder calor. Assinale a alternativa que preenche, correta e respectivamente, a frase apresentada.\n\nEm um dia muito quente, um dos mecanismos de troca de calor entre o corpo e o ambiente é a sudorese, por meio **I I I** da .................. da água presente no suor. Nesse processo, a água ................... calor do corpo e, consequentemente, .................. **I II** a temperatura corpórea.",
+   "enunciado": "",
    "alternativas": {
-    "A": "__condensação absorve__",
-    "B": "__condensação libera__",
-    "C": "__evaporação absorve__",
-    "D": "__evaporação absorve__",
-    "E": "__evaporação libera__"
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": "",
+    "E": ""
    },
    "figuras": [
     {
-     "arquivo": "etec-2024-2-q20-10-0612.png",
-     "largura": 391,
-     "altura": 100
+     "arquivo": "etec-2024-2-q20-inteira-10l.png",
+     "largura": 360,
+     "altura": 260
+    },
+    {
+     "arquivo": "etec-2024-2-q20-inteira-10f.png",
+     "largura": 541,
+     "altura": 230
     }
    ],
    "paginas": [
     10
    ],
    "resposta": "D",
+   "modo": "imagem",
    "competencia": "C2"
   },
   {
    "numero": 21,
    "apoio": null,
-   "enunciado": "Um elemento fundamental no metabolismo de quase todos os organismos vivos é o ferro. Ele é encontrado na hemoglobina e é responsável pelo transporte de oxigênio nas células vermelhas do sangue.\n\nConsidere um átomo do elemento ferro, no estado fundamental, que apresenta número atômico 26 (Z = 26) e número de massa 56 (A = 56).\n\nA partir dessas informações, assinale a alternativa que apresenta o número de partículas fundamentais presentes na estrutura desse átomo de ferro.",
+   "enunciado": "",
    "alternativas": {
-    "A": "__26 26__",
-    "B": "__26 26__",
-    "C": "__26 56__",
-    "D": "__56 56__",
-    "E": "__56 56__"
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": "",
+    "E": ""
    },
    "figuras": [
     {
-     "arquivo": "etec-2024-2-q21-11-0148.png",
-     "largura": 391,
-     "altura": 115
+     "arquivo": "etec-2024-2-q21-inteira-11l.png",
+     "largura": 352,
+     "altura": 233
+    },
+    {
+     "arquivo": "etec-2024-2-q21-inteira-11f.png",
+     "largura": 541,
+     "altura": 205
     }
    ],
    "paginas": [
     11
    ],
    "resposta": "A",
+   "modo": "imagem",
    "competencia": "C2"
   },
   {
    "numero": 22,
    "apoio": null,
-   "enunciado": "O sangue é um tecido vivo que circula pelo corpo, levando oxigênio e nutrientes a todos os órgãos.\n\nOs hemogramas são exames que permitem fazer uma avaliação do estado clínico dos pacientes, auxiliando no diagnóstico e no acompanhamento de alguns tipos de problemas de saúde.\n\nNo quadro, estão representados alguns resultados de hemogramas de três pacientes do sexo feminino. As análises desses resultados são feitas por meio da comparação com os valores de referência apresentados. Com base na análise dos resultados obtidos, assinale a alternativa que apresenta corretamente a paciente e sua respectiva alteração fisiológica.",
+   "enunciado": "",
    "alternativas": {
-    "A": "__(1) Aumento dos processos infecciosos e alérgicos.__",
-    "B": "__(2) Aumento da probabilidade de formação de coágulos no sangue.__",
-    "C": "__(3) Diminuição no transporte dos gases respiratórios.__",
-    "D": "__(2) Diminuição da produção de anticorpos.__",
-    "E": "__(1) Dificuldade de coagulação sanguínea.__"
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": "",
+    "E": ""
    },
    "figuras": [
     {
-     "arquivo": "etec-2024-2-q22-11-0394.png",
-     "largura": 463,
-     "altura": 149
+     "arquivo": "etec-2024-2-q22-inteira-11l.png",
+     "largura": 352,
+     "altura": 428
     },
     {
-     "arquivo": "etec-2024-2-q22-11-0599.png",
-     "largura": 385,
-     "altura": 112
+     "arquivo": "etec-2024-2-q22-inteira-11f.png",
+     "largura": 541,
+     "altura": 399
     }
    ],
    "paginas": [
     11
    ],
    "resposta": "E",
+   "modo": "imagem",
    "competencia": "C4"
   },
   {
@@ -575,21 +607,9 @@
     "D": "exotérmico, pois libera energia.",
     "E": "exotérmico, pois absorve energia."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2024-2-q25-13-0033.png",
-     "largura": 512,
-     "altura": 347
-    },
-    {
-     "arquivo": "etec-2024-2-q25-13-0079.png",
-     "largura": 205,
-     "altura": 286
-    }
-   ],
+   "figuras": [],
    "paginas": [
-    12,
-    13
+    12
    ],
    "resposta": "B",
    "competencia": "C3"
@@ -605,7 +625,18 @@
     "D": "linguagem denotativa com o intuito de dar sentido irônico aos termos “decisão” e “doar”.",
     "E": "verbos e pronomes que se referem ao leitor para convencê-lo a tomar uma iniciativa em relação ao tema."
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2024-2-q26-13-0033.png",
+     "largura": 512,
+     "altura": 347
+    },
+    {
+     "arquivo": "etec-2024-2-q26-13-0079.png",
+     "largura": 205,
+     "altura": 286
+    }
+   ],
    "paginas": [
     13
    ],
@@ -723,19 +754,26 @@
   {
    "numero": 33,
    "apoio": null,
-   "enunciado": "A NBR 9050 é uma norma brasileira que busca garantir que ambientes e serviços sejam inclusivos e acessíveis a todos.\n\nEm cinemas, por exemplo, ela prevê que a distância mínima para a localização dos espaços para pessoas em cadeira de rodas deve ser calculada a partir do limite superior da tela, como mostrado no esquema ilustrado na imagem.\n\n30o 1,15 m 1,20 m d Altura da tela Suponha que um cinema vá instalar uma tela com 17 m de altura e que os olhos do cadeirante estejam a 0,6 metros de distância da parede esquerda do esquema.\n\nNessas condições, para garantir o previsto na NBR e adotando tg 30° = , o comprimento **d** , indicado na imagem, deve medir, em metros,",
+   "enunciado": "",
    "alternativas": {
-    "A": "30,0.",
-    "B": "29,4.",
-    "C": "28,8.",
-    "D": "28,2.",
-    "E": "27,6."
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": "",
+    "E": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2024-2-q33-inteira-15f.png",
+     "largura": 541,
+     "altura": 438
+    }
+   ],
    "paginas": [
     15
    ],
    "resposta": "B",
+   "modo": "imagem",
    "competencia": "C1"
   },
   {

@@ -38,13 +38,7 @@
     "D": "leitores e autor; leitor; parte; e importância.",
     "E": "autor e leitores; humanidade; parte do oxigênio; e ameaças."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2023-1-q01-02-0483.png",
-     "largura": 527,
-     "altura": 48
-    }
-   ],
+   "figuras": [],
    "paginas": [
     2
    ],
@@ -64,14 +58,13 @@
    },
    "figuras": [
     {
-     "arquivo": "etec-2023-1-q02-03-0046.png",
+     "arquivo": "etec-2023-1-q02-02-0483.png",
      "largura": 527,
      "altura": 48
     }
    ],
    "paginas": [
-    2,
-    3
+    2
    ],
    "resposta": "C",
    "competencia": "C4"
@@ -87,7 +80,13 @@
     "D": "anúncio publicitário, por tentar convencer os consumidores a comprarem produtos feitos de materiais reutilizáveis.",
     "E": "campanha social, por apresentar informações a fim de mobilizar o público sobre a necessidade de proteger os oceanos."
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q03-03-0046.png",
+     "largura": 527,
+     "altura": 48
+    }
+   ],
    "paginas": [
     3
    ],
@@ -105,18 +104,7 @@
     "D": "os mares concentram todas as águas existentes no planeta Terra, daí o nome Planeta Azul.",
     "E": "os oceanos se diferenciam dos mares, pois aqueles têm maiores extensões que estes. Estamos longe de compreender a complexidade dos oceanos. Nesse sentido, Aquaman, herdeiro do trono de Atlantis, está entre os super-heróis que mais têm conhecimento sobre essa parte do nosso planeta. Além disso, o personagem já apareceu em filmes promovendo a coexistência entre diferentes povos, bem como a preservação do meio ambiente. Nas suas histórias, existem relatos de que o herói é capaz de atingir a velocidade de 3 mil metros por segundo quando está nadando, o que exigiria um gasto de 240 milhões de quilocalorias a cada segundo."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2023-1-q04-04-0029.png",
-     "largura": 384,
-     "altura": 55
-    },
-    {
-     "arquivo": "etec-2023-1-q04-04-0184.png",
-     "largura": 527,
-     "altura": 48
-    }
-   ],
+   "figuras": [],
    "paginas": [
     3,
     4
@@ -137,7 +125,12 @@
    },
    "figuras": [
     {
-     "arquivo": "etec-2023-1-q05-04-0474.png",
+     "arquivo": "etec-2023-1-q05-04-0029.png",
+     "largura": 384,
+     "altura": 55
+    },
+    {
+     "arquivo": "etec-2023-1-q05-04-0184.png",
      "largura": 527,
      "altura": 48
     }
@@ -161,14 +154,13 @@
    },
    "figuras": [
     {
-     "arquivo": "etec-2023-1-q06-05-0018.png",
+     "arquivo": "etec-2023-1-q06-04-0474.png",
      "largura": 527,
      "altura": 48
     }
    ],
    "paginas": [
-    4,
-    5
+    4
    ],
    "resposta": "A",
    "competencia": "C4"
@@ -186,17 +178,7 @@
    },
    "figuras": [
     {
-     "arquivo": "etec-2023-1-q07-05-0205.png",
-     "largura": 524,
-     "altura": 55
-    },
-    {
-     "arquivo": "etec-2023-1-q07-05-0209.png",
-     "largura": 518,
-     "altura": 306
-    },
-    {
-     "arquivo": "etec-2023-1-q07-05-0484.png",
+     "arquivo": "etec-2023-1-q07-05-0018.png",
      "largura": 527,
      "altura": 48
     }
@@ -220,14 +202,23 @@
    },
    "figuras": [
     {
-     "arquivo": "etec-2023-1-q08-06-0046.png",
+     "arquivo": "etec-2023-1-q08-05-0205.png",
+     "largura": 524,
+     "altura": 55
+    },
+    {
+     "arquivo": "etec-2023-1-q08-05-0209.png",
+     "largura": 518,
+     "altura": 306
+    },
+    {
+     "arquivo": "etec-2023-1-q08-05-0484.png",
      "largura": 527,
      "altura": 48
     }
    ],
    "paginas": [
-    5,
-    6
+    5
    ],
    "resposta": "C",
    "competencia": "C2"
@@ -245,7 +236,7 @@
    },
    "figuras": [
     {
-     "arquivo": "etec-2023-1-q09-06-0262.png",
+     "arquivo": "etec-2023-1-q09-06-0046.png",
      "largura": 527,
      "altura": 48
     }
@@ -269,19 +260,18 @@
    },
    "figuras": [
     {
+     "arquivo": "etec-2023-1-q10-06-0262.png",
+     "largura": 527,
+     "altura": 48
+    },
+    {
      "arquivo": "etec-2023-1-q10-06-0326.png",
      "largura": 532,
      "altura": 221
-    },
-    {
-     "arquivo": "etec-2023-1-q10-07-0045.png",
-     "largura": 527,
-     "altura": 48
     }
    ],
    "paginas": [
-    6,
-    7
+    6
    ],
    "resposta": "C",
    "competencia": "C5"
@@ -299,19 +289,18 @@
    },
    "figuras": [
     {
+     "arquivo": "etec-2023-1-q11-07-0045.png",
+     "largura": 527,
+     "altura": 48
+    },
+    {
      "arquivo": "etec-2023-1-q11-07-0110.png",
      "largura": 452,
      "altura": 405
-    },
-    {
-     "arquivo": "etec-2023-1-q11-08-0046.png",
-     "largura": 527,
-     "altura": 48
     }
    ],
    "paginas": [
-    7,
-    8
+    7
    ],
    "resposta": "D",
    "competencia": "C1"
@@ -337,16 +326,10 @@
      "arquivo": "etec-2023-1-q12-inteira-08f.png",
      "largura": 555,
      "altura": 545
-    },
-    {
-     "arquivo": "etec-2023-1-q12-inteira-09f.png",
-     "largura": 555,
-     "altura": 52
     }
    ],
    "paginas": [
-    8,
-    9
+    8
    ],
    "resposta": "D",
    "modo": "imagem",
@@ -365,12 +348,18 @@
    },
    "figuras": [
     {
-     "arquivo": "etec-2023-1-q13-09-0248.png",
+     "arquivo": "etec-2023-1-q13-08-0397.png",
+     "largura": 384,
+     "altura": 55
+    },
+    {
+     "arquivo": "etec-2023-1-q13-09-0046.png",
      "largura": 527,
      "altura": 48
     }
    ],
    "paginas": [
+    8,
     9
    ],
    "resposta": "D",
@@ -389,7 +378,7 @@
    },
    "figuras": [
     {
-     "arquivo": "etec-2023-1-q14-09-0404.png",
+     "arquivo": "etec-2023-1-q14-09-0248.png",
      "largura": 527,
      "altura": 48
     }
@@ -411,7 +400,13 @@
     "D": "as algas sargaços são utilizadas como matéria-prima na fabricação de papel, antibióticos, cosméticos e sabão; na fermentação alcoólica para a produção de vinho e saquê; e na reciclagem do lixo.",
     "E": "as algas sargaços provocam o fenômeno denominado maré vermelha, responsável pela mortandade de peixes, de gaivotas e de outros animais, devido às substâncias tóxicas eliminadas na água."
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q15-09-0404.png",
+     "largura": 527,
+     "altura": 48
+    }
+   ],
    "paginas": [
     9,
     10
@@ -430,16 +425,9 @@
     "D": "a pesca predatória ocorre quando a remoção de uma espécie de peixe é feita em um ritmo maior do que a taxa de reprodução da espécie para repor sua população.",
     "E": "os plásticos, dentre os diversos tipos de poluentes que afetam os mares, têm a grande vantagem de permanecer pouco tempo no ambiente."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2023-1-q16-11-0040.png",
-     "largura": 527,
-     "altura": 48
-    }
-   ],
+   "figuras": [],
    "paginas": [
-    10,
-    11
+    10
    ],
    "resposta": "D",
    "competencia": "C5"
@@ -457,7 +445,7 @@
    },
    "figuras": [
     {
-     "arquivo": "etec-2023-1-q17-11-0341.png",
+     "arquivo": "etec-2023-1-q17-11-0040.png",
      "largura": 527,
      "altura": 48
     }
@@ -479,7 +467,13 @@
     "D": "A utilização de sacolinhas plásticas para empacotar as compras no supermercado, pois não prejudicam o meio ambiente e são recicladas para a alimentação da fauna marinha.",
     "E": "O estímulo à produção de objetos descartáveis a fim de diminuir o consumo de recursos naturais e de reduzir o volume de lixo no ambiente."
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q18-11-0341.png",
+     "largura": 527,
+     "altura": 48
+    }
+   ],
    "paginas": [
     11
    ],
@@ -497,13 +491,7 @@
     "D": "o avanço da Inglaterra sobre os territórios conquistados pelos portugueses; e a Guerra dos Cem Anos.",
     "E": "a assinatura do Tratado de Tordesilhas; e a chegada dos portugueses ao território do atual Brasil."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2023-1-q19-12-0316.png",
-     "largura": 527,
-     "altura": 48
-    }
-   ],
+   "figuras": [],
    "paginas": [
     12
    ],
@@ -523,24 +511,14 @@
    },
    "figuras": [
     {
-     "arquivo": "etec-2023-1-q20-inteira-12l.png",
-     "largura": 311,
-     "altura": 393
-    },
-    {
      "arquivo": "etec-2023-1-q20-inteira-12f.png",
      "largura": 555,
-     "altura": 23
-    },
-    {
-     "arquivo": "etec-2023-1-q20-inteira-12r.png",
-     "largura": 252,
-     "altura": 323
+     "altura": 393
     },
     {
      "arquivo": "etec-2023-1-q20-inteira-13f.png",
      "largura": 555,
-     "altura": 506
+     "altura": 363
     }
    ],
    "paginas": [
@@ -564,14 +542,18 @@
    },
    "figuras": [
     {
-     "arquivo": "etec-2023-1-q21-14-0041.png",
+     "arquivo": "etec-2023-1-q21-13-0040.png",
+     "largura": 333,
+     "altura": 55
+    },
+    {
+     "arquivo": "etec-2023-1-q21-13-0495.png",
      "largura": 527,
      "altura": 48
     }
    ],
    "paginas": [
-    13,
-    14
+    13
    ],
    "resposta": "E",
    "competencia": "C3"
@@ -587,7 +569,13 @@
     "D": "químico, denominado evaporação.",
     "E": "químico, denominado ebulição."
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q22-14-0041.png",
+     "largura": 527,
+     "altura": 48
+    }
+   ],
    "paginas": [
     14
    ],
@@ -605,13 +593,7 @@
     "D": "3,00.",
     "E": "4,50."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2023-1-q23-14-0499.png",
-     "largura": 527,
-     "altura": 48
-    }
-   ],
+   "figuras": [],
    "paginas": [
     14
    ],
@@ -631,14 +613,13 @@
    },
    "figuras": [
     {
-     "arquivo": "etec-2023-1-q24-15-0022.png",
+     "arquivo": "etec-2023-1-q24-14-0499.png",
      "largura": 527,
      "altura": 48
     }
    ],
    "paginas": [
-    14,
-    15
+    14
    ],
    "resposta": "A",
    "competencia": "C2"
@@ -655,6 +636,11 @@
     "E": "a dilatação sofrida por um corpo quando ele se encontra no fundo do oceano."
    },
    "figuras": [
+    {
+     "arquivo": "etec-2023-1-q25-15-0022.png",
+     "largura": 527,
+     "altura": 48
+    },
     {
      "arquivo": "etec-2023-1-q25-15-0084.png",
      "largura": 418,
@@ -696,16 +682,9 @@
     "D": "o mar Mediterrâneo foi largamente navegado pelos povos antigos, que estabeleceram contatos e miscigenaram suas culturas.",
     "E": "devido à sua forte interação, os vários povos antigos mantiveram a pureza de suas tradições e de suas culturas."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2023-1-q27-17-0023.png",
-     "largura": 527,
-     "altura": 48
-    }
-   ],
+   "figuras": [],
    "paginas": [
-    16,
-    17
+    16
    ],
    "resposta": "D",
    "competencia": "C1"
@@ -723,7 +702,7 @@
    },
    "figuras": [
     {
-     "arquivo": "etec-2023-1-q28-17-0414.png",
+     "arquivo": "etec-2023-1-q28-17-0023.png",
      "largura": 527,
      "altura": 48
     }
@@ -745,7 +724,13 @@
     "D": "subir rapidamente até o nível do mar para diminuir a pressão o mais rápido possível.",
     "E": "subir lentamente até o nível do mar para que a pressão varie o mínimo possível ao longo do tempo."
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q29-17-0414.png",
+     "largura": 527,
+     "altura": 48
+    }
+   ],
    "paginas": [
     17
    ],
@@ -772,7 +757,7 @@
     {
      "arquivo": "etec-2023-1-q30-inteira-18f.png",
      "largura": 555,
-     "altura": 538
+     "altura": 466
     }
    ],
    "paginas": [
@@ -795,14 +780,18 @@
    },
    "figuras": [
     {
-     "arquivo": "etec-2023-1-q31-19-0022.png",
+     "arquivo": "etec-2023-1-q31-18-0350.png",
+     "largura": 384,
+     "altura": 55
+    },
+    {
+     "arquivo": "etec-2023-1-q31-18-0558.png",
      "largura": 527,
      "altura": 48
     }
    ],
    "paginas": [
-    18,
-    19
+    18
    ],
    "resposta": "A",
    "competencia": "C4"
@@ -819,6 +808,11 @@
     "E": "0,5."
    },
    "figuras": [
+    {
+     "arquivo": "etec-2023-1-q32-19-0022.png",
+     "largura": 527,
+     "altura": 48
+    },
     {
      "arquivo": "etec-2023-1-q32-19-0098.png",
      "largura": 310,
@@ -856,17 +850,7 @@
     {
      "arquivo": "etec-2023-1-q33-inteira-20f.png",
      "largura": 555,
-     "altura": 366
-    },
-    {
-     "arquivo": "etec-2023-1-q33-inteira-20l.png",
-     "largura": 280,
      "altura": 237
-    },
-    {
-     "arquivo": "etec-2023-1-q33-inteira-20r.png",
-     "largura": 283,
-     "altura": 170
     }
    ],
    "paginas": [
@@ -890,7 +874,12 @@
    },
    "figuras": [
     {
-     "arquivo": "etec-2023-1-q34-20-0540.png",
+     "arquivo": "etec-2023-1-q34-20-0041.png",
+     "largura": 384,
+     "altura": 55
+    },
+    {
+     "arquivo": "etec-2023-1-q34-20-0356.png",
      "largura": 527,
      "altura": 48
     }
@@ -912,7 +901,13 @@
     "D": "“quanto” pode ser substituído por “embora” na passagem “quanto mais miséria tem”.",
     "E": "o gerúndio em “pintando” e “segurando” expressa ações concluídas no passado."
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q35-20-0540.png",
+     "largura": 527,
+     "altura": 48
+    }
+   ],
    "paginas": [
     20
    ],
@@ -930,13 +925,7 @@
     "D": "",
     "E": ""
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2023-1-q36-21-0332.png",
-     "largura": 527,
-     "altura": 48
-    }
-   ],
+   "figuras": [],
    "paginas": [
     21
    ],
@@ -954,7 +943,13 @@
     "D": "3,0×101.",
     "E": "3,0×100."
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q37-21-0332.png",
+     "largura": 527,
+     "altura": 48
+    }
+   ],
    "paginas": [
     21
    ],
@@ -972,13 +967,7 @@
     "D": "áreas de proteção permanente, além de serem fundamentais para a reprodução de diversas espécies de peixes e crustáceos.",
     "E": "encontrados nas regiões litorâneas do Brasil, principalmente nos estados de Tocantins e Goiás."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2023-1-q38-22-0357.png",
-     "largura": 527,
-     "altura": 48
-    }
-   ],
+   "figuras": [],
    "paginas": [
     21,
     22
@@ -999,14 +988,14 @@
    },
    "figuras": [
     {
+     "arquivo": "etec-2023-1-q39-22-0357.png",
+     "largura": 527,
+     "altura": 48
+    },
+    {
      "arquivo": "etec-2023-1-q39-22-0410.png",
      "largura": 433,
      "altura": 302
-    },
-    {
-     "arquivo": "etec-2023-1-q39-23-0175.png",
-     "largura": 527,
-     "altura": 48
     }
    ],
    "paginas": [
@@ -1029,24 +1018,14 @@
    },
    "figuras": [
     {
+     "arquivo": "etec-2023-1-q40-23-0175.png",
+     "largura": 527,
+     "altura": 48
+    },
+    {
      "arquivo": "etec-2023-1-q40-23-0238.png",
      "largura": 561,
      "altura": 235
-    },
-    {
-     "arquivo": "etec-2023-1-q40-24-0153.png",
-     "largura": 554,
-     "altura": 88
-    },
-    {
-     "arquivo": "etec-2023-1-q40-24-0261.png",
-     "largura": 552,
-     "altura": 171
-    },
-    {
-     "arquivo": "etec-2023-1-q40-24-0451.png",
-     "largura": 551,
-     "altura": 201
     }
    ],
    "paginas": [

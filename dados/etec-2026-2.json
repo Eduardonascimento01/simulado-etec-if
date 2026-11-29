@@ -564,16 +564,10 @@
      "arquivo": "etec-2026-2-q25-11-0358.png",
      "largura": 264,
      "altura": 136
-    },
-    {
-     "arquivo": "etec-2026-2-q25-12-0029.png",
-     "largura": 513,
-     "altura": 44
     }
    ],
    "paginas": [
-    11,
-    12
+    11
    ],
    "resposta": "B",
    "competencia": "C1"
@@ -590,6 +584,11 @@
     "E": "650 m2"
    },
    "figuras": [
+    {
+     "arquivo": "etec-2026-2-q26-12-0029.png",
+     "largura": 513,
+     "altura": 44
+    },
     {
      "arquivo": "etec-2026-2-q26-12-0172.png",
      "largura": 399,

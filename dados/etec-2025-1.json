@@ -919,19 +919,9 @@
    },
    "figuras": [
     {
-     "arquivo": "etec-2025-1-q41-inteira-19l.png",
-     "largura": 317,
-     "altura": 191
-    },
-    {
      "arquivo": "etec-2025-1-q41-inteira-19f.png",
      "largura": 541,
-     "altura": 22
-    },
-    {
-     "arquivo": "etec-2025-1-q41-inteira-19r.png",
-     "largura": 232,
-     "altura": 29
+     "altura": 191
     }
    ],
    "paginas": [

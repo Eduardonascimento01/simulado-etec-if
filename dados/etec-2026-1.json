@@ -753,19 +753,9 @@
    },
    "figuras": [
     {
-     "arquivo": "etec-2026-1-q36-inteira-17r.png",
-     "largura": 260,
-     "altura": 160
-    },
-    {
-     "arquivo": "etec-2026-1-q36-inteira-17l.png",
-     "largura": 289,
-     "altura": 46
-    },
-    {
      "arquivo": "etec-2026-1-q36-inteira-17f.png",
      "largura": 541,
-     "altura": 87
+     "altura": 174
     }
    ],
    "paginas": [

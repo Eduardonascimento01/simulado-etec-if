@@ -461,19 +461,9 @@
    },
    "figuras": [
     {
-     "arquivo": "ifsp-2023-2-q24-inteira-11l.png",
-     "largura": 281,
-     "altura": 365
-    },
-    {
      "arquivo": "ifsp-2023-2-q24-inteira-11f.png",
      "largura": 555,
-     "altura": 318
-    },
-    {
-     "arquivo": "ifsp-2023-2-q24-inteira-11r.png",
-     "largura": 282,
-     "altura": 22
+     "altura": 365
     }
    ],
    "paginas": [
@@ -510,14 +500,9 @@
    },
    "figuras": [
     {
-     "arquivo": "ifsp-2023-2-q26-inteira-11r.png",
-     "largura": 282,
+     "arquivo": "ifsp-2023-2-q26-inteira-11f.png",
+     "largura": 555,
      "altura": 422
-    },
-    {
-     "arquivo": "ifsp-2023-2-q26-inteira-11l.png",
-     "largura": 281,
-     "altura": 56
     },
     {
      "arquivo": "ifsp-2023-2-q26-inteira-12l.png",

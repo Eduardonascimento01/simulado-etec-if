@@ -140,13 +140,7 @@
     "D": "árvores de médio e grande porte, com folhas largas e perenes; vários tipos de flores e frutos; além de diversos tipos de arbustos, trepadeiras, cipós e planta epífitas.",
     "E": "gramíneas; plantas herbáceas; leguminosas; algumas árvores de pequeno porte; além da presença de matas ciliares e algumas árvores decíduas."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2024-1-q04-03-0714.png",
-     "largura": 75,
-     "altura": 38
-    }
-   ],
+   "figuras": [],
    "paginas": [
     3
    ],
@@ -164,8 +158,15 @@
     "D": "a Amazônia é alvo de exploração pelo caráter único de suas riquezas, ação facilitada pela ausência de medidas efetivas de proteção.",
     "E": "os ataques à Floresta Amazônica, além de esporádicos, acarretam consequências reversíveis e restritas à fauna local."
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2024-1-q05-03-0714.png",
+     "largura": 75,
+     "altura": 38
+    }
+   ],
    "paginas": [
+    3,
     4
    ],
    "resposta": "D",
@@ -218,13 +219,7 @@
     "D": "apresentam fecundação externa, com desenvolvimento indireto por meio de fase larval, seguida de metamorfose.",
     "E": "possuem bexiga natatória, que é um órgão responsável pela manutenção do equilíbrio hidrostático."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2024-1-q08-05-0714.png",
-     "largura": 75,
-     "altura": 38
-    }
-   ],
+   "figuras": [],
    "paginas": [
     5
    ],
@@ -242,8 +237,15 @@
     "D": "países que emitem gases do efeito estufa em excesso podem adquirir créditos de carbono como forma de compensação.",
     "E": "cada tonelada de gases do efeito estufa não emitida, como dióxido de carbono e metano, equivale a 1 crédito de carbono."
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2024-1-q09-05-0714.png",
+     "largura": 75,
+     "altura": 38
+    }
+   ],
    "paginas": [
+    5,
     6
    ],
    "resposta": "D",
@@ -301,11 +303,6 @@
      "arquivo": "etec-2024-1-q12-07-0104.png",
      "largura": 434,
      "altura": 451
-    },
-    {
-     "arquivo": "etec-2024-1-q12-07-0714.png",
-     "largura": 75,
-     "altura": 38
     }
    ],
    "paginas": [
@@ -325,8 +322,15 @@
     "D": "28.",
     "E": "32."
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2024-1-q13-07-0714.png",
+     "largura": 75,
+     "altura": 38
+    }
+   ],
    "paginas": [
+    7,
     8
    ],
    "resposta": "B",
@@ -415,13 +419,7 @@
     "D": "mais oriental do território brasileiro, a Ponta do Seixas.",
     "E": "mais meridional do território brasileiro, o Arroio Chuí."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2024-1-q18-09-0714.png",
-     "largura": 75,
-     "altura": 38
-    }
-   ],
+   "figuras": [],
    "paginas": [
     9
    ],
@@ -439,8 +437,15 @@
     "D": "a forma de divulgação da cultura dos povos originários para o restante da sociedade deve restringir-se à oralidade.",
     "E": "o equilíbrio na relação entre natureza e homem é base e garantia da manutenção da cultura Yanomami."
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2024-1-q19-09-0714.png",
+     "largura": 75,
+     "altura": 38
+    }
+   ],
    "paginas": [
+    9,
     10
    ],
    "resposta": "E",
@@ -493,13 +498,7 @@
     "D": "as vivências e práticas na floresta proporcionaram a Chico Mendes uma série de saberes os quais o levaram a formular uma teoria ambiental, que, mais tarde, foi comprovada por outras pessoas.",
     "E": "Chico Mendes passou toda a sua vida isolado na floresta, sem estabelecer contatos com outras partes do Brasil e do mundo e, por isso, não foi bem sucedido em sua luta."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2024-1-q22-11-0714.png",
-     "largura": 75,
-     "altura": 38
-    }
-   ],
+   "figuras": [],
    "paginas": [
     11
    ],
@@ -517,8 +516,15 @@
     "D": "os insetos transmissores, conhecidos popularmente como barbeiros, e outras várias espécies diferentes, após o desmatamento, teriam ficado altamente eficientes para a transmissão dessa doença.",
     "E": "as condições ambientais nas regiões desmatadas da floresta, tais como temperaturas muito baixas e baixos índices pluviométricos, junto com a ausência dos insetos transmissores, teriam aumentado a incidência dessa doença."
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2024-1-q23-11-0714.png",
+     "largura": 75,
+     "altura": 38
+    }
+   ],
    "paginas": [
+    11,
     12
    ],
    "resposta": "B",
@@ -595,21 +601,9 @@
     "D": "2,50.",
     "E": "3,13."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2024-1-q27-13-0714.png",
-     "largura": 75,
-     "altura": 38
-    },
-    {
-     "arquivo": "etec-2024-1-q27-14-0041.png",
-     "largura": 514,
-     "altura": 323
-    }
-   ],
+   "figuras": [],
    "paginas": [
-    13,
-    14
+    13
    ],
    "resposta": "B",
    "competencia": "C4"
@@ -625,8 +619,20 @@
     "D": "menor que 2 000 km² .",
     "E": "menor que 3 000 km² ."
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2024-1-q28-13-0714.png",
+     "largura": 75,
+     "altura": 38
+    },
+    {
+     "arquivo": "etec-2024-1-q28-14-0041.png",
+     "largura": 514,
+     "altura": 323
+    }
+   ],
    "paginas": [
+    13,
     14
    ],
    "resposta": "E",
@@ -697,13 +703,7 @@
     "D": "derivam de árvores da Mata Tropical Atlântica, encravadas no alto da Cordilheira dos Andes e no Chaco paraguaio.",
     "E": "nascem no oceano Atlântico e percorrem todo o litoral ocidental brasileiro até atingir as áreas situadas no centro-sul do Brasil."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2024-1-q32-15-0714.png",
-     "largura": 75,
-     "altura": 38
-    }
-   ],
+   "figuras": [],
    "paginas": [
     15
    ],
@@ -721,8 +721,15 @@
     "D": "aumentar o consumo de carne bovina, pois, na criação extensiva de gado, as florestas são derrubadas para dar espaço ao pasto.",
     "E": "plantar árvores nativas, com autorização de órgãos responsáveis, para ajudar no reflorestamento de áreas urbanas e rurais."
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2024-1-q33-15-0714.png",
+     "largura": 75,
+     "altura": 38
+    }
+   ],
    "paginas": [
+    15,
     16
    ],
    "resposta": "E",
@@ -794,13 +801,7 @@
     "D": "alguns químicos procuram isolar e determinar a estrutura das moléculas; e outros procuram produzi-las em laboratório.",
     "E": "os biólogos participam do isolamento, da determinação das estruturas moleculares e da análise das atividades biológicas dessas estruturas."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2024-1-q37-17-0714.png",
-     "largura": 75,
-     "altura": 38
-    }
-   ],
+   "figuras": [],
    "paginas": [
     17
    ],
@@ -818,8 +819,15 @@
     "D": "o ápice do Ciclo da Borracha na Amazônia coincidiu com a introdução de capitais estrangeiros no Brasil, no governo de Juscelino Kubitschek, para estimular o setor de transporte, principalmente para a instalação da indústria automobilística na região metropolitana de São Paulo.",
     "E": "a alta demanda de látex da Amazônia, no período chamado de Ciclo da Borracha, deve-se à dinâmica da indústria nacional de pneus que, além de produzir para o mercado interno, também exportava seus produtos para Estados Unidos, França, Argentina e México."
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2024-1-q38-17-0714.png",
+     "largura": 75,
+     "altura": 38
+    }
+   ],
    "paginas": [
+    17,
     18
    ],
    "resposta": "A",
@@ -890,13 +898,7 @@
     "D": "",
     "E": ""
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2024-1-q42-19-0714.png",
-     "largura": 75,
-     "altura": 38
-    }
-   ],
+   "figuras": [],
    "paginas": [
     19
    ],
@@ -914,8 +916,15 @@
     "D": "CaCO₃",
     "E": "NaC₂"
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2024-1-q43-19-0714.png",
+     "largura": 75,
+     "altura": 38
+    }
+   ],
    "paginas": [
+    19,
     20
    ],
    "resposta": "D",
@@ -932,13 +941,7 @@
     "D": "animal, portanto de fonte renovável.",
     "E": "vegetal, portanto de fonte renovável."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2024-1-q44-20-0485.png",
-     "largura": 538,
-     "altura": 267
-    }
-   ],
+   "figuras": [],
    "paginas": [
     20
    ],
@@ -957,6 +960,11 @@
     "E": "confiar nos instintos e aceitar, indiscriminadamente, qualquer opinião dada por indivíduos da mesma área de atuação."
    },
    "figuras": [
+    {
+     "arquivo": "etec-2024-1-q45-20-0485.png",
+     "largura": 538,
+     "altura": 267
+    },
     {
      "arquivo": "etec-2024-1-q45-20-0527.png",
      "largura": 496,
@@ -981,13 +989,7 @@
     "D": "As rãs da família Dendrobatidae são venenosas, porque produzem potentes toxinas que são inoculadas nos predadores por meio de ferrões ao serem pressionadas.",
     "E": "As aranhas e os escorpiões são animais peçonhentos, porque, quando pressionados ou atacados, eliminam, passivamente por contato, substâncias tóxicas sobre suas presas."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2024-1-q46-21-0714.png",
-     "largura": 75,
-     "altura": 38
-    }
-   ],
+   "figuras": [],
    "paginas": [
     21
    ],
@@ -1005,8 +1007,15 @@
     "D": "pela exigência da realização de eleições diretas ao cargo de presidente da República, suspensas durante o período da ditadura civil-militar.",
     "E": "pelas demandas trabalhistas como melhores salários, jornada de trabalho de oito horas, direito a férias e fim do trabalho infantil, entre outras."
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2024-1-q47-21-0714.png",
+     "largura": 75,
+     "altura": 38
+    }
+   ],
    "paginas": [
+    21,
     22
    ],
    "resposta": "B",
@@ -1041,13 +1050,7 @@
     "D": "Estrada Velha de Santos, usada por carros de boi para o transporte de mercadorias entre o porto de Santos e a cidade de São Paulo.",
     "E": "Rodovia BR–116, a maior estrada totalmente pavimentada do Brasil, que percorre 10 estados e se encerra no Rio Grande do Sul, já na fronteira com o Uruguai."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2024-1-q49-23-0302.png",
-     "largura": 282,
-     "altura": 276
-    }
-   ],
+   "figuras": [],
    "paginas": [
     23
    ],
@@ -1067,9 +1070,9 @@
    },
    "figuras": [
     {
-     "arquivo": "etec-2024-1-q50-23-0714.png",
-     "largura": 75,
-     "altura": 38
+     "arquivo": "etec-2024-1-q50-23-0302.png",
+     "largura": 282,
+     "altura": 276
     }
    ],
    "paginas": [

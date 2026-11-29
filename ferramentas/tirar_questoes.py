@@ -381,6 +381,17 @@ def questao_em_imagem(q, codigo, paginas_pdf, letras):
         else:
             col = 'L' if (it['x0'] + it['x1']) / 2 < vao else 'R'
         grupos.setdefault((it['pagina'], col), []).append(it)
+    # se na mesma página as "colunas" se sobrepõem na altura, é uma página de 1 coluna só: junta tudo num recorte inteiro
+    for pag in {p for p, _ in grupos}:
+        partes = {c: grupos[(pag, c)] for c in 'LRF' if (pag, c) in grupos}
+        if 'L' in partes and 'R' in partes:
+            faixa = lambda its: (min(i['top'] for i in its), max(i['bottom'] for i in its))
+            (a0, a1), (b0, b1) = faixa(partes['L']), faixa(partes['R'])
+            if a0 < b1 and b0 < a1:
+                juntos = sum(partes.values(), [])
+                for c in partes:
+                    del grupos[(pag, c)]
+                grupos[(pag, 'F')] = juntos
     imagens = []
     for (pag, col), its in sorted(grupos.items(), key=lambda kv: (kv[0][0], min(i['top'] for i in kv[1]))):
         pagina = paginas_pdf[pag]
@@ -409,6 +420,7 @@ def montar(itens, tipo, codigo, paginas_pdf):
         return {'arquivo': nome, 'largura': round(caixa[2] - caixa[0]), 'altura': round(caixa[3] - caixa[1])}
 
     pular = 0
+    pendentes = []
     for k, item in enumerate(itens):
         if pular:                                    # linha que já entrou na chamada do texto de apoio
             pular -= 1
@@ -422,6 +434,10 @@ def montar(itens, tipo, codigo, paginas_pdf):
             atual = {'numero': esperado, '_linhas_enun': [], '_alts': {}, '_letra': None, 'figuras': [], 'apoio': None, 'paginas': {item['pagina']}, '_itens': [item]}
             if apoio_atual and apoio_atual['de'] <= esperado <= apoio_atual['ate']:
                 atual['apoio'] = apoio_atual['id']
+            for f in pendentes:                     # figuras que ficaram "no meio do caminho" entre duas questões
+                atual['figuras'].append(salvar_figura(f, f"q{esperado:02d}"))
+                atual['paginas'].add(f['pagina'])
+            pendentes = []
             questoes.append(atual)
             esperado += 1
             continue
@@ -454,6 +470,10 @@ def montar(itens, tipo, codigo, paginas_pdf):
                     apoio_atual['_linhas'].append(item)
                 else:
                     apoio_atual['figuras'].append(salvar_figura(item, apoio_atual['id']))
+            continue
+        if item['tipo_item'] == 'figura' and atual['_letra'] == ('E' if tipo == 'etec' else 'Z'):
+            # figura depois da última alternativa: é da próxima questão (ex: cartaz das questões 26 a 28)
+            pendentes.append(item)
             continue
         atual['paginas'].add(item['pagina'])
         atual['_itens'].append(item)
