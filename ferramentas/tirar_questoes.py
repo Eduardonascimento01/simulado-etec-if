@@ -339,6 +339,8 @@ def paragrafos(linhas):
     if atual:
         blocos.append(atual)
     limpo = [re.sub(r'\s+', ' ', b).strip() for b in blocos]
+    # cabeçalho da folha de respostas grudado no fim da última questão
+    limpo = [re.sub(r'\s*Vestibulinho \d\S* SEM/\d{4}.*$', '', b) for b in limpo]
     # parágrafo que é só o número da página ("**3**") não é conteúdo
     limpo = [b for b in limpo if not re.fullmatch(r'\**\d{1,2}( \d{1,2})?\**', b)]
     # emenda marcações vizinhas: "**a** **b**" -> "**a b**"

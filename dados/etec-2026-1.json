@@ -100,45 +100,31 @@
   {
    "numero": 3,
    "apoio": "texto-02",
-   "enunciado": "Com base nos dados sobre as raças, assinale a alternativa que apresenta o gráfico de setor que melhor representa a distribuição de cães-guia.",
+   "enunciado": "",
    "alternativas": {
     "A": "",
     "B": "",
-    "C": "Outras raças",
+    "C": "",
     "D": "",
     "E": ""
    },
    "figuras": [
     {
-     "arquivo": "etec-2026-1-q03-03-0109.png",
-     "largura": 208,
-     "altura": 98
+     "arquivo": "etec-2026-1-q03-inteira-03l.png",
+     "largura": 308,
+     "altura": 639
     },
     {
-     "arquivo": "etec-2026-1-q03-03-0235.png",
-     "largura": 223,
-     "altura": 92
-    },
-    {
-     "arquivo": "etec-2026-1-q03-03-0358.png",
-     "largura": 226,
-     "altura": 91
-    },
-    {
-     "arquivo": "etec-2026-1-q03-03-0492.png",
-     "largura": 199,
-     "altura": 107
-    },
-    {
-     "arquivo": "etec-2026-1-q03-03-0614.png",
-     "largura": 223,
-     "altura": 89
+     "arquivo": "etec-2026-1-q03-inteira-03f.png",
+     "largura": 541,
+     "altura": 646
     }
    ],
    "paginas": [
     3
    ],
    "resposta": "D",
+   "modo": "imagem",
    "competencia": "C2"
   },
   {
@@ -348,19 +334,26 @@
   {
    "numero": 15,
    "apoio": "texto-15",
-   "enunciado": "O principal produto gasoso formado no processo mencionado é",
+   "enunciado": "",
    "alternativas": {
-    "A": "dióxido de carbono (CO ).",
-    "B": "monóxido de carbono (CO).",
-    "C": "nitrogênio (N ).",
-    "D": "hidrogênio (H ).",
-    "E": "ozônio (O )."
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": "",
+    "E": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2026-1-q15-inteira-09l.png",
+     "largura": 353,
+     "altura": 131
+    }
+   ],
    "paginas": [
     9
    ],
    "resposta": "A",
+   "modo": "imagem",
    "competencia": "C2"
   },
   {
@@ -720,37 +713,66 @@
   {
    "numero": 35,
    "apoio": null,
-   "enunciado": "A hemoglobina é uma proteína presente no sangue de animais vertebrados. Ela contém ferro, que é responsável pelo transporte de oxigênio e é representado por: Fe .\n\nSobre esse elemento, é correto afirmar que apresenta",
+   "enunciado": "",
    "alternativas": {
-    "A": "número de massa 56.",
-    "B": "número atômico 30.",
-    "C": "30 prótons.",
-    "D": "56 elétrons.",
-    "E": "26 nêutrons."
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": "",
+    "E": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2026-1-q35-inteira-17l.png",
+     "largura": 289,
+     "altura": 159
+    },
+    {
+     "arquivo": "etec-2026-1-q35-inteira-17f.png",
+     "largura": 541,
+     "altura": 22
+    }
+   ],
    "paginas": [
     17
    ],
    "resposta": "A",
+   "modo": "imagem",
    "competencia": "C2"
   },
   {
    "numero": 36,
    "apoio": "texto-36",
-   "enunciado": "Baseando-se no texto, é correto afirmar que <https://tinyurl.com/2nyw4rb9> Acesso em: 10.04.2025. Adaptado.",
+   "enunciado": "",
    "alternativas": {
-    "A": "os feromônios são compostos produzidos por alguns animais, não sendo encontrados nos seres humanos.",
-    "B": "não é possível produzir feromônios em laboratório para usos específicos.",
-    "C": "utiliza-se, na agricultura, o feromônio de trilha do percevejo escuro para atrair predadores desse inseto.",
-    "D": "o feromônio sintetizado para controlar pragas no milho apresenta fórmula molecular C H O . 8 16 2",
-    "E": "o feromônio representado tem, em sua estrutura, 15 átomos de hidrogênio e um átomo de oxigênio."
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": "",
+    "E": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2026-1-q36-inteira-17r.png",
+     "largura": 260,
+     "altura": 160
+    },
+    {
+     "arquivo": "etec-2026-1-q36-inteira-17l.png",
+     "largura": 289,
+     "altura": 46
+    },
+    {
+     "arquivo": "etec-2026-1-q36-inteira-17f.png",
+     "largura": 541,
+     "altura": 87
+    }
+   ],
    "paginas": [
     17
    ],
    "resposta": "D",
+   "modo": "imagem",
    "competencia": "C4"
   },
   {
@@ -997,7 +1019,7 @@
     "B": "comprar produtos feitos de animais ameaçados ou em perigo de extinção, a fim de inibir o tráfico ilegal desses animais e a propagação de zoonoses.",
     "C": "combater ações de reflorestamento, a fim de impedir a migração de animais para ambientes ou habitats onde tenham espaço para se reproduzir.",
     "D": "estimular a comercialização de animais silvestres vítimas do tráfico ilegal para serem usados como cobaias em testes de laboratórios.",
-    "E": "denunciar o cativeiro ou os maus-tratos de animais, os desmatamentos e as queimadas ilegais às autoridades competentes. Vestibulinho 1o SEM/2026 Exame: 30/11/2025 (domingo), às 13h30"
+    "E": "denunciar o cativeiro ou os maus-tratos de animais, os desmatamentos e as queimadas ilegais às autoridades competentes."
    },
    "figuras": [],
    "paginas": [
