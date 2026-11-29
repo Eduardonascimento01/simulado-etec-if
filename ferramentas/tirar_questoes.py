@@ -339,12 +339,14 @@ def paragrafos(linhas):
     if atual:
         blocos.append(atual)
     limpo = [re.sub(r'\s+', ' ', b).strip() for b in blocos]
-    # cabeçalho da folha de respostas grudado no fim da última questão
-    limpo = [re.sub(r'\s*Vestibulinho \d\S* SEM/\d{4}.*$', '', b) for b in limpo]
     # parágrafo que é só o número da página ("**3**") não é conteúdo
     limpo = [b for b in limpo if not re.fullmatch(r'\**\d{1,2}( \d{1,2})?\**', b)]
     # emenda marcações vizinhas: "**a** **b**" -> "**a b**"
     limpo = [re.sub(r'\*\* \*\*', ' ', re.sub(r'__ __', ' ', b)) for b in limpo]
+    # cabeçalho da folha de respostas grudado no fim da última questão (depois da emenda, que junta os negritos)
+    limpo = [re.sub(r'\s*(\**Realização:\**\s*)?\**\s*Vestibulinho\s+\d\S*\s+(SEM/|semestre).*$', '', b, flags=re.I) for b in limpo]
+    limpo = [re.sub(r'\s*\**Realização:\**\s*$', '', b) for b in limpo]
+    limpo = [b for b in limpo if b.strip('* ')]
     # espaço sobrando antes de pontuação depois de índice/expoente: "O₂ ," -> "O₂,"
     limpo = [re.sub(r'([₀-₉⁰-⁹]) ([,.;:)])', r'\1\2', b) for b in limpo]
     # sobra de fim de página: "| **3**" (traço + número da página) ou "|" solto no fim

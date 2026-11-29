@@ -202,19 +202,36 @@
   {
    "numero": 6,
    "apoio": null,
-   "enunciado": "<https://tinyurl.com/3w9a2x3h> Acesso em 09.09.2024. Adaptado. Plantas carnívoras, como as dioneias, são conhecidas pelo aprisionamento de suas presas. Esse movimento ocorre por um processo denominado tigmonastia, em que, ao serem tocadas, as células sensíveis da planta geram sinais elétricos que são propagados rapidamente e fazem com que a planta se feche.\n\nDurante o fechamento das folhas, a resistência elétrica entre dois pontos do caule pode ser obtida por meio da Lei de Ohm, conhecida por U = R ⋅ i, em que a diferença de potencial (U) aplicada nesses pontos gera uma corrente elétrica (i) que depende da resistência elétrica (R) do material.\n\nSe uma diferença de potencial de 1x 10 – 1 volt é aplicada entre esses pontos e a corrente elétrica medida é de 2x 10 – 8 ampères, a resistência elétrica, medida em ohm, do caule da planta é",
+   "enunciado": "",
    "alternativas": {
-    "A": "5 x 10 – 9.",
-    "B": "5 x 10 – 7.",
-    "C": "5 x 10 – 1 .",
-    "D": "5 x 106.",
-    "E": "5 x 108."
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": "",
+    "E": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2025-1-q06-inteira-04r.png",
+     "largura": 257,
+     "altura": 19
+    },
+    {
+     "arquivo": "etec-2025-1-q06-inteira-04l.png",
+     "largura": 292,
+     "altura": 234
+    },
+    {
+     "arquivo": "etec-2025-1-q06-inteira-04f.png",
+     "largura": 541,
+     "altura": 116
+    }
+   ],
    "paginas": [
     4
    ],
    "resposta": "D",
+   "modo": "imagem",
    "competencia": "C4"
   },
   {
@@ -388,19 +405,31 @@
   {
    "numero": 16,
    "apoio": "texto-16",
-   "enunciado": "Suponha que a rede de supermercados decida promover uma campanha de marketing para divulgar ainda mais essa nova forma de paquera. A campanha terá como chamariz uma sigla formada por 3 letras diferentes retiradas do nome da fruta utilizada para sinalizar disponibilidade.\n\nAssinale a alternativa que apresenta corretamente o total de siglas que podem ser formadas.",
+   "enunciado": "",
    "alternativas": {
     "A": "",
     "B": "",
     "C": "",
     "D": "",
-    "E": "210"
+    "E": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2025-1-q16-inteira-08l.png",
+     "largura": 330,
+     "altura": 155
+    },
+    {
+     "arquivo": "etec-2025-1-q16-inteira-08f.png",
+     "largura": 541,
+     "altura": 60
+    }
+   ],
    "paginas": [
     8
    ],
    "resposta": "C",
+   "modo": "imagem",
    "competencia": "C2"
   },
   {
@@ -586,19 +615,31 @@
   {
    "numero": 26,
    "apoio": "texto-25",
-   "enunciado": "Suponha que, na construção de um trecho de 1 km de ferrovia no Brasil, uma empresa distribuiu os dormentes de forma que:\n\n• 25 % sejam do tipo roliço; • 30 % sejam do tipo semi-roliço; • 35 % sejam do tipo de duas faces; • e o restante sejam do tipo prismático.\n\nDiante dessas condições, é correto afirmar que",
+   "enunciado": "",
    "alternativas": {
-    "A": "a razão entre a quantidade de dormentes do tipo roliço e do tipo prismático, nessa ordem, é igual a 2 .",
-    "B": "a soma das porcentagens dos dormentes semi-roliços e prismáticos é igual a 35 %.",
-    "C": "300 metros da ferrovia serão compostos por dormentes do tipo prismático.",
-    "D": "a diferença percentual entre os dormentes de duas faces e prismáticos é de 5 %.",
-    "E": "a razão entre a quantidade de dormentes do tipo de duas faces e do tipo semi-roliço, nessa ordem, é igual a 7 ."
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": "",
+    "E": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2025-1-q26-inteira-13l.png",
+     "largura": 356,
+     "altura": 257
+    },
+    {
+     "arquivo": "etec-2025-1-q26-inteira-13f.png",
+     "largura": 541,
+     "altura": 216
+    }
+   ],
    "paginas": [
     13
    ],
    "resposta": "E",
+   "modo": "imagem",
    "competencia": "C1"
   },
   {
@@ -766,19 +807,31 @@
   {
    "numero": 36,
    "apoio": "texto-35",
-   "enunciado": "Considerando que a velocidade média de um trator movido a diesel é de 10 km/h, assinale a alternativa que apresenta o tempo necessário, em minutos, para que ele percorra o perímetro externo de uma plantação com formato quadrado de lado igual a 500 m.",
+   "enunciado": "",
    "alternativas": {
     "A": "",
     "B": "",
     "C": "",
-    "D": "200",
-    "E": "250"
+    "D": "",
+    "E": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2025-1-q36-inteira-17l.png",
+     "largura": 318,
+     "altura": 155
+    },
+    {
+     "arquivo": "etec-2025-1-q36-inteira-17f.png",
+     "largura": 541,
+     "altura": 34
+    }
+   ],
    "paginas": [
     17
    ],
    "resposta": "B",
+   "modo": "imagem",
    "competencia": "C2"
   },
   {
@@ -856,19 +909,36 @@
   {
    "numero": 41,
    "apoio": "texto-39",
-   "enunciado": "Considerando os dados dos elementos químicos encontrados nas folhas da planta moringa, assinale a alternativa correta.\n\nDados:\n\n40Ca 39K 31P 20 19 15",
+   "enunciado": "",
    "alternativas": {
-    "A": "O cálcio apresenta 20 nêutrons.",
-    "B": "O ferro apresenta número atômico 56.",
-    "C": "O potássio apresenta número atômico 15.",
-    "D": "O elemento de menor número de massa é o fósforo.",
-    "E": "O elemento com maior número de nêutrons é o magnésio. 24Mg 56Fe 12 26"
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": "",
+    "E": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2025-1-q41-inteira-19l.png",
+     "largura": 317,
+     "altura": 191
+    },
+    {
+     "arquivo": "etec-2025-1-q41-inteira-19f.png",
+     "largura": 541,
+     "altura": 22
+    },
+    {
+     "arquivo": "etec-2025-1-q41-inteira-19r.png",
+     "largura": 232,
+     "altura": 29
+    }
+   ],
    "paginas": [
     19
    ],
    "resposta": "A",
+   "modo": "imagem",
    "competencia": "C4"
   },
   {
@@ -1030,7 +1100,7 @@
     "B": "conciliar a aceitação de si mesmo com a necessidade de ser resiliente diante dos problemas enfrentados.",
     "C": "expor sem receios os sofrimentos a fim de depender do apoio das pessoas com quem se convive.",
     "D": "acelerar o processo de evolução por meio da busca constante pelo sucesso a qualquer custo.",
-    "E": "resignar-se a viver de maneira limitada, mesmo que haja condições propícias ao desenvolvimento. Vestibulinho 1o SEM/2025 Exame: 15/12/2024 (domingo), às 13h30"
+    "E": "resignar-se a viver de maneira limitada, mesmo que haja condições propícias ao desenvolvimento."
    },
    "figuras": [],
    "paginas": [
