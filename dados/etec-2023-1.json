@@ -1,0 +1,1078 @@
+{
+ "codigo": "etec-2023-1",
+ "tipo": "etec",
+ "arquivo": "Prova1-2023.pdf",
+ "textos": [
+  {
+   "id": "texto-01",
+   "de": 1,
+   "ate": 3,
+   "chamada": "Leia o texto para responder às questões de 01 a 03.",
+   "texto": "**Você** sabia que o oceano desempenha um papel fundamental na regulação do clima no planeta? Vivemos em um planeta azul, com oceanos e mares cobrindo mais de 70% da superfície da Terra.\n\nOs oceanos **nos** alimentam, regulam nosso clima e geram a maior parte do oxigênio **que** respiramos.\n\nApesar de **sua** importância, os oceanos estão enfrentando ameaças sem precedentes como resultado da atividade humana. Todos os anos, cerca de 8 milhões de toneladas de resíduo plástico acabam nos ecossistemas marinhos. Ao mesmo tempo, a crise climática está danificando os recifes de coral e outros ecossistemas importantes, a pesca excessiva ameaça a estabilidade dos estoques de peixes, a poluição por nutrientes contribui para a criação de zonas mortas, e quase 80% das águas residuais do mundo são descartadas sem tratamento nos oceanos.\n\nCuidar dos oceanos é cuidar do clima e da vida.\n\nComo as mudanças climáticas afetam você? Conte pra gente! #HoraDeAgir #mudançadoclima #criseclimática #AçãoClimática <https://tinyurl.com/bdh8vhjk> Acesso em: 14.09.2022. Adaptado.",
+   "figuras": []
+  },
+  {
+   "id": "texto-36",
+   "de": 36,
+   "ate": 37,
+   "chamada": "Leia o texto para responder às questões 36 e 37.",
+   "texto": "Existe, no fundo dos oceanos, uma rede de cabos submarinos que viabilizam serviços de comunicação. O primeiro cabo submarino transatlântico metálico data de 1858 e ligava a Inglaterra à América do Norte. Ele permitia o envio de duas palavras por minuto. Contudo, hoje existem cerca de 436 cabos espalhados pelos oceanos, somando aproximadamente 1,3 milhão de quilômetros, e que têm capacidade de transmitir até trilhões de palavras por segundo.",
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-texto-36-21-0149.png",
+     "largura": 527,
+     "altura": 48
+    }
+   ]
+  }
+ ],
+ "questoes": [
+  {
+   "numero": 1,
+   "apoio": "texto-01",
+   "enunciado": "Os pronomes são importantes elementos textuais, pois auxiliam na construção de sentido do texto, evitando a repetição de informações e estabelecendo conexões entre os envolvidos no ato comunicativo. Isso ocorre com os pronomes destacados no texto, os quais se referem, respectivamente, a",
+   "alternativas": {
+    "A": "leitor; leitores e autor; oxigênio; e oceanos.",
+    "B": "oceano; autores; oxigênio; e ameaças.",
+    "C": "leitor; humanidade; clima; e Terra.",
+    "D": "leitores e autor; leitor; parte; e importância.",
+    "E": "autor e leitores; humanidade; parte do oxigênio; e ameaças."
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q01-02-0483.png",
+     "largura": 527,
+     "altura": 48
+    }
+   ],
+   "paginas": [
+    2
+   ],
+   "resposta": "A",
+   "competencia": "C2"
+  },
+  {
+   "numero": 2,
+   "apoio": "texto-01",
+   "enunciado": "levando-se em consideração os elementos formadores do ato de comunicação, como o público-alvo, o contexto social, o código de composição e o canal de circulação da mensagem.\n\nCom base nessas informações, assinale a alternativa que apresenta uma análise correta sobre o texto lido.",
+   "alternativas": {
+    "A": "O uso recorrente do presente do indicativo evidencia que as ações realizadas são atemporais, ou seja, verdadeiras e imutáveis independentemente do momento em que estamos.",
+    "B": "O texto, embora informativo, traz frases longas e linguagem difícil que o tornam inacessível a um público leigo, já que é destinado a pesquisadores acadêmicos.",
+    "C": "Perguntas dirigidas ao leitor e linguagem coloquial são utilizadas a fim de conquistar atenção para as informações desenvolvidas e despertar o pensamento reflexivo.",
+    "D": "A narração predomina no texto, e o narrador procura facilitar a construção das imagens relacionadas às ações dos oceanos expostas por ele.",
+    "E": "A hashtag (#), utilizada pelo autor, fere a gramática normativa adequada ao gênero desenvolvido, pois o texto deve circular em canais de comunicação formais como revistas científicas."
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q02-03-0046.png",
+     "largura": 527,
+     "altura": 48
+    }
+   ],
+   "paginas": [
+    2,
+    3
+   ],
+   "resposta": "C",
+   "competencia": "C4"
+  },
+  {
+   "numero": 3,
+   "apoio": "texto-01",
+   "enunciado": "Gênero textual é um conceito adotado para definir os textos que circulam em nossa sociedade. Cada gênero cumpre uma função diferente e deve se adequar ao contexto comunicativo em que está inserido. Analisando o texto apresentado, conclui-se corretamente que se trata de",
+   "alternativas": {
+    "A": "notícia, por narrar as tentativas de salvar os oceanos das inúmeras ameaças geradas pela poluição.",
+    "B": "entrada de enciclopédia, por expor dados objetivos, em linguagem denotativa, sobre a crise climática.",
+    "C": "crônica, por tecer comentários pessoais em linguagem coloquial sobre a realidade de mares e oceanos.",
+    "D": "anúncio publicitário, por tentar convencer os consumidores a comprarem produtos feitos de materiais reutilizáveis.",
+    "E": "campanha social, por apresentar informações a fim de mobilizar o público sobre a necessidade de proteger os oceanos."
+   },
+   "figuras": [],
+   "paginas": [
+    3
+   ],
+   "resposta": "E",
+   "competencia": "C2"
+  },
+  {
+   "numero": 4,
+   "apoio": null,
+   "enunciado": "O limite entre mar e oceano é muito delicado, sendo comum observar, em notícias ou conversas, muitas pessoas utilizarem as palavras mar e oceano como se fossem sinônimos. Essa confusão acontece pelo fato de tanto o mar quanto o oceano se referirem a porções vastas de água salgada. No entanto, precisamos compreender que cada um possui um significado diferente. Nem toda porção de água é chamada de oceano: existem mares, canais, golfos etc.\n\nA diferença entre os mares e os oceanos está na sua extensão territorial. Os primeiros são menores, localizados em áreas costeiras e ligados de forma direta ou indireta com os oceanos. Entre os tipos de mares, existem os mares abertos, que possuem uma ligação maior com os oceanos; os mares continentais, que têm uma ligação limitada; e os mares fechados, que estão relacionados com os oceanos apenas de forma indireta, por meio de rios e canais. Os oceanos ocupam grandes extensões e são delimitados por porções de terra. Estes são muito profundos, sendo que, até os nossos dias, o ser humano não conseguiu chegar, ou transportar qualquer equipamento ao ponto mais fundo, que pode alcançar milhares de metros. Os oceanos existentes em nosso planeta concentram a maior parte da água da Terra, também conhecida como Planeta Azul.\n\n<https://tinyurl.com/mt952yh5> Acesso em: 11.09.2022. Adaptado.\n\nDe acordo com o texto, é correto afirmar que",
+   "alternativas": {
+    "A": "os oceanos se dividem em três tipos: os fechados, os continentais e os abertos.",
+    "B": "os mares são mais profundos que os oceanos, cujas profundezas são conhecidas.",
+    "C": "os termos “oceanos” e “mares” são sinônimos, pois representam territórios com formas e tamanhos similares.",
+    "D": "os mares concentram todas as águas existentes no planeta Terra, daí o nome Planeta Azul.",
+    "E": "os oceanos se diferenciam dos mares, pois aqueles têm maiores extensões que estes. Estamos longe de compreender a complexidade dos oceanos. Nesse sentido, Aquaman, herdeiro do trono de Atlantis, está entre os super-heróis que mais têm conhecimento sobre essa parte do nosso planeta. Além disso, o personagem já apareceu em filmes promovendo a coexistência entre diferentes povos, bem como a preservação do meio ambiente. Nas suas histórias, existem relatos de que o herói é capaz de atingir a velocidade de 3 mil metros por segundo quando está nadando, o que exigiria um gasto de 240 milhões de quilocalorias a cada segundo."
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q04-04-0029.png",
+     "largura": 384,
+     "altura": 55
+    },
+    {
+     "arquivo": "etec-2023-1-q04-04-0184.png",
+     "largura": 527,
+     "altura": 48
+    }
+   ],
+   "paginas": [
+    3,
+    4
+   ],
+   "resposta": "E",
+   "competencia": "C1"
+  },
+  {
+   "numero": 5,
+   "apoio": null,
+   "enunciado": "Cada alternativa apresenta um resumo biográfico. Assinale aquela em que se identifica a mesma mensagem positiva defendida pelo Aquaman em filmes, conforme descrito no texto.",
+   "alternativas": {
+    "A": "Getúlio Dornelles Vargas, presidente do Brasil. Entre suas realizações, instituiu uma série de direitos aos trabalhadores, como carteira profissional, salário-mínimo, 13o salário e férias remuneradas, motivo pelo qual passou a ser chamado de “o pai dos pobres”.",
+    "B": "Maria Esther Andion Bueno, conhecida como “rainha do tênis”. Maior nome do tênis brasileiro, foi eleita a melhor tenista latino-americana do século XX , sendo considerada um exemplo de como superar dificuldades para obter sucesso.",
+    "C": "César Augusto Cielo Filho, nadador brasileiro. Recordista e vencedor de diversas competições, conquistou a medalha de ouro nos 50 metros livre nos Jogos Olímpicos, prova mais rápida da natação. Está entre os atletas brasileiros com mais medalhas em Campeonatos Mundiais de qualquer esporte.",
+    "D": "Isabel Cristina Leopoldina Augusta Micaela Gabriela Rafaela Gonzaga, a Princesa Isabel. Foi a responsável pela assinatura das leis do Ventre Livre e Áurea que, respectivamente, libertava os filhos de escravizados nascidos no Brasil e abolia a escravidão no país.",
+    "E": "Bruno da Cunha Araújo Pereira, indigenista brasileiro, dedicou-se à proteção dos povos indígenas e da Floresta Amazônica, combatendo ações ilegais de invasores, como garimpeiros e madeireiros, a fim de promover a garantia de direitos a esses povos, como saúde, educação e autonomia."
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q05-04-0474.png",
+     "largura": 527,
+     "altura": 48
+    }
+   ],
+   "paginas": [
+    4
+   ],
+   "resposta": "E",
+   "competencia": "C5"
+  },
+  {
+   "numero": 6,
+   "apoio": null,
+   "enunciado": "Entre os peixes mais velozes do mundo, encontra-se o marlim-negro, que pode atingir a velocidade máxima de 129 km/h.\n\nConsidere que o Aquaman esteja em uma missão. Para passar despercebido pelo sistema de monitoração por sonar de um navio, o herói precisa nadar na mesma velocidade máxima que esse peixe. Admitindo que o consumo de calorias é diretamente proporcional à velocidade, para manter a velocidade mencionada, o Aquaman gasta, em milhões de quilocalorias, por segundo, aproximadamente,",
+   "alternativas": {
+    "A": "2,9.",
+    "B": "5,6.",
+    "C": "10,3.",
+    "D": "20,1.",
+    "E": "37,1."
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q06-05-0018.png",
+     "largura": 527,
+     "altura": 48
+    }
+   ],
+   "paginas": [
+    4,
+    5
+   ],
+   "resposta": "A",
+   "competencia": "C4"
+  },
+  {
+   "numero": 7,
+   "apoio": null,
+   "enunciado": "força de resistência que atrapalha o movimento de um corpo em um fluido. A força de arrasto, por sua vez, é diretamente proporcional à densidade do fluido.\n\nSabendo que a densidade da água do oceano aumenta com a profundidade, a maneira mais eficiente para que o Aquaman reduza seu gasto calórico, sem diminuir a sua velocidade, é nadar",
+   "alternativas": {
+    "A": "mais próximo ao fundo do oceano.",
+    "B": "mais próximo à superfície do oceano.",
+    "C": "batendo os pés e os braços ao mesmo tempo.",
+    "D": "no ponto médio entre o fundo e a superfície do oceano.",
+    "E": "batendo apenas os pés, mas mantendo os braços junto ao corpo."
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q07-05-0205.png",
+     "largura": 524,
+     "altura": 55
+    },
+    {
+     "arquivo": "etec-2023-1-q07-05-0209.png",
+     "largura": 518,
+     "altura": 306
+    },
+    {
+     "arquivo": "etec-2023-1-q07-05-0484.png",
+     "largura": 527,
+     "altura": 48
+    }
+   ],
+   "paginas": [
+    5
+   ],
+   "resposta": "B",
+   "competencia": "C5"
+  },
+  {
+   "numero": 8,
+   "apoio": null,
+   "enunciado": "As relações alimentares entre os diversos organismos de um ecossistema costumam ser representadas por meio de diagramas denominados teias alimentares, ou redes alimentares. Essas teias são compostas de diversas cadeias interligadas por meio de setas, que unem os componentes da comunidade entre si, evidenciando suas relações quanto aos diferentes níveis tróficos.\n\nConsiderando a teia alimentar representada, é correto afirmar que",
+   "alternativas": {
+    "A": "as lulas são consumidores terciários, pois se alimentam de leões-marinhos, orcas e pinguins.",
+    "B": "os seres do zooplâncton constituem o primeiro nível trófico e formam a base das cadeias alimentares aquáticas.",
+    "C": "as focas apresentam diferentes hábitos alimentares e ocupam diferentes níveis tróficos.",
+    "D": "os peixes pequenos e o krill pertencem ao mesmo nível trófico, pois se alimentam diretamente do fitoplâncton.",
+    "E": "o extermínio dos pinguins ocasionará a diminuição da população de orcas, pois estas se alimentam daqueles mamíferos."
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q08-06-0046.png",
+     "largura": 527,
+     "altura": 48
+    }
+   ],
+   "paginas": [
+    5,
+    6
+   ],
+   "resposta": "C",
+   "competencia": "C2"
+  },
+  {
+   "numero": 9,
+   "apoio": null,
+   "enunciado": "Em relação aos seres vivos da teia alimentar marinha apresentada, é correto afirmar que",
+   "alternativas": {
+    "A": "os seres do zooplâncton e os copépodes são macroscópicos, vivem em suspensão na água e produzem seu próprio alimento.",
+    "B": "os seres do fitoplâncton são vegetais que sobrevivem nas regiões escuras dos oceanos sem a incidência de raios solares.",
+    "C": "a baleia-azul é um mamífero sem dentes, que filtra a água do mar de onde retira grandes quantidades de alimento.",
+    "D": "os peixes pequenos e as lulas competem com a baleia azul e com as focas pelo seu alimento.",
+    "E": "os pinguins se alimentam principalmente de copépodes e de peixes pequenos."
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q09-06-0262.png",
+     "largura": 527,
+     "altura": 48
+    }
+   ],
+   "paginas": [
+    6
+   ],
+   "resposta": "C",
+   "competencia": "C2"
+  },
+  {
+   "numero": 10,
+   "apoio": null,
+   "enunciado": "Leia a tirinha.\n\n<https://tinyurl.com/yw3xh72y> Acesso em: 28.09.2022. Original colorido.\n\nNa narrativa apresentada, o personagem Armandinho demonstra ter uma habilidade importante para a vida em sociedade ao expressar",
+   "alternativas": {
+    "A": "humildade, já que não se importa com os mais necessitados.",
+    "B": "vergonha, porque deve caminhar na rua diante dos colegas.",
+    "C": "empatia, pois se conscientiza sobre e realidade daqueles em condições diferentes da sua.",
+    "D": "acanhamento, porque deve usar tênis velho na rua diante de outras crianças.",
+    "E": "autonomia, pois, diante do constrangimento de ver crianças descalças, ele doa seu tênis."
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q10-06-0326.png",
+     "largura": 532,
+     "altura": 221
+    },
+    {
+     "arquivo": "etec-2023-1-q10-07-0045.png",
+     "largura": 527,
+     "altura": 48
+    }
+   ],
+   "paginas": [
+    6,
+    7
+   ],
+   "resposta": "C",
+   "competencia": "C5"
+  },
+  {
+   "numero": 11,
+   "apoio": null,
+   "enunciado": "Leia a charge.\n\nExaminando a charge, é correto afirmar que ela representa",
+   "alternativas": {
+    "A": "a hostilidade do ambiente marinho ao ser humano, mas que abriga em segurança a vida de peixes e plantas.",
+    "B": "o cenário apocalíptico de um vazamento nuclear e as consequências de uma sociedade sem ONGs de proteção ambiental.",
+    "C": "o resultado de uma sociedade ambientalmente sustentável, que propõe soluções viáveis para a convivência entre os seres vivos.",
+    "D": "a poluição de mares e rios, que coloca em risco a manutenção da vida nesses ambientes e gera a necessidade de intervenções protetivas.",
+    "E": "a urgência com que o curso dos rios deve ser alterado para garantir a sobrevivência de peixes e humanos atingidos pela poluição do ar e das águas."
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q11-07-0110.png",
+     "largura": 452,
+     "altura": 405
+    },
+    {
+     "arquivo": "etec-2023-1-q11-08-0046.png",
+     "largura": 527,
+     "altura": 48
+    }
+   ],
+   "paginas": [
+    7,
+    8
+   ],
+   "resposta": "D",
+   "competencia": "C1"
+  },
+  {
+   "numero": 12,
+   "apoio": null,
+   "enunciado": "",
+   "alternativas": {
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": "",
+    "E": ""
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q12-inteira-08l.png",
+     "largura": 365,
+     "altura": 610
+    },
+    {
+     "arquivo": "etec-2023-1-q12-inteira-08f.png",
+     "largura": 555,
+     "altura": 545
+    },
+    {
+     "arquivo": "etec-2023-1-q12-inteira-09f.png",
+     "largura": 555,
+     "altura": 52
+    }
+   ],
+   "paginas": [
+    8,
+    9
+   ],
+   "resposta": "D",
+   "modo": "imagem",
+   "competencia": "C2"
+  },
+  {
+   "numero": 13,
+   "apoio": null,
+   "enunciado": "Sobre o processo de absorção física de sequestro de carbono, é correto afirmar que ocorre, predominantemente,",
+   "alternativas": {
+    "A": "próximo à costa, devido ao aumento de temperatura que ocorre em águas rasas.",
+    "B": "em águas profundas, devido à circulação da água que promove o transporte de nutrientes pelos oceanos.",
+    "C": "próximo à costa, devido às alterações na salinidade da água, resultantes do grande volume de precipitações.",
+    "D": "em águas profundas, devido à alteração na densidade da água, promovida pela variação de temperatura e de salinidade da água.",
+    "E": "em águas profundas, devido à circulação da água junto a outras com subâncias como NaC  , O , CO e CaCO , em temperatura constante. 2 3"
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q13-09-0248.png",
+     "largura": 527,
+     "altura": 48
+    }
+   ],
+   "paginas": [
+    9
+   ],
+   "resposta": "D",
+   "competencia": "C1"
+  },
+  {
+   "numero": 14,
+   "apoio": null,
+   "enunciado": "No processo de absorção biológico do sequestro de carbono, há",
+   "alternativas": {
+    "A": "a retirada de dióxido de carbono da água pelo fitoplâncton por meio da fotossíntese, formando glicose.",
+    "B": "animais marinhos que convertem carbonato de cálcio em bicarbonato para a formação de conchas.",
+    "C": "a formação de recifes de corais, devido à alteração na salinidade pela presença de cloreto de sódio.",
+    "D": "o transporte de nutrientes para o zooplâncton a fim de realizar a fotossíntese e construir suas conchas.",
+    "E": "a preservação na salinidade da água devido à formação de gelo, à ebulição, à precipitação e à descarga fluvial."
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q14-09-0404.png",
+     "largura": 527,
+     "altura": 48
+    }
+   ],
+   "paginas": [
+    9
+   ],
+   "resposta": "A",
+   "competencia": "C1"
+  },
+  {
+   "numero": 15,
+   "apoio": null,
+   "enunciado": "Leia a reportagem.\n\nEm 2018, apareceu no oceano Atlântico uma grande faixa de algas marrons que foi chamada de grande cinturão de sargassum (sargaço). Os pesquisadores acreditam que esse fenômeno se deve a uma combinação de vários fatores, dentre os quais podemos citar as mudanças nas correntes marítimas e os padrões de ventos anormais ligados às mudanças climáticas.\n\nO sargaço — às vezes chamado de floresta tropical dourada flutuante —, quando se dispersa em águas abertas, serve como um importante viveiro para filhotes de tartarugas e um refúgio para centenas de espécies de peixes.\n\nNo entanto, ele chega a prejudicar a passagem dos navios, tanto pelos problemas que acarreta para suas hélices e para seus motores, como pelo bloqueio ao deslizamento dos cascos.\n\nOutro problema surge quando o sargaço chega às praias e começa a apodrecer, emitindo sulfeto de hidrogênio, um gás que cheira a ovo podre e cuja exposição tem sido associada a sintomas neurológicos, digestivos e respiratórios.\n\nEm partes do México e do Caribe, moradores da região estão transformando o sargaço em papel, sabão, cosméticos, material de construção e biocombustíveis.\n\n<https://tinyurl.com/h9p4f3f8> Acesso em: 17.09.2022. Adaptado.\n\nSobre o fenômeno descrito no texto, é correto afirmar que",
+   "alternativas": {
+    "A": "o grande cinturão de algas sargaços se deve a uma combinação de vários fatores, dentre os quais estão o aumento da taxa de gás carbônico produzido pela fotossíntese e o excesso de carboidratos liberados por animais, como filhotes de tartarugas e centenas de espécies de peixes.",
+    "B": "a grande quantidade de algas sargaços flutuante no oceano recebe o nome de floresta tropical dourada por ser uma vegetação densa, formada por caules, raízes e folhas entrelaçadas, com dezenas de metros de comprimento, que servem como habitat de muitos organismos marinhos.",
+    "C": "as algas sargaços, em grande quantidade, podem causar alguns problemas na navegação ao prejudicar as hélices e os motores dos navios, além de emitir mau cheiro devido à decomposição dessas algas acumuladas nas praias.",
+    "D": "as algas sargaços são utilizadas como matéria-prima na fabricação de papel, antibióticos, cosméticos e sabão; na fermentação alcoólica para a produção de vinho e saquê; e na reciclagem do lixo.",
+    "E": "as algas sargaços provocam o fenômeno denominado maré vermelha, responsável pela mortandade de peixes, de gaivotas e de outros animais, devido às substâncias tóxicas eliminadas na água."
+   },
+   "figuras": [],
+   "paginas": [
+    9,
+    10
+   ],
+   "resposta": "C",
+   "competencia": "C3"
+  },
+  {
+   "numero": 16,
+   "apoio": null,
+   "enunciado": "A segunda Conferência dos Oceanos das Nações Unidas (UNOC), que ocorreu de 27 de junho a 01 de julho de 2022, em Lisboa, teve como objetivo mobilizar o apoio global para conservar e utilizar, de uma forma sustentável, os mares, os oceanos e os recursos marinhos.\n\nEntre as inúmeras preocupações dos cientistas e dos participantes dessa conferência, destacaram-se:\n\nr a restauração e a manutenção dos estoques de peixes, reconhecendo que um oceano saudável é uma parte importante do sistema alimentar; e r a prevenção, a redução e o controle da poluição marinha de todos os tipos, incluindo a poluição plástica e os riscos relacionados à mineração em alto-mar. A partir das informações apresentadas, pode-se concluir corretamente que",
+   "alternativas": {
+    "A": "o sequestro de carbono ocorre quando crustáceos e ostras fazem os processos de descalcificação, acelerando os efeitos das mudanças climáticas.",
+    "B": "a eliminação de metais pesados nos ecossistemas aquáticos marinhos é pouco prejudicial aos animais marinhos, em decorrência de seus resistentes e especializados sistemas de filtração e excreção de impurezas.",
+    "C": "a poluição dos oceanos causada por substâncias tóxicas utilizadas nas atividades de mineração é benéfica para as cadeias alimentares dos ecossistemas de mangues e recifes.",
+    "D": "a pesca predatória ocorre quando a remoção de uma espécie de peixe é feita em um ritmo maior do que a taxa de reprodução da espécie para repor sua população.",
+    "E": "os plásticos, dentre os diversos tipos de poluentes que afetam os mares, têm a grande vantagem de permanecer pouco tempo no ambiente."
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q16-11-0040.png",
+     "largura": 527,
+     "altura": 48
+    }
+   ],
+   "paginas": [
+    10,
+    11
+   ],
+   "resposta": "D",
+   "competencia": "C5"
+  },
+  {
+   "numero": 17,
+   "apoio": null,
+   "enunciado": "O oceano é um corpo contínuo de água salgada que recobre mais de 70% da superfície terrestre. Sua importância para a vida no planeta Terra é significativa. Porém, todos os dias são despejados nesse corpo d’água milhões de litros de esgotos sanitários não tratados. Esse despejo constitui-se em uma grande ameaça para a vida marinha, bem como para as pessoas que vivem e tiram seu sustento dessas águas.\n\nA melhor forma de minimizar esse impacto é",
+   "alternativas": {
+    "A": "despejar os esgotos sanitários nos rios interiores.",
+    "B": "lançar os esgotos sanitários nos lençóis freáticos.",
+    "C": "armazenar os esgotos sanitários nas lagoas costeiras.",
+    "D": "jogar os esgotos sanitários nos lagos das usinas hidrelétricas.",
+    "E": "tratar os esgotos sanitários antes de despejá-los no oceano."
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q17-11-0341.png",
+     "largura": 527,
+     "altura": 48
+    }
+   ],
+   "paginas": [
+    11
+   ],
+   "resposta": "E",
+   "competencia": "C3"
+  },
+  {
+   "numero": 18,
+   "apoio": null,
+   "enunciado": "A poluição marinha é um problema cada vez mais grave em todo o mundo, à medida que aumenta sistematicamente todos os anos por conta do descarte irregular de diferentes tipos de resíduos e por conta da falta de medidas sustentáveis. No entanto, esse problema pode ser revertido ou, pelo menos, amenizado por meio de medidas mais responsáveis do ponto de vista ambiental.\n\nAssinale a alternativa que apresenta ações as quais indivíduos e empresas deveriam adotar para evitar a poluição marinha.",
+   "alternativas": {
+    "A": "A utilização de microplásticos na produção de artigos de higiene pessoal, roupas e cosméticos, porque essas partículas, lançadas ao mar pelos esgotos, servem de alimentos para os seres vivos marinhos.",
+    "B": "O descarte do lixo reciclável em locais inadequados, pois isso facilita o retorno da matéria-prima à cadeia produtiva a fim de se transformar no mesmo produto ou em produtos diferentes dos originais.",
+    "C": "A substituição de copos, talheres, canudos e garrafas descartáveis por produtos reutilizáveis a fim de preservar os ecossistemas durante sua vida útil e também após o descarte.",
+    "D": "A utilização de sacolinhas plásticas para empacotar as compras no supermercado, pois não prejudicam o meio ambiente e são recicladas para a alimentação da fauna marinha.",
+    "E": "O estímulo à produção de objetos descartáveis a fim de diminuir o consumo de recursos naturais e de reduzir o volume de lixo no ambiente."
+   },
+   "figuras": [],
+   "paginas": [
+    11
+   ],
+   "resposta": "C",
+   "competencia": "C5"
+  },
+  {
+   "numero": 19,
+   "apoio": null,
+   "enunciado": "“Grandes Navegações” é a expressão usada para se falar da exploração do Oceano Atlântico, feita de maneira pioneira por Portugal e Espanha ao longo dos séculos XV e XVI . O pioneirismo foi resultado de condições políticas, comerciais e geográficas específicas destes países. Com o tempo, outros países da Europa também se lançaram à exploração do Oceano Atlântico. <https://tinyurl.com/yuxyeapk> Acesso em: 16.09.2022. Adaptado.\n\nEntre as consequências das Grandes Navegações, estão",
+   "alternativas": {
+    "A": "o domínio espanhol nos oceanos Atlântico e Pacífico; e a imposição de condições políticas, comerciais e geográficas específicas para as colônias.",
+    "B": "a colonização da Antártida; e a descoberta de territórios desabitados no hemisfério Sul, como a Oceania.",
+    "C": "a assinatura do Tratado de Madri; e a disputa pelas ilhas do Pacífico, travada entre Portugal e Espanha.",
+    "D": "o avanço da Inglaterra sobre os territórios conquistados pelos portugueses; e a Guerra dos Cem Anos.",
+    "E": "a assinatura do Tratado de Tordesilhas; e a chegada dos portugueses ao território do atual Brasil."
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q19-12-0316.png",
+     "largura": 527,
+     "altura": 48
+    }
+   ],
+   "paginas": [
+    12
+   ],
+   "resposta": "E",
+   "competencia": "C2"
+  },
+  {
+   "numero": 20,
+   "apoio": null,
+   "enunciado": "",
+   "alternativas": {
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": "",
+    "E": ""
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q20-inteira-12l.png",
+     "largura": 311,
+     "altura": 393
+    },
+    {
+     "arquivo": "etec-2023-1-q20-inteira-12f.png",
+     "largura": 555,
+     "altura": 23
+    },
+    {
+     "arquivo": "etec-2023-1-q20-inteira-12r.png",
+     "largura": 252,
+     "altura": 323
+    },
+    {
+     "arquivo": "etec-2023-1-q20-inteira-13f.png",
+     "largura": 555,
+     "altura": 506
+    }
+   ],
+   "paginas": [
+    12,
+    13
+   ],
+   "resposta": "A",
+   "modo": "imagem",
+   "competencia": "C1"
+  },
+  {
+   "numero": 21,
+   "apoio": null,
+   "enunciado": "De acordo com o texto, é correto afirmar que",
+   "alternativas": {
+    "A": "glândula tireoide sintetiza hormônios sem a utilização do micronutriente iodo, a fi m de garantir a manutenção da temperatura corporal e a ocorrência de bócio ou papo.",
+    "B": "os hormônios T e T , produzidos pela tireoide, prejudicam o crescimento físico e neurológico, 3 4 assim como a manutenção do fl uxo normal de energia no corpo.",
+    "C": "a iodação do sal para consumo humano no Brasil deve ser suspensa, principalmente para crianças e idosos, a fi m de manter a baixa prevalência de DD I .",
+    "D": "o uso de sal de cozinha iodado e o alto consumo de alimentos de origem marinha, além de leite, ovos e algumas frutas, estão entre as causas do aumento dos casos de DD I .",
+    "E": "uma criança com defi ciência de iodo pode apresentar, em seu desenvolvimento, baixo crescimento dos ossos e defi ciência intelectual."
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q21-14-0041.png",
+     "largura": 527,
+     "altura": 48
+    }
+   ],
+   "paginas": [
+    13,
+    14
+   ],
+   "resposta": "E",
+   "competencia": "C3"
+  },
+  {
+   "numero": 22,
+   "apoio": null,
+   "enunciado": "O texto menciona a obtenção de um produto usado no preparo de alimentos. Esse produto é obtido por processo",
+   "alternativas": {
+    "A": "físico, denominado vaporização.",
+    "B": "físico, denominado filtração.",
+    "C": "físico, denominado decantação.",
+    "D": "químico, denominado evaporação.",
+    "E": "químico, denominado ebulição."
+   },
+   "figuras": [],
+   "paginas": [
+    14
+   ],
+   "resposta": "A",
+   "competencia": "C2"
+  },
+  {
+   "numero": 23,
+   "apoio": null,
+   "enunciado": "A Agência Nacional de Vigilância Sanitária (Anvisa) é quem estabelece a faixa de iodação do sal de cozinha no Brasil. Essa adição deve ficar entre 15 e 45 miligramas por quilograma de sal de cozinha, NaC  .\n\n<https://tinyurl.com/46svyad9> Acesso em: 15.09.2022. Adaptado.\n\nNo preparo de um alimento, foi adicionado 1,5 g de NaC  . De acordo com o valor estabelecido pela Anvisa para a iodação do sal de cozinha, a quantidade mínima de iodo, em mg, adicionada ao alimento, foi",
+   "alternativas": {
+    "A": "0,01.",
+    "B": "0,02.",
+    "C": "1,50.",
+    "D": "3,00.",
+    "E": "4,50."
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q23-14-0499.png",
+     "largura": 527,
+     "altura": 48
+    }
+   ],
+   "paginas": [
+    14
+   ],
+   "resposta": "B",
+   "competencia": "C5"
+  },
+  {
+   "numero": 24,
+   "apoio": null,
+   "enunciado": "O iodo é um elemento químico que apresenta número de massa 127 e número atômico 53. 127 Na Química, pode ser representado da seguinte maneira: I .\n\nA partir das informações dadas para o elemento iodo, pode-se afirmar, corretamente, que apresenta",
+   "alternativas": {
+    "A": "53 prótons.",
+    "B": "53 nêutrons.",
+    "C": "74 elétrons.",
+    "D": "74 prótons.",
+    "E": "127 nêutrons."
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q24-15-0022.png",
+     "largura": 527,
+     "altura": 48
+    }
+   ],
+   "paginas": [
+    14,
+    15
+   ],
+   "resposta": "A",
+   "competencia": "C2"
+  },
+  {
+   "numero": 25,
+   "apoio": null,
+   "enunciado": "Leia os quadrinhos.\n\nO humor dos quadrinhos está relacionado a duas possíveis interpretações para a palavra “pressão”: no sentido denotativo, refere-se à força aplicada pela coluna de água sobre o peixe-gota; e no, sentido conotativo, representa",
+   "alternativas": {
+    "A": "a aparência do peixe-gota quando ele está dentro da água.",
+    "B": "o aspecto harmonioso do peixe-gota quando ele está fora d’água.",
+    "C": "a aparência gelatinosa que o peixe-gota assume para afastar seus predadores.",
+    "D": "a necessidade de se adequar a padrões de beleza impostos pela sociedade.",
+    "E": "a dilatação sofrida por um corpo quando ele se encontra no fundo do oceano."
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q25-15-0084.png",
+     "largura": 418,
+     "altura": 493
+    }
+   ],
+   "paginas": [
+    15
+   ],
+   "resposta": "D",
+   "competencia": "C5"
+  },
+  {
+   "numero": 26,
+   "apoio": null,
+   "enunciado": "Além de fonte de alimento, o oceano pode ser tanto fonte de minérios (petróleo e gás) quanto de energia limpa (ventos e ondas), que devem ser racionalmente explorados de forma a se compartilharem amplamente os benefícios com a sociedade. O desenvolvimento de uma economia do oceano depende da segurança de quem trabalha nele, como pescadores e marinheiros; ou do que é influenciado por ele, como o turismo realizado na zona costeira. Para que aconteça o uso sustentável do oceano, é fundamental que tenhamos capacidade de prever o complexo comportamento do bioma marinho, o que depende da geração e do compartilhamento de dados. Logo, o conhecimento sobre o maior ambiente da Terra deve ser amplamente disseminado para que a sociedade entenda sua importância, inspire-se e se envolva em sua proteção.\n\n<https://tinyurl.com/2p82kxym> Acesso em: 10.09.2022. Adaptado.\n\nDe acordo com o texto, é correto afirmar que",
+   "alternativas": {
+    "A": "a importância dos trabalhadores nos oceanos é mínima, uma vez que todas as tarefas são realizadas efetivamente por máquinas e equipamentos modernos.",
+    "B": "os benefícios proporcionados pelos oceanos devem ser apropriados pela Organização das Nações Unidas, que é a responsável pela fiscalização desse ambiente.",
+    "C": "as riquezas existentes nos oceanos devem ser exploradas por empresas privadas, a fim de impedir que empresas estatais se apropriem desses bens.",
+    "D": "o conhecimento que se tem sobre os oceanos deve ser disseminado entre as pessoas devido à importância que esse ambiente possui.",
+    "E": "o entendimento sobre os oceanos deve ficar armazenado nas universidades públicas para beneficiar as empresas petrolíferas."
+   },
+   "figuras": [],
+   "paginas": [
+    16
+   ],
+   "resposta": "D",
+   "competencia": "C1"
+  },
+  {
+   "numero": 27,
+   "apoio": null,
+   "enunciado": "Já em torno do ano 3000 antes de Cristo, na chamada Idade do Bronze, havia um intenso contato entre as várias culturas que habitavam a Europa, o norte da África e partes do Oriente Médio. O Mediterrâneo era o principal meio de interação entre esses povos, que se deslocavam mais por aquele mar do que por vias terrestres, tanto que ele é chamado de “cimento líquido” pelo historiador francês Michel Gras. Dada essa forte interação, é preciso ter a percepção de que as culturas antigas – grega, fenícia, egípcia e outras – não são “puras”, mas frutos de um conjunto de intersecções.\n\n<https://tinyurl.com/yckrrpwz> Acesso em: 16.09.2022. Adaptado.\n\nSegundo o texto,",
+   "alternativas": {
+    "A": "o historiador francês Michel Gras chamava o mar Mediterrâneo de “cimento líquido” porque ele era uma barreira intransponível para os povos europeus.",
+    "B": "embora estabelecessem contatos comerciais, os vários povos que habitavam o continente europeu se mantiveram incomunicáveis pelo mar Mediterrâneo.",
+    "C": "os diferentes povos que habitavam a Europa utilizavam preferencialmente as rotas terrestres para seus deslocamentos pelo continente.",
+    "D": "o mar Mediterrâneo foi largamente navegado pelos povos antigos, que estabeleceram contatos e miscigenaram suas culturas.",
+    "E": "devido à sua forte interação, os vários povos antigos mantiveram a pureza de suas tradições e de suas culturas."
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q27-17-0023.png",
+     "largura": 527,
+     "altura": 48
+    }
+   ],
+   "paginas": [
+    16,
+    17
+   ],
+   "resposta": "D",
+   "competencia": "C1"
+  },
+  {
+   "numero": 28,
+   "apoio": null,
+   "enunciado": "Durante um mergulho profundo, uma das preocupações dos mergulhadores está relacionada ao processo de respiração, que depende de fatores como a profundidade e a composição da mistura gasosa no cilindro.\n\nAo mergulhar, uma pessoa fica sujeita a uma pressão hidrostática que aumenta em 1 atmosfera (atm) a cada 10 metros afundados. Esse valor deve ser somado à pressão atmosférica ao nível do mar, que também vale 1 atm. O aumento de pressão interfere no processo de respiração, pois, para o mergulhador ser capaz de respirar, a pressão do ar respirado precisa ser comparável à pressão a que ele está sujeito. Por esse motivo, os mergulhadores utilizam cilindros de ar comprimido, nos quais a pressão do ar pode ser tão alta quanto a pressão do local em que o mergulhador estiver.\n\nConsidere um mergulho no qual o mergulhador encontra-se a 40 metros abaixo da superfície do mar. Nessa situação, a pressão do gás no interior do cilindro deve ser ajustada, em atm, para o valor de",
+   "alternativas": {
+    "A": "3.",
+    "B": "4.",
+    "C": "5.",
+    "D": "6.",
+    "E": "7."
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q28-17-0414.png",
+     "largura": 527,
+     "altura": 48
+    }
+   ],
+   "paginas": [
+    17
+   ],
+   "resposta": "C",
+   "competencia": "C5"
+  },
+  {
+   "numero": 29,
+   "apoio": null,
+   "enunciado": "Na superfície, o ar respirado é uma mistura principalmente dos gases nitrogênio e oxigênio. Embora, durante o mergulho, o oxigênio seja continuamente utilizado pelo nosso organismo, gases que normalmente são inertes (como o nitrogênio e o hélio) também se dissolvem e se acumulam no sangue e nos tecidos. Conforme o mergulhador retorna à superfície, há a diminuição da pressão cuja variação, se for muito rápida, pode levar os gases acumulados a formar bolhas que podem se expandir, lesionar tecidos e obstruir vasos sanguíneos, resultando em um quadro conhecido como a “doença da descompressão”. Para evitar essa “doença”, a atitude mais cautelosa que um mergulhador deve tomar é",
+   "alternativas": {
+    "A": "mergulhar o mais fundo possível antes de retornar à superfície.",
+    "B": "realizar exames médicos para checar a pressão sanguínea antes de mergulhar.",
+    "C": "subir até a metade do caminho e aumentar a velocidade de subida na metade final.",
+    "D": "subir rapidamente até o nível do mar para diminuir a pressão o mais rápido possível.",
+    "E": "subir lentamente até o nível do mar para que a pressão varie o mínimo possível ao longo do tempo."
+   },
+   "figuras": [],
+   "paginas": [
+    17
+   ],
+   "resposta": "E",
+   "competencia": "C4"
+  },
+  {
+   "numero": 30,
+   "apoio": null,
+   "enunciado": "",
+   "alternativas": {
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": "",
+    "E": ""
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q30-inteira-18l.png",
+     "largura": 346,
+     "altura": 317
+    },
+    {
+     "arquivo": "etec-2023-1-q30-inteira-18f.png",
+     "largura": 555,
+     "altura": 538
+    }
+   ],
+   "paginas": [
+    18
+   ],
+   "resposta": "B",
+   "modo": "imagem",
+   "competencia": "C3"
+  },
+  {
+   "numero": 31,
+   "apoio": null,
+   "enunciado": "Se um golfinho emitir ondas sonoras com frequência de 100 000 Hz, ele será capaz de perceber objetos que tenham dimensões, em metros, a partir de",
+   "alternativas": {
+    "A": "0,014.",
+    "B": "0,070.",
+    "C": "0,010.",
+    "D": "0,200.",
+    "E": "1,000."
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q31-19-0022.png",
+     "largura": 527,
+     "altura": 48
+    }
+   ],
+   "paginas": [
+    18,
+    19
+   ],
+   "resposta": "A",
+   "competencia": "C4"
+  },
+  {
+   "numero": 32,
+   "apoio": null,
+   "enunciado": "Além de possibilitar a identificação de objetos em regiões de pouca iluminação, o sistema de ecolocalização tem um tempo de resposta curto, o que permite aos animais, como o golfinho, movimentarem-se com agilidade, facilitando a obtenção de alimentos e a fuga de predadores.\n\nConsiderando a velocidade de propagação da onda sonora na água, o intervalo de tempo entre um golfinho emitir uma onda sonora, esta refletir em um peixe localizado a 140 metros de distância e o golfinho detectar o seu eco é, em segundos, de",
+   "alternativas": {
+    "A": "0,1.",
+    "B": "0,2.",
+    "C": "0,3.",
+    "D": "0,4.",
+    "E": "0,5."
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q32-19-0098.png",
+     "largura": 310,
+     "altura": 175
+    }
+   ],
+   "paginas": [
+    19
+   ],
+   "resposta": "B",
+   "competencia": "C4"
+  },
+  {
+   "numero": 33,
+   "apoio": null,
+   "enunciado": "",
+   "alternativas": {
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": "",
+    "E": ""
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q33-inteira-19l.png",
+     "largura": 339,
+     "altura": 327
+    },
+    {
+     "arquivo": "etec-2023-1-q33-inteira-19f.png",
+     "largura": 555,
+     "altura": 274
+    },
+    {
+     "arquivo": "etec-2023-1-q33-inteira-20f.png",
+     "largura": 555,
+     "altura": 366
+    },
+    {
+     "arquivo": "etec-2023-1-q33-inteira-20l.png",
+     "largura": 280,
+     "altura": 237
+    },
+    {
+     "arquivo": "etec-2023-1-q33-inteira-20r.png",
+     "largura": 283,
+     "altura": 170
+    }
+   ],
+   "paginas": [
+    19,
+    20
+   ],
+   "resposta": "E",
+   "modo": "imagem",
+   "competencia": "C3"
+  },
+  {
+   "numero": 34,
+   "apoio": null,
+   "enunciado": "Os trechos apresentados retratam um cenário caracterizado",
+   "alternativas": {
+    "A": "pela diversidade sociocultural, resultando em uma sociedade próspera.",
+    "B": "pela pobreza, reforçada pelas imagens do urubu e da sujeira.",
+    "C": "pelo uso recorrente da lama como matéria-prima para a indústria.",
+    "D": "pelo desenvolvimento urbano e socioambiental.",
+    "E": "pela riqueza de oportunidades ao indivíduo."
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q34-20-0540.png",
+     "largura": 527,
+     "altura": 48
+    }
+   ],
+   "paginas": [
+    20
+   ],
+   "resposta": "B",
+   "competencia": "C1"
+  },
+  {
+   "numero": 35,
+   "apoio": null,
+   "enunciado": "Sobre os textos, é correto afirmar que",
+   "alternativas": {
+    "A": "são escritos em terceira pessoa, sem envolvimento do eu lírico nas ações representadas.",
+    "B": "as “asas” dos urubus, diferentemente das “asas” do eu lírico, representam restrição.",
+    "C": "as preposições “de” e “a”, na passagem “da lama ao caos”, indicam respectivamente origem e destino.",
+    "D": "“quanto” pode ser substituído por “embora” na passagem “quanto mais miséria tem”.",
+    "E": "o gerúndio em “pintando” e “segurando” expressa ações concluídas no passado."
+   },
+   "figuras": [],
+   "paginas": [
+    20
+   ],
+   "resposta": "C",
+   "competencia": "C2"
+  },
+  {
+   "numero": 36,
+   "apoio": "texto-36",
+   "enunciado": "um número.\n\nAdmita que esse número é a solução da equação: 4(n + 6) = 5n – (28 – 3n)\n\nAssinale a alternativa que apresenta o valor que deveria estar no lugar onde aparece .",
+   "alternativas": {
+    "A": "26",
+    "B": "13",
+    "C": "11",
+    "D": "8",
+    "E": "4"
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q36-21-0332.png",
+     "largura": 527,
+     "altura": 48
+    }
+   ],
+   "paginas": [
+    21
+   ],
+   "resposta": "B",
+   "competencia": "C2"
+  },
+  {
+   "numero": 37,
+   "apoio": "texto-36",
+   "enunciado": "quilômetros, igual a aproximadamente",
+   "alternativas": {
+    "A": "3,0×104.",
+    "B": "3,0×103.",
+    "C": "3,0×102.",
+    "D": "3,0×101.",
+    "E": "3,0×100."
+   },
+   "figuras": [],
+   "paginas": [
+    21
+   ],
+   "resposta": "B",
+   "competencia": "C2"
+  },
+  {
+   "numero": 38,
+   "apoio": null,
+   "enunciado": "Manguezais são ecossistemas de transição entre ambientes terrestre e aquático, específicos de regiões tropicais e subtropicais, sujeitos aos regimes das marés. No Brasil, ocupam uma área superior a 1 200000 hectares, que se estendem do litoral do Amapá até o de Santa Catarina. A salinidade do solo provocada pelo encontro de águas do mar e do rio, assim como as cheias e as vazantes das marés trazem características singulares para essa vegetação. Em nosso litoral, os manguezais são formados basicamente por três espécies de mangue:\n\nr O mangue-vermelho, ou sapateiro. Seu caule, se raspado, apresenta a cor vermelha, vindo daí o nome. É a espécie mais conhecida e de fácil identificação do litoral brasileiro. Foi muito utilizado em curtumes para tingimento de couros.\n\nr O mangue-branco, chamado também de tinteira, localiza-se mais para o interior dos manguezais. A casca e as folhas dessa espécie podem ser usadas na medicina popular para tratar de diarreias. r O mangue-preto, canoé, siriúba ou sereíba. É também conhecido pelo uso em construção de canoas de um único tronco.\n\nEm comum, eles têm raízes pneumatóforas, ou respiratórias, ocorrem em áreas alagadiças e crescem verticalmente para que haja a troca gasosa com a atmosfera, quer dizer, para que as árvores respirem.\n\nA importância da vegetação dos manguezais está, entre outros fatores, na redução de erosão marinha, uma vez que diminui o impacto de ondas maiores na costa litorânea, além de servir de berçário para a reprodução de muitas espécies marinhas.\n\nDesde 1965, os manguezais são considerados áreas de preservação permanente em razão de sua importância ecológica. Desde o ano 2000, o dia 26 de julho foi escolhido como Dia Mundial de Proteção aos Manguezais.\n\n<https://tinyurl.com/2vuzbv94> Acesso em: 17.09.2022. Adaptado.\n\nEm relação aos ecossistemas citados no texto, é correto afirmar que são",
+   "alternativas": {
+    "A": "divididos basicamente em três espécies, sendo o mangue branco o mais conhecido, pois é utilizado como tintura para couros.",
+    "B": "importantes elementos facilitadores dos processos erosivos que ocorrem nas regiões costeiras, em função de ações das correntes marítimas.",
+    "C": "ambientes costeiros que apresentam raízes aéreas e que existem exclusivamente nos estados do Amapá e de Santa Catarina.",
+    "D": "áreas de proteção permanente, além de serem fundamentais para a reprodução de diversas espécies de peixes e crustáceos.",
+    "E": "encontrados nas regiões litorâneas do Brasil, principalmente nos estados de Tocantins e Goiás."
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q38-22-0357.png",
+     "largura": 527,
+     "altura": 48
+    }
+   ],
+   "paginas": [
+    21,
+    22
+   ],
+   "resposta": "D",
+   "competencia": "C2"
+  },
+  {
+   "numero": 39,
+   "apoio": null,
+   "enunciado": "Considere o mapa.\n\nO evento histórico retratado no mapa é",
+   "alternativas": {
+    "A": "o Bloqueio Continental, decretado por Napoleão Bonaparte em 1806.",
+    "B": "a Guerra da Argélia, que culminou na independência do país africano em 1962.",
+    "C": "o ataque do Terceiro Estado contra Luís XVI , na Revolução Francesa, em 1789.",
+    "D": "o Desembarque de tropas dos países aliados na Normandia, litoral da França, em 1944.",
+    "E": "a Guerra Franco-Prussiana, que colocou fim ao processo de Unificação Alemã em 1871."
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q39-22-0410.png",
+     "largura": 433,
+     "altura": 302
+    },
+    {
+     "arquivo": "etec-2023-1-q39-23-0175.png",
+     "largura": 527,
+     "altura": 48
+    }
+   ],
+   "paginas": [
+    22,
+    23
+   ],
+   "resposta": "D",
+   "competencia": "C1"
+  },
+  {
+   "numero": 40,
+   "apoio": null,
+   "enunciado": "Leia a tirinha.\n\n<https://tinyurl.com/ys3sz8w5> Acesso em: 14.09.2022. Original colorido.\n\nNo último quadro da tirinha, é possível observar um grupo de peixes de tamanhos diversos, duas plantas aquáticas e duas conchas de formatos diferentes.\n\nConsidere que você irá retirar do aquário um único peixe, uma única planta e uma única concha nessa ordem. Diante disso, então o total de maneiras de realizar essa ação é",
+   "alternativas": {
+    "A": "96.",
+    "B": "32.",
+    "C": "12.",
+    "D": "10.",
+    "E": "4. NÃO AMASSE, NÃO DOBRE, NEM RASURE ESTA FOLHA."
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q40-23-0238.png",
+     "largura": 561,
+     "altura": 235
+    },
+    {
+     "arquivo": "etec-2023-1-q40-24--032.png",
+     "largura": 463,
+     "altura": 110
+    },
+    {
+     "arquivo": "etec-2023-1-q40-24-0000.png",
+     "largura": 476,
+     "altura": 119
+    },
+    {
+     "arquivo": "etec-2023-1-q40-24-0153.png",
+     "largura": 554,
+     "altura": 88
+    },
+    {
+     "arquivo": "etec-2023-1-q40-24-0261.png",
+     "largura": 552,
+     "altura": 171
+    },
+    {
+     "arquivo": "etec-2023-1-q40-24-0451.png",
+     "largura": 551,
+     "altura": 201
+    }
+   ],
+   "paginas": [
+    23,
+    24
+   ],
+   "resposta": "B",
+   "competencia": "C1"
+  }
+ ],
+ "competencias": {
+  "C1": "Interpretar diferentes tipos de textos como crônicas, poesias, charges, tabelas, gráficos, mapas, imagens e outras formas de representação",
+  "C2": "Aplicar conhecimentos desenvolvidos no ensino fundamental para a compreensão da realidade e para a resolução de problemas",
+  "C3": "Analisar criticamente argumentos apresentados nas questões",
+  "C4": "Reconhecer e relacionar diferentes formas de linguagens, abordagens e técnicas de comunicação e expressão",
+  "C5": "Avaliar ações e resoluções de acordo com critérios estabelecidos. Arquivo gerado em 22/12/2022 10:47:16 | Página 1 de 1"
+ },
+ "gabarito": "gabarito-2023-1sem.pdf"
+}

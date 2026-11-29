@@ -1,0 +1,1056 @@
+{
+ "codigo": "etec-2026-2",
+ "tipo": "etec",
+ "arquivo": "provaVestibulinho2-2026.pdf",
+ "textos": [
+  {
+   "id": "texto-08",
+   "de": 8,
+   "ate": 9,
+   "chamada": "Leia o texto para responder às questões 8 e 9.",
+   "texto": "O transporte de produtos químicos é controlado e cercado de muitos cuidados para evitar acidentes, como o ocorrido com uma carreta na BR–354. A carreta se chocou com um caminhão, causando vazamento de Tanalith, um fungicida e inseticida de alta toxidade.\n\n<https://tinyurl.com/45cdue7y> Acesso em: 13.04.2026. Adaptado. Composição química do Tanalith:\n\nFonte dos dados: <https://tinyurl.com/53xr5dbr> Acesso em: 13.04.2026.",
+   "figuras": [
+    {
+     "arquivo": "etec-2026-2-texto-08-05-0227.png",
+     "largura": 231,
+     "altura": 177
+    }
+   ]
+  },
+  {
+   "id": "texto-13",
+   "de": 13,
+   "ate": 14,
+   "chamada": "Leia o texto para responder às questões 13 e 14.",
+   "texto": "O consumo excessivo de sacarose (açúcar de mesa) pode sobrecarregar a capacidade metabólica do fígado, influenciando a produção de gordura intra-hepática, levando a esteatose hepática.\n\nO transporte e processamento da sacarose no organismo humano envolve a sua quebra, no intestino delgado, em glicose e frutose.\n\nA glicose e a frutose são levadas diretamente para o fígado.\n\nA frutose é metabolizada principalmente no fígado.\n\nJá a glicose é distribuída para o sangue e a sua quantidade é regulada pela ação da insulina.\n\nA glicose e a frutose apresentam as respectivas fórmulas estruturais:\n\nH O C H C OH HO C H H C OH H C OH C H₂ OH **Glicose** (C₆ H₁₂ O₆)",
+   "figuras": []
+  },
+  {
+   "id": "texto-22",
+   "de": 22,
+   "ate": 23,
+   "chamada": "Leia o trecho para responder às questões 22 e 23.",
+   "texto": "Como estratégia de implantação, a Linha 17–Ouro do Monotrilho foi dividida em 3 trechos de implementação. Estima-se que o trecho 1 deve ter 6,3 km e gerar uma economia de 34 minutos no tempo de viagem do trajeto entre suas estações terminais. Este trajeto, atualmente, leva 48 minutos utilizando-se o sistema de ônibus. A previsão é de que o trecho 2 tenha aproximadamente 6,4 km, enquanto o trecho 3 deve ter perto de 5 km. PROCHNO, (J) (A) (F) C et al . Linha 17–Ouro: estágio atual e perspectivas. **Revista Brasil Engenharia** . Engenho Editora Técnica. Brasil/São Paulo, n.º1, Ano 1, p. 138-143, JAN-FEV-MAR. 2020. Adaptado.",
+   "figuras": []
+  },
+  {
+   "id": "texto-29",
+   "de": 29,
+   "ate": 31,
+   "chamada": "Leia o texto para responder às questões de 29 a 31.",
+   "texto": "<https://tinyurl.com/2x73cpnc> Acesso em: 13.04.2026. Original colorido.",
+   "figuras": [
+    {
+     "arquivo": "etec-2026-2-texto-29-14-0062.png",
+     "largura": 258,
+     "altura": 362
+    }
+   ]
+  },
+  {
+   "id": "texto-38",
+   "de": 38,
+   "ate": 39,
+   "chamada": "Leia o texto para responder às questões 38 e 39.",
+   "texto": "Para garantir sua segurança, ciclistas devem utilizar equipamentos luminosos, especialmente ao pedalar à noite. Uma das opções é o uso de uma luz alimentada por um pequeno gerador acoplado à roda da bicicleta. Alguns desses sistemas utilizam circuitos com várias lâmpadas conectadas em série, garantindo maior visibilidade durante o trajeto.",
+   "figuras": []
+  },
+  {
+   "id": "texto-46",
+   "de": 46,
+   "ate": 47,
+   "chamada": "Leia o texto para responder às questões 46 e 47.",
+   "texto": "O gás oxigênio (O₂) inspirado entra nos pulmões, chega aos alvéolos pulmonares de onde se difunde para os capilares sanguíneos. Esse gás penetra nas hemácias e se combina com a hemoglobina, formando oxi-hemoglobina, que é o principal composto responsável pelo transporte do gás oxigênio no corpo humano.\n\nNos tecidos do corpo, a oxi-hemoglobina libera o gás oxigênio, que sai das hemácias e se difunde nas células, que precisam dele para realizar a respiração celular. Simultaneamente, o gás carbônico (CO₂) produzido pelas células entra nos capilares, sendo transportado até os alvéolos pulmonares de onde é eliminado na expiração, completando o ciclo respiratório.",
+   "figuras": []
+  }
+ ],
+ "questoes": [
+  {
+   "numero": 1,
+   "apoio": null,
+   "enunciado": "Além de garantir a fertilidade do solo para a agricultura, o Rio Nilo funcionou como a principal “estrada” do Egito antigo, conectando o Alto Egito (sul) ao Baixo Egito (norte).\n\nConsiderando as características geográficas da região e a importância do rio para o deslocamento de pessoas e de mercadorias, os meios de transporte mais utilizados pelos egípcios para integrar seu território e realizar comércio eram",
+   "alternativas": {
+    "A": "as carroças, puxadas por cavalos, utilizadas em estradas asfaltadas nas margens de toda a extensão do rio Nilo.",
+    "B": "os camelos, conhecidos como “navios do deserto”, usados em caravanas que cruzavam o Saara para transportar mercadorias para o Soweto, na África do Sul.",
+    "C": "as embarcações a vela ou a remo, construídas para navegar pelo Nilo, cujas águas facilitavam o transporte de cargas de cereais e de pedras.",
+    "D": "os trenós, arrastados por bois sobre a areia, utilizados no transporte de blocos de pedra para a construção das pirâmides.",
+    "E": "as carruagens puxadas por éguas, ideais para o deslocamento rápido de exércitos e de mensageiros entre as cidades-Estado."
+   },
+   "figuras": [],
+   "paginas": [
+    2
+   ],
+   "resposta": "C",
+   "competencia": "C2"
+  },
+  {
+   "numero": 2,
+   "apoio": null,
+   "enunciado": "As peregrinações contribuíram para o desenvolvimento das vias de comunicação medievais. As estradas, até então precárias e perigosas, tornaram-se mais movimentadas, exigindo a construção de pontes e de hospedarias, além da atuação de ordens religiosas para proteger os viajantes. Esse fluxo constante de pessoas disseminou informações e práticas culturais e dinamizou a economia local.\n\nA principal motivação desse fluxo e a sua consequência eram, respectivamente,",
+   "alternativas": {
+    "A": "comercial, ligada às feiras de Champagne, cujo desenvolvimento permitiu a formação de uma rede bancária internacional.",
+    "B": "religiosa, com a visita a locais sagrados como Santiago de Compostela e Roma, o que resultou na dinamização do comércio e na revitalização das cidades e das rotas.",
+    "C": "política, visando à centralização do poder nas mãos dos reis, o que ocasionou o fim do sistema de suserania e vassalagem.",
+    "D": "militar, com a participação de diferentes exércitos nas Cruzadas, o que permitiu a expansão do Império Bizantino sobre a Europa Oriental.",
+    "E": "acadêmica, e estava relacionada às primeiras universidades, cujas fundações favoreceram a padronização do latim como língua universal. |"
+   },
+   "figuras": [],
+   "paginas": [
+    2
+   ],
+   "resposta": "B",
+   "competencia": "C3"
+  },
+  {
+   "numero": 3,
+   "apoio": null,
+   "enunciado": "A construção de embarcações mais resistentes e velozes foi uma inovação tecnológica decisiva para as Grandes Navegações. Países como Portugal e Espanha investiram em tecnologia e na formação de navegadores. No contexto europeu do século XV , o desenvolvimento de tecnologias náuticas e a organização de expedições marítimas de longa distância estavam diretamente associados à",
+   "alternativas": {
+    "A": "ascensão do poder político dos senhores feudais, que financiavam a busca por novas terras para expandir seus feudos.",
+    "B": "aliança entre a Igreja Católica e as cidades italianas, que desejavam contornar a crise do Mar Mediterrâneo.",
+    "C": "organização dos trabalhadores urbanos nas corporações de ofício, que viam na navegação uma forma de fugir da servidão.",
+    "D": "expansão do Império Mongol, que dominava as rotas terrestres e forçava os europeus a buscar caminhos alternativos pelo mar.",
+    "E": "centralização política nas monarquias, que buscavam ampliar o comércio, acumular riquezas e fortalecer o poder do Estado."
+   },
+   "figuras": [],
+   "paginas": [
+    3
+   ],
+   "resposta": "E",
+   "competencia": "C2"
+  },
+  {
+   "numero": 4,
+   "apoio": null,
+   "enunciado": "O tráfico atlântico de africanos escravizados envolveu uma operação logística que ligava três continentes. As embarcações partiam da Europa com mercadorias (como armas, cachaça e tecidos) para a África. Na África, essas mercadorias eram trocadas por pessoas escravizadas, que eram então transportadas através do Atlântico até a América.\n\nEssas relações comerciais ocorreram entre os séculos XVI e XIX e, entre os historiadores, o nome atribuído a elas é",
+   "alternativas": {
+    "A": "Rota Transpacífica.",
+    "B": "Rota das Especiarias.",
+    "C": "Rota da Seda.",
+    "D": "Comércio Triangular.",
+    "E": "Comércio Intercolonial."
+   },
+   "figuras": [],
+   "paginas": [
+    3
+   ],
+   "resposta": "D",
+   "competencia": "C2"
+  },
+  {
+   "numero": 5,
+   "apoio": null,
+   "enunciado": "Cada época histórica criou soluções de transporte (a estrada romana, a navegação à vela, a ferrovia, o avião) que moldaram as relações entre os homens e a economia.\n\nAo analisar criticamente a evolução dos meios de transporte e sua influência na sociedade, um jovem que está refletindo sobre o seu futuro profissional conclui corretamente que",
+   "alternativas": {
+    "A": "a tecnologia determina os rumos da vida profissional, sendo impossível planejar uma carreira sem dominar as ferramentas de transporte mais modernas.",
+    "B": "inovações nos transportes geram oportunidades de trabalho restritas aos físicos e aos engenheiros.",
+    "C": "a mobilidade espacial é fator secundário na vida moderna, pois, com a adoção do trabalho remoto, as necessidades de deslocamento cessaram.",
+    "D": "transformações nos transportes geram profissões e oportunidades, logo, o desenvolvimento pessoal e profissional vincula-se a mudanças históricas e tecnológicas.",
+    "E": "a escolha profissional deve ignorar o contexto histórico e tecnológico, focando nas aptidões individuais, que são imutáveis. | **3**"
+   },
+   "figuras": [],
+   "paginas": [
+    3
+   ],
+   "resposta": "D",
+   "competencia": "C5"
+  },
+  {
+   "numero": 6,
+   "apoio": null,
+   "enunciado": "Observe a imagem.\n\n<https://tinyurl.com/2mw46xus> Acesso em: 15.04.2026. Original colorido.\n\nA tela do artista Jean-Baptiste Debret retrata uma cena do cotidiano urbano no Brasil do século XIX . O funcionamento do meio de locomoção representado revela uma estrutura social caracterizada pela",
+   "alternativas": {
+    "A": "disseminação do trabalho livre, no qual os carregadores atuavam como prestadores de serviço com privilégios garantidos por leis imperiais.",
+    "B": "exploração do trabalho escravizado, em que a força física de pessoas negras era apropriada para garantir o conforto e a distinção da aristocracia.",
+    "C": "convivência pacífica entre os grupos sociais, evidenciada pela proximidade física nos espaços públicos e pelo compartilhamento dos meios de locomoção.",
+    "D": "mecanização dos transportes urbanos, por meio da importação de equipamentos europeus e a contratação de trabalhadores com treinamento técnico especializado.",
+    "E": "autossuficiência técnica dos grupos dominantes, que utilizavam os saberes tradicionais africanos para o desenvolvimento de meios de transporte inovadores."
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2026-2-q06-04-0055.png",
+     "largura": 261,
+     "altura": 190
+    }
+   ],
+   "paginas": [
+    4
+   ],
+   "resposta": "B",
+   "competencia": "C1"
+  },
+  {
+   "numero": 7,
+   "apoio": null,
+   "enunciado": "Às cinco e meia da manhã, nesta cidade de Anápolis, Estado de Goiás, em 18 de abril de 1956, o presidente da República, Juscelino Kubitschek, assinou a mensagem dirigida ao Congresso Nacional, em que pede que seja decretada a mudança da capital da República para a região do Planalto Central, na área que constituirá o futuro Distrito Federal.\n\n<https://tinyurl.com/68ueddp3> Acesso em: 12.04.2026. Adaptado. A partir das informações presentes no texto, é correto afirmar que",
+   "alternativas": {
+    "A": "a nova capital localizava-se na Bahia e utilizou mão de obra recém-libertada da escravidão, transportada do Sudeste para o Nordeste por estradas de ferro.",
+    "B": "o governo evitou o endividamento externo, financiando a construção da nova capital, Belo Horizonte, com recursos provenientes da venda de café e da exportação de minério de ferro.",
+    "C": "a mudança da capital para São Paulo foi uma decisão impopular que gerou grandes protestos, sendo necessária a utilização de aviões da FAB para transportar os operários à força.",
+    "D": "a mensagem se refere à construção de Brasília, cidade cujo projeto priorizava o transporte individual, refletindo a crença no progresso e o incentivo à indústria automobilística.",
+    "E": "as obras de infraestrutura para as reformas da cidade do Rio de Janeiro, a nova capital, paralisaram os investimentos em transportes nas demais regiões do país. |"
+   },
+   "figuras": [],
+   "paginas": [
+    4
+   ],
+   "resposta": "D",
+   "competencia": "C1"
+  },
+  {
+   "numero": 8,
+   "apoio": "texto-08",
+   "enunciado": "Sobre a tabela, assinale a alternativa correta.",
+   "alternativas": {
+    "A": "Entre os ingredientes identificados por seus nomes e fórmulas na tabela, o CrO₃ é o que está presente em maior porcentagem em massa.",
+    "B": "A porcentagem em massa de CuO excede à de CrO₃.",
+    "C": "Metade da composição do Tanalith, em massa, corresponde à presença de compostos de cobre.",
+    "D": "O Tanalith apresenta 70%, em massa, correspondente a compostos oxigenados.",
+    "E": "A soma das porcentagens em massa fornecidas na tabela leva a um valor inferior a 100%."
+   },
+   "figuras": [],
+   "paginas": [
+    5
+   ],
+   "resposta": "A",
+   "competencia": "C4"
+  },
+  {
+   "numero": 9,
+   "apoio": "texto-08",
+   "enunciado": "Analisando as fórmulas dos compostos apresentados na tabela, pode-se concluir que são",
+   "alternativas": {
+    "A": "ácidos oxigenados.",
+    "B": "bases metálicas.",
+    "C": "sais metálicos.",
+    "D": "óxidos metálicos.",
+    "E": "óxidos de não metais. | **5**"
+   },
+   "figuras": [],
+   "paginas": [
+    5
+   ],
+   "resposta": "D",
+   "competencia": "C2"
+  },
+  {
+   "numero": 10,
+   "apoio": null,
+   "enunciado": "O elemento cromo apresenta número atômico (Z) 24 e número de massa (A) 52. Portanto, ele é representado corretamente por",
+   "alternativas": {
+    "A": "24 Cr .",
+    "B": "52 Cr .",
+    "C": "76 Cr .",
+    "D": "52 Cu .",
+    "E": "24 Cu ."
+   },
+   "figuras": [],
+   "paginas": [
+    6
+   ],
+   "resposta": "B",
+   "competencia": "C4"
+  },
+  {
+   "numero": 11,
+   "apoio": null,
+   "enunciado": "O transporte do gás oxigênio, O₂, no corpo, ocorre para a realização da respiração celular, processo em que se dá também a produção de gás carbônico, CO₂.\n\nEsses gases são classificados, respectivamente, como",
+   "alternativas": {
+    "A": "substância pura simples e mistura.",
+    "B": "substância pura simples e substância pura composta.",
+    "C": "substância pura composta e substância pura simples.",
+    "D": "substância pura composta e mistura.",
+    "E": "mistura e substância pura composta."
+   },
+   "figuras": [],
+   "paginas": [
+    6
+   ],
+   "resposta": "B",
+   "competencia": "C2"
+  },
+  {
+   "numero": 12,
+   "apoio": null,
+   "enunciado": "O transporte de substâncias em laboratório exige rigorosa segurança para evitar acidentes e contaminações. Produtos químicos devem ser movidos em carrinhos, bandejas ou cestas adequadas, com recipientes bem fechados e rotulados.\n\nInadvertidamente, foi usado um frasco de capacidade de 200 mL, sem rótulo e com resíduo de solução de ácido clorídrico, HC l , para transportar 100 mL de solução de hidróxido de sódio, NaOH. Ambos de mesma concentração.\n\nEsses compostos, quando apresentam a mesma concentração, reagem na proporção em volume de 1:1, levando à formação do sal cloreto de sódio, NaC l , conforme a equação química representada.\n\nReação de neutralização:\n\nHC l + NaOH → NaC l + H₂ O Sabendo-se que a quantidade de HC l era de apenas 5 mL, sobre o ocorrido, é correto afirmar que",
+   "alternativas": {
+    "A": "o ácido foi totalmente neutralizado, mas a solução de NaOH está contaminada com pequena quantidade de NaC l .",
+    "B": "a base foi totalmente neutralizada, mas a solução de HC l está contaminada com pequena quantidade de NaC l .",
+    "C": "a solução transportada era apenas de NaC l devido à neutralização total do HC l pelo NaOH.",
+    "D": "a solução transportada era uma mistura de HC l e NaOH devido à neutralização parcial do HC l .",
+    "E": "a solução transportada, devido à reação, apresentava as três substâncias: HC l , NaOH e NaC l . |"
+   },
+   "figuras": [],
+   "paginas": [
+    6
+   ],
+   "resposta": "A",
+   "competencia": "C3"
+  },
+  {
+   "numero": 13,
+   "apoio": "texto-13",
+   "enunciado": "C H₂ OH C O HO C H H C OH H C OH C H₂ OH **Frutose** (C₆ H₁₂ O₆)\n\nSabendo que isômeros são compostos que apresentam a mesma fórmula molecular e diferentes fórmulas estruturais, pode-se afirmar, corretamente, que",
+   "alternativas": {
+    "A": "glicose e frutose são isômeros, pois apresentam fórmulas moleculares iguais e estruturais diferentes.",
+    "B": "glicose e frutose são isômeros, pois apresentam fórmulas moleculares e estruturais diferentes.",
+    "C": "glicose e frutose são isômeros, pois apresentam fórmulas moleculares e estruturais iguais.",
+    "D": "glicose e frutose não podem ser isômeros, pois apresentam fórmulas moleculares e estruturais diferentes.",
+    "E": "glicose e frutose não podem ser isômeros, pois apresentam fórmulas moleculares diferentes e estruturais iguais."
+   },
+   "figuras": [],
+   "paginas": [
+    7
+   ],
+   "resposta": "A",
+   "competencia": "C4"
+  },
+  {
+   "numero": 14,
+   "apoio": "texto-13",
+   "enunciado": "Baseando-se no texto, para se ter boa qualidade de vida, uma meta é procurar ingerir",
+   "alternativas": {
+    "A": "grande quantidade de sacarose, pois sobrecarrega o fígado.",
+    "B": "grande quantidade de sacarose, pois será usada como fonte de insulina.",
+    "C": "grande quantidade de sacarose, pois é benéfica para o funcionamento do fígado.",
+    "D": "pequena quantidade de sacarose, pois a glicose é metabolizada no fígado.",
+    "E": "pequena quantidade de sacarose, pois seu excesso leva à esteatose hepática. | **7**"
+   },
+   "figuras": [],
+   "paginas": [
+    7
+   ],
+   "resposta": "E",
+   "competencia": "C5"
+  },
+  {
+   "numero": 15,
+   "apoio": null,
+   "enunciado": "O Estreito de Ormuz é uma das principais artérias marítimas da economia global. Por ele, navegam petroleiros que transportam cerca de um quinto da produção mundial diária de petróleo. Essa rota marítima é considerada um ponto de estrangulamento crucial para o transporte global desse mineral.\n\n<https://tinyurl.com/4rm5v3x7> Acesso em: 06.04.2026. Adaptado. Esse Estreito conecta o",
+   "alternativas": {
+    "A": "Mar Morto ao Mar Cáspio, na Ásia.",
+    "B": "Golfo Pérsico ao Golfo de Omã, na Ásia.",
+    "C": "Mar Vermelho ao Mar Mediterrâneo, na África.",
+    "D": "Mar Cáspio ao Golfo da Califórnia, na América.",
+    "E": "Golfo do México ao Mar do Caribe, na América."
+   },
+   "figuras": [],
+   "paginas": [
+    8
+   ],
+   "resposta": "B",
+   "competencia": "C2"
+  },
+  {
+   "numero": 16,
+   "apoio": null,
+   "enunciado": "A linha ferroviária mais alta do mundo, apelidada “Trem do Céu”, estende-se por quase dois mil quilômetros entre Xining, a capital da província de Qinghai, na China, passando pelos planaltos tibetanos até alcançar Lhasa, capital da Região Autônoma do Tibete, também na China, que está situada a cerca de cinco mil metros acima do nível do mar. O ar na região da ferrovia Qinghai-Tibete pode ser até 40% mais rarefeito do que o normal, e as temperaturas podem chegar a marcar –40 °C. O ponto mais alto do percurso está a 5 072 metros de altitude e situa-se em Passo Tanggula, no condado de Amdo, onde tem uma estação que foi inaugurada em 2006, porém ninguém trabalha lá.\n\n<https://tinyurl.com/3yvxyjkx> Acesso em: 06.04.2026. Adaptado. De acordo com o texto, é correto afirmar que essa ferrovia",
+   "alternativas": {
+    "A": "liga duas regiões chinesas e, durante seu trajeto, é possível encontrar situações climáticas bastante rigorosas aos seres humanos, principalmente no condado de Amdo.",
+    "B": "liga a China ao Tibete, país este que tornou-se independente da Índia em 2006, com o apoio da China, que construiu a ferrovia para auxiliar o país recém-independente.",
+    "C": "termina na estação de Amdo, que foi concluída uma década após a China se tornar um país socialista, pelas mãos de Mao Tsé-Tung, e serviu como forma de propaganda da superioridade do socialismo chinês.",
+    "D": "foi inaugurada no século XIX e, por ser a mais alta do mundo, transita por áreas de dobramentos modernos, ligando-os às planícies de Qinghai, no continente europeu.",
+    "E": "foi planejada para atravessar a Cordilheira dos Andes, a fim de atender a cidade de Passo Tanggula, considerada a mais alta do mundo."
+   },
+   "figuras": [],
+   "paginas": [
+    8
+   ],
+   "resposta": "A",
+   "competencia": "C1"
+  },
+  {
+   "numero": 17,
+   "apoio": null,
+   "enunciado": "Algumas rotas aéreas que conectam a Ásia à América do Norte sobrevoam áreas próximas ao Polo Norte. Essas rotas aéreas são escolhidas para",
+   "alternativas": {
+    "A": "evitar as tempestades tropicais que ocorrem nas regiões polares.",
+    "B": "economizar tempo, combustível e garantir segurança operacional.",
+    "C": "fugir do tráfego aéreo intenso de satélites que ocorre na linha do Equador.",
+    "D": "aproveitar a ausência de gravidade nos polos para economizar combustível.",
+    "E": "garantir que o avião esteja sempre em contato visual com o solo congelado para facilitar a navegação. |"
+   },
+   "figuras": [],
+   "paginas": [
+    8
+   ],
+   "resposta": "B",
+   "competencia": "C3"
+  },
+  {
+   "numero": 18,
+   "apoio": null,
+   "enunciado": "Brasil e China assinaram, em julho de 2025, um acordo de cooperação para desenvolver estudos técnicos sobre a construção de uma ferrovia que ligaria o porto de Ilhéus, na Bahia, ao porto de Chancay, no litoral do Peru, cruzando o continente sul-americano do Atlântico ao Pacífico.\n\n<https://tinyurl.com/mpdhvk6d> Acesso em: 07.04.2026. Adaptado. O principal objetivo geoeconômico dessa infraestrutura é",
+   "alternativas": {
+    "A": "facilitar a migração pendular de trabalhadores entre as capitais sul-americanas e asiáticas.",
+    "B": "reduzir os custos e o tempo de exportação de commodities para o mercado asiático.",
+    "C": "proteger as fronteiras agrícolas sul-americanas contra o avanço da mecanização.",
+    "D": "unificar o fuso horário dos países da América do Sul com os países da Ásia.",
+    "E": "substituir a atual rota ferroviária que liga a Ásia e a América do Sul."
+   },
+   "figuras": [],
+   "paginas": [
+    9
+   ],
+   "resposta": "B",
+   "competencia": "C2"
+  },
+  {
+   "numero": 19,
+   "apoio": null,
+   "enunciado": "O Rodoanel Mário Covas, também conhecido como Rodoanel Metropolitano de São Paulo, é um anel rodoviário com aproximadamente 180 quilômetros de extensão, duas pistas e seis faixas de rodagem. Ele está sendo construído em torno do centro da Grande São Paulo. A construção desse anel viário tem como objetivo <https://tinyurl.com/2j5ks9ej> Acesso em: 18.04.2026. Adaptado.",
+   "alternativas": {
+    "A": "interligar as cidades da região metropolitana por meio de um moderno sistema ferroviário.",
+    "B": "incentivar a ocupação populacional na área lindeira ao Rodoanel, estimulando a construção de moradias populares.",
+    "C": "eliminar a necessidade do transporte público que liga a cidade de São Paulo às outras cidades da região metropolitana.",
+    "D": "desviar o fluxo de veículos pesados que atravessam a cidade de São Paulo, reduzindo o congestionamento urbano.",
+    "E": "transformar as avenidas centrais das cidades da região metropolitana de São Paulo em pistas de alta velocidade para caminhões."
+   },
+   "figuras": [],
+   "paginas": [
+    9
+   ],
+   "resposta": "D",
+   "competencia": "C3"
+  },
+  {
+   "numero": 20,
+   "apoio": null,
+   "enunciado": "A Rodovia Presidente Dutra, inaugurada em 1951, atravessa o Vale do Paraíba, conectando as duas maiores metrópoles do país, São Paulo e Rio de Janeiro. Essa rodovia foi o principal indutor",
+   "alternativas": {
+    "A": "da industrialização do Vale do Paraíba, baseada na extração de madeira nativa da Serra da Mantiqueira.",
+    "B": "da construção de portos secos destinados ao comércio de matérias-primas com países do Mercosul.",
+    "C": "do surgimento de um microclima árido causado pela circulação intensa de caminhões de carga.",
+    "D": "da transformação do Vale do Paraíba na principal área agrícola e pastoril do Brasil.",
+    "E": "da consolidação do Vale do Paraíba como um importante eixo industrial e tecnológico. | **9 9**"
+   },
+   "figuras": [],
+   "paginas": [
+    9
+   ],
+   "resposta": "E",
+   "competencia": "C2"
+  },
+  {
+   "numero": 21,
+   "apoio": null,
+   "enunciado": "Muitas vezes, a realização de um projeto pessoal de vida exige deslocamento espacial, ou seja, mudança de município, de estado ou mesmo de país. Desenvolver a adaptabilidade como uma competência socioemocional é necessário para",
+   "alternativas": {
+    "A": "impedir que o indivíduo sinta saudades de seu local de origem.",
+    "B": "dificultar o aprendizado de novos conhecimentos em uma nova fase.",
+    "C": "lidar com os novos ritmos, fluxos e dinâmicas espaciais do local de destino.",
+    "D": "limitar a criação de novas necessidades ou de trajetórias frente a um obstáculo.",
+    "E": "inviabilizar o amadurecimento individual decorrente de processos de mudança."
+   },
+   "figuras": [],
+   "paginas": [
+    10
+   ],
+   "resposta": "C",
+   "competencia": "C5"
+  },
+  {
+   "numero": 22,
+   "apoio": "texto-22",
+   "enunciado": "Supondo que a velocidade média entre duas estações consecutivas quaisquer da linha 17–Ouro seja sempre a mesma, então o tempo **t** , em minutos, que demoraria para percorrer todos os 3 trechos dessa linha, desconsiderando o tempo de parada em cada uma das estações, é tal que",
+   "alternativas": {
+    "A": "10 ≤ **t** < 20.",
+    "B": "20 ≤ **t** < 30.",
+    "C": "30 ≤ **t** < 40.",
+    "D": "40 ≤ **t** < 50.",
+    "E": "50 ≤ **t** < 60."
+   },
+   "figuras": [],
+   "paginas": [
+    10
+   ],
+   "resposta": "C",
+   "competencia": "C2"
+  },
+  {
+   "numero": 23,
+   "apoio": "texto-22",
+   "enunciado": "Algumas razões são utilizadas em nosso cotidiano. Um exemplo é a velocidade escalar média que é obtida pela divisão entre a distância percorrida e o tempo gasto para percorrê-la.\n\nCom base nessa definição, assinale a alternativa que apresenta a velocidade média estimada do monotrilho no trecho 1 da Linha 17–Ouro.",
+   "alternativas": {
+    "A": "2,2 m/s",
+    "B": "3,1 m/s",
+    "C": "4,3 m/s",
+    "D": "5,6 m/s",
+    "E": "7,5 m/s |"
+   },
+   "figuras": [],
+   "paginas": [
+    10
+   ],
+   "resposta": "E",
+   "competencia": "C1"
+  },
+  {
+   "numero": 24,
+   "apoio": null,
+   "enunciado": "Segundo o Censo de 2022, o meio de transporte mais utilizado, em nosso país, no deslocamento para o trabalho é o automóvel (32%), seguido por ônibus (21%), a pé (18%) e por motocicleta (16%).\n\n<https://tinyurl.com/2d8jm9f7> Acesso em: 28.03.2026. Adaptado. Imagine que essas porcentagens sejam válidas para um grupo de amigos reunidos em um congresso. Se entre eles há 22 pessoas a mais que utilizam automóvel do que ônibus para ir trabalhar, então o número de amigos reunidos é",
+   "alternativas": {
+    "A": "22.",
+    "B": "53.",
+    "C": "87.",
+    "D": "110.",
+    "E": "200."
+   },
+   "figuras": [],
+   "paginas": [
+    11
+   ],
+   "resposta": "E",
+   "competencia": "C2"
+  },
+  {
+   "numero": 25,
+   "apoio": null,
+   "enunciado": "As passagens de fauna são estruturas projetadas para permitir que animais silvestres cruzem com segurança rodovias e ferrovias. Elas podem variar em forma e tamanho, incluindo pontes, túneis e corredores verdes. Em 2022, ambientalistas reivindicaram a construção de uma passagem subterrânea de fauna em Campinas. O projeto previa a construção de uma passagem com formato de cilindro com 82 metros de extensão e 2 metros de diâmetro.\n\n<https://tinyurl.com/2utsbsys> Acesso em: 28.03.2026. Adaptado. .\n\nLembre que o volume de um cilindro é calculado utilizando a fórmula V = A h , em que V é o volume; A é área da base e h é a altura do cilindro.\n\nB B Se desprezarmos a espessura das paredes da passagem subterrânea e adotarmos π = 3, então é correto afirmar que o volume interno da passagem subterrânea é igual a",
+   "alternativas": {
+    "A": "123 m3.",
+    "B": "246 m3.",
+    "C": "492 m3.",
+    "D": "738 m3.",
+    "E": "984 m3. | **11**"
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2026-2-q25-11-0358.png",
+     "largura": 264,
+     "altura": 136
+    },
+    {
+     "arquivo": "etec-2026-2-q25-12-0029.png",
+     "largura": 513,
+     "altura": 44
+    }
+   ],
+   "paginas": [
+    11,
+    12
+   ],
+   "resposta": "B",
+   "competencia": "C1"
+  },
+  {
+   "numero": 26,
+   "apoio": null,
+   "enunciado": "com a fauna silvestre, como, por exemplo, as cercas. Elas são estruturas instaladas entre a rodovia e o ambiente para impedir o acesso dos animais à pista de rodagem e conduzi-los às passagens de fauna. No caso de cercamentos associados a passagens de fauna, recomenda-se o mínimo de 500 m de cercamento para cada lado da passagem de fauna.\n\nObserve o esquema de como cada trecho de cerca deve ser construído:\n\n1,70 m 0,5 m <https://tinyurl.com/z7cr39t> Acesso em: 28.03.2026. Adaptado. Assinale a alternativa que apresenta a área total aproximada de cercamento a ser construído para cada lado da passagem de fauna.",
+   "alternativas": {
+    "A": "1 700 m2",
+    "B": "1 400 m2",
+    "C": "850 m2",
+    "D": ". 750 m2",
+    "E": "650 m2 |"
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2026-2-q26-12-0172.png",
+     "largura": 399,
+     "altura": 245
+    },
+    {
+     "arquivo": "etec-2026-2-q26-12-0389.png",
+     "largura": 437,
+     "altura": 55
+    }
+   ],
+   "paginas": [
+    12
+   ],
+   "resposta": "C",
+   "competencia": "C2"
+  },
+  {
+   "numero": 27,
+   "apoio": null,
+   "enunciado": "A eritropoietina (EPO), produzida principalmente pelos rins, é um hormônio que induz naturalmente a produção de glóbulos vermelhos, responsáveis pelo transporte de oxigênio para os tecidos e os órgãos.\n\nExiste uma forma sintética de EPO para tratar anemias, por exemplo. Mas também há o uso indevido de EPO para melhora do desempenho de um atleta. Seu uso deve ser cuidadosamente monitorado devido ao risco de efeitos colaterais, como aumento da viscosidade sanguínea e trombose.\n\nEstima-se que o mercado de EPO deverá apresentar um crescimento acelerado nos próximos anos, conforme mostrado no gr áfico.\n\n**Crescimento previsto do mercado de EPO em bilhões de dólares americanos (2026)**\n\n2025 2026 2027 2028 2029 2030 <https://tinyurl.com/2w28p4x5> Acesso em: 28.03.2026. Traduzido e adaptado.\n\nAssinale a alternativa que contém o valor médio do tamanho do mercado de EPO durante o período de 2025 a 2030, em bilhões de dólares americanos.",
+   "alternativas": {
+    "A": "16",
+    "B": "18",
+    "C": "24",
+    "D": "26",
+    "E": "27"
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2026-2-q27-13-0156.png",
+     "largura": 198,
+     "altura": 135
+    }
+   ],
+   "paginas": [
+    13
+   ],
+   "resposta": "D",
+   "competencia": "C1"
+  },
+  {
+   "numero": 28,
+   "apoio": null,
+   "enunciado": "Alfred Nobel, em seu último testamento, especificou que a maior parte de sua fortuna deveria ser destinada a prêmios concedidos àqueles que, durante o ano anterior, tiverem conferido o maior benefício à humanidade. Um exemplo foi o Prêmio Nobel de Fisiologia ou de Medicina de 2013, concedido aos doutores James Rothman, Randy Schekman e Thomas Südhof por suas descobertas sobre os mecanismos que regulam o tráfego vesicular, um importante sistema de transporte em nossas células.\n\nCada alternativa expõe um resumo biográfico.\n\n<https://tinyurl.com/mrfpnvr8> Acesso em: 28.03.2026. Adaptado. Assinale a alternativa que apresenta o resumo marcado por ações diretamente voltadas ao cuidado, à assistência ou à melhoria das condições de vida de outras pessoas e que transcenda as fronteiras entre nações.",
+   "alternativas": {
+    "A": "Henry Dunant, empresário e humanitário suíço, co-fundador da Cruz Vermelha e idealizador das Convenções de Genebra, dedicou-se à assistência de feridos em conflitos e à promoção de ações humanitárias.",
+    "B": "William Shakespeare, dramaturgo e poeta inglês, autor de obras que exploram a complexidade das emoções humanas e das relações sociais, e que influenciaram profundamente a literatura, o teatro e a cultura ocidental.",
+    "C": "Drauzio Varella, médico e escritor brasileiro, tornou-se conhecido por sua atuação na comunicação sobre temas de saúde por meio de livros, programas de televisão e campanhas educativas em nosso país.",
+    "D": "Alberto Santos Dumont, aeronauta e inventor brasileiro, destacou-se por desenvolver o avião 14-Bis, contribuindo para o avanço dos transportes e possibilitando maior integração entre diferentes regiões do mundo.",
+    "E": "Neymar Jr., jogador de futebol brasileiro, ganhou notoriedade devido a sua habilidade e desempenho em clubes e na seleção nacional, conquistando títulos importantes e reconhecimento internacional no esporte. | **13**"
+   },
+   "figuras": [],
+   "paginas": [
+    13
+   ],
+   "resposta": "A",
+   "competencia": "C5"
+  },
+  {
+   "numero": 29,
+   "apoio": "texto-29",
+   "enunciado": "O argumento utilizado para justificar que “ser sustentável é ser coletivo” é",
+   "alternativas": {
+    "A": "a ideia de carros de aplicativos e de ônibus emitirem menos poluentes.",
+    "B": "o uso de bicicletas e carros ser mais eficiente que o de transporte público.",
+    "C": "a necessidade de deixar a poluição em casa para utilizar o transporte coletivo.",
+    "D": "o fato de carros particulares poluírem muito transportando poucas pessoas.",
+    "E": "a comparação entre a quantidade de poluentes emitidos por bicicletas e ônibus."
+   },
+   "figuras": [],
+   "paginas": [
+    14
+   ],
+   "resposta": "D",
+   "competencia": "C1"
+  },
+  {
+   "numero": 30,
+   "apoio": "texto-29",
+   "enunciado": "Os termos “apenas” e “e”, no texto, podem ser substituídos por",
+   "alternativas": {
+    "A": "“mal” e “além disso”.",
+    "B": "“somente” e “porém”.",
+    "C": "“logo que” e “portanto”.",
+    "D": "“dificilmente” e “embora”.",
+    "E": "“principalmente” e “porque”. |"
+   },
+   "figuras": [],
+   "paginas": [
+    14
+   ],
+   "resposta": "B",
+   "competencia": "C4"
+  },
+  {
+   "numero": 31,
+   "apoio": "texto-29",
+   "enunciado": "",
+   "alternativas": {
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": "",
+    "E": ""
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2026-2-q31-inteira-15l.png",
+     "largura": 310,
+     "altura": 336
+    },
+    {
+     "arquivo": "etec-2026-2-q31-inteira-15f.png",
+     "largura": 541,
+     "altura": 278
+    }
+   ],
+   "paginas": [
+    15
+   ],
+   "resposta": "E",
+   "modo": "imagem",
+   "competencia": "C1"
+  },
+  {
+   "numero": 32,
+   "apoio": null,
+   "enunciado": "O autor do texto defende a ideia de que <https://tinyurl.com/59yztvdc> Acesso em: 13.04.2026. Adaptado.",
+   "alternativas": {
+    "A": "as relações de amizade entre os países se tornarão difíceis devido ao desenvolvimento comercial.",
+    "B": "o desenvolvimento da tecnologia de comunicação ampliará o isolamento dos países da América do Sul.",
+    "C": "o desenvolvimento de um meio de transporte será responsável pela aproximação cultural e comercial entre os países das Américas.",
+    "D": "as relações comerciais, desenvolvidas espontaneamente entre países diferentes, serão anuladas pela ação do tempo e da distância.",
+    "E": "os meios de comunicação, apesar de incapazes de romper barreiras físicas, serão responsáveis por conectar os países das Américas."
+   },
+   "figuras": [],
+   "paginas": [
+    15
+   ],
+   "resposta": "C",
+   "competencia": "C1"
+  },
+  {
+   "numero": 33,
+   "apoio": null,
+   "enunciado": "A frase “Os países distantes se encontrarão, apesar das barreiras de montanhas, rios e florestas” tem seu sentido corretamente reproduzido em",
+   "alternativas": {
+    "A": "“Embora haja barreiras de montanhas, rios e florestas, os países distantes se encontrarão.”",
+    "B": "“As barreiras são de montanhas, rios e florestas, portanto os países distantes se encontram.”",
+    "C": "“Como inexistem barreiras entre montanhas, rios e florestas, os países distantes se encontrarão.”",
+    "D": "“Se os países distantes se encontrarem, as montanhas, rios e florestas construirão barreiras entre eles.”",
+    "E": "“Ainda que existam países distanciados por barreiras de montanhas, rios e florestas, nos encontraremos.” | **15 Leia a letra da música O Trenzinho do Caipira, composta por Ferreira Gullar para a música de Heitor Villa-Lobos, e responda às questões 34 e 35.** Lá vai o trem com o menino Lá vai a vida a rodar Lá vai ciranda e destino Cidade e noite a girar Lá vai o trem sem destino Pro dia novo encontrar Correndo vai pela **terra** Vai pela **serra** , vai pelo **mar** Cantando pela serra, o luar Correndo entre as estrelas, a voar No ar No ar <https://tinyurl.com/59s3tn6y> Acesso em: 15.05.2026. Adaptado."
+   },
+   "figuras": [],
+   "paginas": [
+    15,
+    16
+   ],
+   "resposta": "A",
+   "competencia": "C4"
+  },
+  {
+   "numero": 34,
+   "apoio": null,
+   "enunciado": "O uso dos termos destacados na canção",
+   "alternativas": {
+    "A": "representa o percurso planejado do trem, refletindo o destino certo do personagem.",
+    "B": "reforça o tédio dos passageiros ao ver a mesma paisagem em lugares diferentes.",
+    "C": "sugere os diversos cenários percorridos pelo trem em sua trajetória sem destino certo.",
+    "D": "expressa a mudança de personagens durante a trajetória percorrida pelo trem.",
+    "E": "indica a alta velocidade do trem ao percorrer lugares diferentes em um único dia."
+   },
+   "figuras": [],
+   "paginas": [
+    16
+   ],
+   "resposta": "C",
+   "competencia": "C1"
+  },
+  {
+   "numero": 35,
+   "apoio": null,
+   "enunciado": "Sobre a canção, é correto afirmar que",
+   "alternativas": {
+    "A": "a imagem do luar “correndo entre as estrelas” evidencia a nostalgia do menino que sente falta de sua casa.",
+    "B": "predomina a linguagem denotativa devido ao uso literal dos termos, como em “lá vai a vida a rodar”.",
+    "C": "“pro dia novo encontrar” auxilia a construção de uma hipérbole que louva os meios de transporte.",
+    "D": "os termos “rodar”, “ciranda” e “girar” reforçam a imagem do movimento do trem e da vida.",
+    "E": "as informações estão organizadas em três parágrafos com quatro versos, e sem rimas. |"
+   },
+   "figuras": [],
+   "paginas": [
+    16
+   ],
+   "resposta": "D",
+   "competencia": "C1"
+  },
+  {
+   "numero": 36,
+   "apoio": null,
+   "enunciado": "Analise o quadrinho.\n\n<https://tinyurl.com/24vd25zc> Acesso em: 13.04.2026. Original colorido.\n\nA mobilidade dentro das cidades é um tema central para se pensar a qualidade de vida dos cidadãos e o futuro das sociedades. Diante dos impactos que o uso de combustíveis fósseis e de carros particulares pode trazer à sociedade, o quadrinho apresenta",
+   "alternativas": {
+    "A": "uma alternativa de transporte que, além de possibilitar ao indivíduo a prática de um exercício físico, é economicamente mais vantajosa.",
+    "B": "modalidades de transporte de mercadorias igualmente prejudiciais aos usuários devido à demanda de manutenção dos veículos.",
+    "C": "uma visão sobre carros e bicicletas que associa o uso destes meios de transporte à capacidade de enfrentamento da crise ambiental.",
+    "D": "meios de transportes inadequados a centros urbanos com alta densidade populacional devido ao seu uso limitado a poucos indivíduos.",
+    "E": "meios de transportes coletivos de baixo custo cujo investimento público para ampliação de frotas pode melhorar a circulação das pessoas."
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2026-2-q36-17-0094.png",
+     "largura": 304,
+     "altura": 156
+    }
+   ],
+   "paginas": [
+    17
+   ],
+   "resposta": "A",
+   "competencia": "C5"
+  },
+  {
+   "numero": 37,
+   "apoio": null,
+   "enunciado": "O transporte no rio Ribeira de Iguape se concentra em pequenas embarcações turísticas, travessias locais e atividades de pesca, especialmente na região próxima à sua foz. Devido à correnteza do rio, o tempo de viagem pode variar dependendo do sentido do movimento da embarcação.\n\nA velocidade de uma embarcação, em relação às margens do rio,",
+   "alternativas": {
+    "A": "não se altera quando a embarcação se desloca no mesmo sentido ou em sentido contrário à correnteza.",
+    "B": "diminui quando a embarcação se desloca tanto no mesmo sentido quanto em sentido contrário à correnteza.",
+    "C": "aumenta quando a embarcação se desloca tanto no mesmo sentido quanto em sentido contrário à correnteza.",
+    "D": "diminui quando a embarcação se desloca no mesmo sentido da correnteza, e aumenta quando se desloca em sentido contrário.",
+    "E": "aumenta quando a embarcação se desloca no mesmo sentido da correnteza, e diminui quando se desloca em sentido contrário. | **17**"
+   },
+   "figuras": [],
+   "paginas": [
+    17
+   ],
+   "resposta": "E",
+   "competencia": "C5"
+  },
+  {
+   "numero": 38,
+   "apoio": "texto-38",
+   "enunciado": "Tendo em mente o sistema descrito, identifique as transformações de energia, na sequência em que ocorrem, desde o movimento da roda até o funcionamento do sistema de iluminação.",
+   "alternativas": {
+    "A": "energia mecânica → energia luminosa → energia elétrica",
+    "B": "energia elétrica → energia mecânica → energia luminosa",
+    "C": "energia térmica → energia mecânica → energia luminosa",
+    "D": "energia elétrica → energia luminosa → energia mecânica",
+    "E": "energia mecânica → energia elétrica → energia luminosa"
+   },
+   "figuras": [],
+   "paginas": [
+    18
+   ],
+   "resposta": "E",
+   "competencia": "C2"
+  },
+  {
+   "numero": 39,
+   "apoio": "texto-38",
+   "enunciado": "A imagem representa o modelo do circuito elétrico descrito no texto, que faz parte do sistema de iluminação da bicicleta.\n\nNesse modelo, se uma das lâmpadas queimar, as demais lâmpadas L L 1 2",
+   "alternativas": {
+    "A": "permanecem acesas com o mesmo brilho.",
+    "B": "permanecem acesas, mas com brilho menor.",
+    "C": "apagam, pois a corrente elétrica deixa de circular.",
+    "D": "ficam mais brilhantes, pois a corrente se concentra nelas.",
+    "E": "apagam-se, exceto a lâmpada mais próxima da fonte. | L"
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2026-2-q39-18-0411.png",
+     "largura": 239,
+     "altura": 122
+    }
+   ],
+   "paginas": [
+    18
+   ],
+   "resposta": "C",
+   "competencia": "C4"
+  },
+  {
+   "numero": 40,
+   "apoio": null,
+   "enunciado": "O aumento do transporte marítimo nas últimas décadas intensificou o fluxo de embarcações nos oceanos, elevando os níveis de ruído no ambiente marinho. Sons produzidos por navios e equipamentos, como sonares, se propagam pela água e contribuem para a poluição sonora.\n\nNesse ambiente, a comunicação sonora é essencial para muitos animais. As baleias-jubarte, por exemplo, produzem cantos longos e complexos, formados por sequências organizadas de sons que se repetem. Em uma mesma região, os machos costumam emitir padrões muito semelhantes, como se estivessem “cantando a mesma música”. Assim como ocorre na linguagem humana, esses sons apresentam organização e padrões, sendo aprendidos e transmitidos entre os indivíduos.\n\nNo entanto, o aumento do ruído causado por atividades humanas pode dificultar a comunicação entre as baleias, porque diferentes sons se combinam e alteram o sinal percebido.\n\n<https://tinyurl.com/96hfvarn> <https://tinyurl.com/4k7yjhdr> Acesso em: 17.04.2026. A dificuldade na comunicação entre as baleias, causada por atividades humanas, se deve ao fenômeno físico chamado",
+   "alternativas": {
+    "A": "evaporação.",
+    "B": "absorção.",
+    "C": "timbre.",
+    "D": "difração.",
+    "E": "interferência."
+   },
+   "figuras": [],
+   "paginas": [
+    19
+   ],
+   "resposta": "E",
+   "competencia": "C3"
+  },
+  {
+   "numero": 41,
+   "apoio": null,
+   "enunciado": "A comunicação sonora é amplamente utilizada por animais marinhos e também por tecnologias desenvolvidas pelo ser humano, pois as ondas sonoras",
+   "alternativas": {
+    "A": "sofrem refração, alterando apenas sua direção de vibração, mas mantendo sua velocidade de propagação.",
+    "B": "necessitam de um meio material e se propagam com maior velocidade na água do que no ar.",
+    "C": "aumentam sua amplitude à medida que se propagam na água, facilitando sua detecção.",
+    "D": "independem da presença de um meio material, podendo se propagar no vácuo sem limitações.",
+    "E": "mantêm sua intensidade constante independentemente da distância percorrida no meio aquático."
+   },
+   "figuras": [],
+   "paginas": [
+    19
+   ],
+   "resposta": "B",
+   "competencia": "C2"
+  },
+  {
+   "numero": 42,
+   "apoio": null,
+   "enunciado": "O acesso à Ilha do Cardoso, no litoral sul do estado de São Paulo, é feito por embarcações que partem do município de Cananeia.\n\nUma embarcação percorre aproximadamente 12 km até a ilha, mantendo velocidade média de 5 m/s.\n\nO tempo necessário para essa embarcação realizar o trajeto é de",
+   "alternativas": {
+    "A": "20 minutos.",
+    "B": "30 minutos.",
+    "C": "40 minutos.",
+    "D": "50 minutos.",
+    "E": "60 minutos. | **19**"
+   },
+   "figuras": [],
+   "paginas": [
+    19
+   ],
+   "resposta": "C",
+   "competencia": "C2"
+  },
+  {
+   "numero": 43,
+   "apoio": null,
+   "enunciado": "Leia a tirinha.\n\n<https://tinyurl.com/4j82fatj> Acesso em: 11.04.2026. Original colorido.\n\nA tirinha destaca o impacto ambiental causado pelo uso de canudos plásticos e levanta uma reflexão crítica sobre atitudes individuais em relação ao meio ambiente.\n\nA ironia presente no último quadrinho sugere que",
+   "alternativas": {
+    "A": "os impactos ambientais apresentados na tirinha ocorrem de forma natural, sem ligação com atitudes humanas.",
+    "B": "o uso de canudos plásticos representa o principal e mais grave problema de poluição ambiental da atualidade.",
+    "C": "os problemas ambientais são causados exclusivamente por grandes indústrias, não tendo relação com hábitos individuais.",
+    "D": "as pessoas valorizam atitudes ambientais simbólicas, mas ignoram outros hábitos que também geram impactos ambientais.",
+    "E": "pequenas atitudes individuais, como evitar o uso de canudos, são suficientes para solucionar os problemas ambientais do planeta. |"
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2026-2-q43-20-0093.png",
+     "largura": 325,
+     "altura": 405
+    }
+   ],
+   "paginas": [
+    20
+   ],
+   "resposta": "D",
+   "competencia": "C1"
+  },
+  {
+   "numero": 44,
+   "apoio": null,
+   "enunciado": "Os transportes públicos são ambientes propícios à disseminação de doenças infecciosas. Esses locais agem como depósitos de patógenos devido a vários fatores, como, por exemplo, a superlotação dos veículos, a renovação insuficiente do ar no interior desses espaços e as superfícies compartilhadas, tais como os corrimões e as catracas.\n\nEsses fatores favorecem a disseminação de doenças respiratórias nos transportes públicos porque",
+   "alternativas": {
+    "A": "acarretam o acúmulo de aerossóis infectantes, que são partículas microscópicas capazes de permanecer suspensas no ar por algumas horas.",
+    "B": "transformam os corrimãos e as catracas em verdadeiros reservatórios de anticorpos, que foram deixados pelas mãos dos passageiros.",
+    "C": "estimulam as glândulas sudoríparas dos passageiros a produzirem enzimas, que atuam na multiplicação de bactérias.",
+    "D": "facilitam a entrada de luz solar direta, o que acelera a reprodução dos vírus nas superfícies compartilhadas.",
+    "E": "estimulam o aumento da temperatura corporal dos passageiros, que atua impedindo o aumento da sudorese."
+   },
+   "figuras": [],
+   "paginas": [
+    21
+   ],
+   "resposta": "A",
+   "competencia": "C3"
+  },
+  {
+   "numero": 45,
+   "apoio": null,
+   "enunciado": "Os três organismos representados nas figuras possuem diferentes sistemas de transporte de substâncias, que estão relacionados com o metabolismo, o ambiente e o modo de vida de cada um deles.\n\n(1)\n\n(2) (3)\n\nNo entanto, uma característica **comum** a esses três organismos, em relação ao transporte de substâncias, é",
+   "alternativas": {
+    "A": "um sistema circulatório aberto, no qual o fluído corporal circula somente dentro de lacunas.",
+    "B": "a presença de hemoglobina no sangue, que se desloca em um sistema circulatório fechado.",
+    "C": "a existência de estruturas contráteis, que garantem a circulação do fluido corporal até os tecidos.",
+    "D": "uma conexão direta do sistema circulatório com os rins, o que permite eficiência nas trocas gasosas.",
+    "E": "um sistema circulatório fechado, no qual o fluído corporal sai dos vasos para o interior de lacunas, onde ocorrem as trocas de substâncias. | **21**"
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2026-2-q45-21-0387.png",
+     "largura": 393,
+     "altura": 139
+    }
+   ],
+   "paginas": [
+    21
+   ],
+   "resposta": "C",
+   "competencia": "C2"
+  },
+  {
+   "numero": 46,
+   "apoio": "texto-46",
+   "enunciado": "A partir da descrição dada no texto, o processo que ocorre nos alvéolos pulmonares é chamado de",
+   "alternativas": {
+    "A": "peristaltismo.",
+    "B": "anabolismo.",
+    "C": "fagocitose.",
+    "D": "endocitose.",
+    "E": "hematose."
+   },
+   "figuras": [],
+   "paginas": [
+    22
+   ],
+   "resposta": "E",
+   "competencia": "C3"
+  },
+  {
+   "numero": 47,
+   "apoio": "texto-46",
+   "enunciado": "A liberação do oxigênio da oxi-hemoglobina das hemácias para os tecidos do corpo é favorecida porque",
+   "alternativas": {
+    "A": "a concentração do oxigênio nos tecidos do corpo é menor do que a concentração do oxigênio das hemácias do sangue.",
+    "B": "a temperatura corporal diminui durante o processo de difusão do oxigênio das hemácias para os tecidos do corpo.",
+    "C": "o oxigênio é atraído pelo nitrogênio, presente nas células, para neutralizar o gás carbônico dos tecidos do corpo.",
+    "D": "as hemácias são destruídas ao chegar aos tecidos do corpo, liberando o oxigênio para o metabolismo celular.",
+    "E": "o aumento da concentração de gás carbônico é maior nas hemácias do que nos tecidos do corpo. |"
+   },
+   "figuras": [],
+   "paginas": [
+    22
+   ],
+   "resposta": "A",
+   "competencia": "C3"
+  },
+  {
+   "numero": 48,
+   "apoio": null,
+   "enunciado": "A conservação dos alimentos envolve vários métodos com o objetivo de inibir a proliferação de microrganismos, retardar a deterioração e manter o valor nutricional do produto estocado.\n\nUm desses métodos de conservação pode ser o uso de açúcar, que, ao ser adicionado, altera a concentração extracelular do alimento. Essa alteração promove o transporte passivo de substâncias através das membranas plasmáticas das células do produto, retardando a deterioração.\n\nConsiderando a produção, por exemplo, de frutas cristalizadas, o xarope de açúcar, que é adicionado ao preparo do produto, atua como agente conservante porque",
+   "alternativas": {
+    "A": "aumenta a umidade relativa do ar ao redor das frutas, facilitando a hidratação celular, o ganho de água e a cristalização.",
+    "B": "aumenta o pH e a acidez dos tecidos vegetais das frutas, resultando em sabores mais azedos e acelerando a deterioração.",
+    "C": "inibe a ação do lactato disponível dentro dos tecidos vegetais das frutas, facilitando a proliferação dos microrganismos aeróbicos.",
+    "D": "cria uma alta pressão osmótica, que retira a água disponível do interior das células das frutas e dos microrganismos, facilitando a cristalização.",
+    "E": "atua como um antibiótico natural que penetra nas células das frutas matando os fungos, impedindo a desidratação e a cristalização das frutas."
+   },
+   "figuras": [],
+   "paginas": [
+    23
+   ],
+   "resposta": "D",
+   "competencia": "C2"
+  },
+  {
+   "numero": 49,
+   "apoio": null,
+   "enunciado": "As células dos seres eucariontes, incluindo as dos seres humanos, contêm várias organelas diferentes, separadas umas das outras e com funções específicas. Uma célula animal, por exemplo, com função secretora, possui organelas celulares que trabalham juntas para produzir e transportar substâncias essenciais à vida, especialmente proteínas.\n\nNesse trabalho de parceria, as principais organelas celulares envolvidas na produção e no empacotamento de substâncias são, respectivamente,",
+   "alternativas": {
+    "A": "ribossomos e cloroplastos.",
+    "B": "cloroplastos e complexo golgiense.",
+    "C": "complexo golgiense e lisossomos.",
+    "D": "lisossomos e retículo endoplasmático rugoso.",
+    "E": "retículo endoplasmático rugoso e complexo golgiense."
+   },
+   "figuras": [],
+   "paginas": [
+    23
+   ],
+   "resposta": "E",
+   "competencia": "C2"
+  },
+  {
+   "numero": 50,
+   "apoio": null,
+   "enunciado": "A prática regular de exercícios físicos atua melhorando o transporte de oxigênio para os músculos e para o cérebro, assim aumentando a eficiência cardíaca e a oxigenação. Isso resulta em benefícios práticos que impactam nas metas pessoais, profissionais e cognitivas.\n\nA melhoria desses fatores biológicos contribuem, entre outras coisas, para a melhoria na qualidade de vida e na realização de atividades diárias do indivíduo porque",
+   "alternativas": {
+    "A": "altera sua estrutura genética.",
+    "B": "proporciona maior vitalidade e energia.",
+    "C": "provoca o estresse emocional e a irritabilidade.",
+    "D": "dispensa a necessidade de uma hidratação regular.",
+    "E": "diminui o metabolismo a ponto de dispensar o descanso. | **23**"
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2026-2-q50-24--017.png",
+     "largura": 467,
+     "altura": 115
+    }
+   ],
+   "paginas": [
+    23,
+    24
+   ],
+   "resposta": "B",
+   "competencia": "C5"
+  }
+ ],
+ "competencias": {
+  "C1": "Interpretar diferentes tipos de textos como crônicas, poesias, charges, tabelas, gráficos, mapas, imagens e outras formas de representação",
+  "C2": "Aplicar conhecimentos desenvolvidos no ensino fundamental para a compreensão da realidade e para a resolução de problemas",
+  "C3": "Analisar criticamente argumentos apresentados nas questões",
+  "C4": "Reconhecer e relacionar diferentes formas de linguagens, abordagens e técnicas de comunicação e expressão",
+  "C5": "Avaliar ações e resoluções de acordo com critérios estabelecidos"
+ },
+ "gabarito": "gabarito-2026-2sem.pdf"
+}

@@ -1,0 +1,595 @@
+{
+ "codigo": "ifsp-2025-1-a",
+ "tipo": "ifsp",
+ "arquivo": "2025-1-prova-A.pdf",
+ "textos": [],
+ "questoes": [
+  {
+   "numero": 1,
+   "apoio": null,
+   "enunciado": "Leia o texto a seguir:\n\n**Especialista em meio ambiente analisa impac- tos em Brumadinho** Entre os pontos discutidos, vida do Rio Paraopeba e migração da fauna local são as maiores preocupações Após uma semana do rompimento da barragem do complexo Córrego do Feijão, da mineradora Vale, em Brumadinho, as notícias referentes aos impactos da destruição causada pelos rejeitos de minérios na fauna e na flora local ainda não são muito claras, mesmo sendo óbvio que os prejuízos ambientais na cidade são incontáveis. O Jornal da USP no Ar conversou sobre o assunto com Pedro Luiz Côrtes, professor da Escola de Comunicações e Artes (ECA) da USP e do Programa de Pós- -Graduação em Ciência Ambiental do Instituto de Energia e Ambiente (IEE) da Universidade, além de ser coordenador da Rede Internacional de Estudos Sobre Meio Ambiente e Sustentabilidade e de participar do Projeto Temático Fapesp Governança Ambiental da Macrometrópole Paulista Face à Variabilidade Climática.\n\nO professor Côrtes aponta que uma das consequências já perceptíveis está no Rio Paraopeba, que passa pela cidade de Brumadinho. “Com base na experiência de Mariana , é possível verificar certos impactos. O rio, no caso, sofre um aporte de sedimentos bastante significativo e isso provoca — literalmente — em algumas áreas um soterramento dos trechos menores, provoca uma turbidez e também prejudica a oxigenação. Isso inviabiliza o aproveitamento desse rio para a irrigação de cultivos, para o uso da população rural e urbana.”\n\nAlém disso, Côrtes aponta uma outra preocupação com esse impacto no rio: “Vai levar a uma grande mortandade de peixes. Então, o rio, praticamente, perde sua vida. Se torna um rio morto”.\n\nNo solo, por sua vez, a camada de lama de rejeitos de minério irá inviabilizar a germinação.\n\n“Aquela camada superficial que havia, aquela ca mada organicamente mais ativa do solo, ela deixa de existir, simplesmente pelo fato de ela estar soterrada. Isso dificulta a recomposição da flora na tiva. Ao longo dos anos, nós teremos o surgimento de plantas, mas não com a mesma composição da flora que nós tínhamos originalmente.”\n\nA fauna, segundo o especialista, já sai prejudicada por essa situação devido à falta de alimentos com que antes ela poderia contar. “Além da mortandade grande de espécies por conta da lama, você tem uma migração das espécies restantes. Não vão encontrar alimento na região, então vão buscar em outro local.” Nesse cenário, com a forte migração de pássaros e, consequentemente, elevação da presença de insetos – muitos deles transmissores de doenças – , a tendência é um aumento de epidemias nas áreas rurais.\n\nFonte: https://jornal.usp.br/?p=221938, publicado em 01 fev. 2019. Acesso em: 20 mar. 2023. Qual dos excertos abaixo emprega a estrutura sujeito - verbo de ligação - predicativo do sujeito?",
+   "alternativas": {
+    "A": "“Especialista em meio ambiente analisa impactos em Brumadinho.”",
+    "B": "“No solo, por sua vez, a camada de lama de rejeitos de minério irá inviabilizar a germinação.”",
+    "C": "“Vida do Rio Paraopeba e migração da fauna local são as maiores preocupações.”",
+    "D": "“A fauna, segundo o especialista, já sai prejudicada por essa situação devido à falta de alimentos com que antes ela poderia contar.”"
+   },
+   "figuras": [],
+   "paginas": [
+    2
+   ],
+   "resposta": "C"
+  },
+  {
+   "numero": 2,
+   "apoio": null,
+   "enunciado": "O Projeto de Lei n. 490/2007, que trata do marco temporal das terras indígenas, gerou diversas manifestações e críticas em todo o país. Em entrevista a uma rede de televisão, a deputada e indígena Célia Xakriabá afirmou que:\n\n“É hora de pensar em transição econômica. É hora de pensar em transição energética. É hora de pensar em transição humanitária. Do jeito que tá, pode até não nos escutar, mas as mudanças climáticas estão aí. O que está em jogo aqui é um projeto de existência. O que está em jogo aqui é um projeto de país. O que o Brasil decidir hoje vai refletir no mundo”.\n\nLIRA quer votar hoje projeto de lei que cria marco temporal pra demarcar terras indígenas. **Globoplay** . 30 de mai. 2023. Disponível em: https://globoplay.globo.com/v/11659594. Acesso em: 7 de jul. 2023. Considerando que a repetição é uma estratégia típica de construção do texto falado, é correto afir mar a respeito da fala de Célia Xakriabá:",
+   "alternativas": {
+    "A": "repete a expressão “é hora de pensar…” para argumentar a favor da urgência de defender as florestas e comunidades indígenas brasi leiras. 2 Cursos técnicos concomitantes/subsequentes e integrados ao Ensino Médio – Edital nº 088/2024",
+    "B": "repete a expressão “o que está em jogo aqui…” para alertar a população sobre a necessidade de aprovação do Projeto de Lei n. 490/2007.",
+    "C": "repete a palavra “projeto” seguida da locução adjetiva “de existência” para dar a coesão necessária à entrevista.",
+    "D": "repete a palavra “transição” para adequar sua linguagem à formalidade de uma entrevista."
+   },
+   "figuras": [],
+   "paginas": [
+    2,
+    3
+   ],
+   "resposta": "A"
+  },
+  {
+   "numero": 3,
+   "apoio": null,
+   "enunciado": "Leia trechos de uma entrevista com Kátia Queiroz Fenyves, Mestre em Políticas Públicas e Governança pela Sciences Po Paris e formada em Relações Internacionais pela Universidade de São Paulo. Eles servirão de base à questão.\n\n**Quando se fala em sustentabilidade, pensa-se no tripé social, ambiental e econômico. Como você definiria esses princípios? Qual deles me - rece maior atenção, ou todos são interligados e afetam nossa qualidade de vida integralmente?**\n\nExatamente, sustentabilidade é o conceito que revela as interligações entre os três pilares – social, ambiental e econômico e, portanto, são princípios interdependentes e insuficientes se to mados individualmente. Talvez, o ambiental seja realmente o único que escapa a isso. A natureza não depende da economia ou da sociedade para subsistir, mas, por outro lado, é impactada por ambos. Por isso, sustentabilidade é um conceito antrópico, ou seja, é uma noção que tem como referencial a presença humana no planeta. (…)\n\n**A questão climática está relacionada com a sus- tentabilidade? Como?**\n\nA mudança do clima intensificada pela ação antrópica tem relação com nossos padrões de produção e consumo em desequilíbrio com o meio ambiente: por um lado, vimos emitindo uma quantidade de gases de efeito estufa muito significativa e, por outro, vimos degradando ecossistemas que absorvem estes gases, diminuindo a capacidade natural do planeta de equilibrar as emissões. Assim, a questão climática está relacionada com um modo de vida insustentável. A notícia boa é que práticas sustentáveis geram diretamente um impacto positivo no equilíbrio climático do planeta.\n\nPor exemplo, o Brasil tem potencial para gerar mais de 25 mil gigawatts em energia solar, aproveitando sua excelente localização geográfica com abundância de luz solar, uma medida sustentável que, ao mesmo tempo, é considerada uma das melhores alternativas para a diminuição das emissões de CO2 na atmosfera, que é um dos principais gases intensificadores do efeito estufa.\n\nFonte: FENYVES, Kátia Queiróz. Entrevista concedida ao Centro de Estudos sociedade e Tecnologia da USP. Disponível em: http://www.cest.poli.usp.br/pt/entrevistacom-katia-queiroz-fenyves-a-respeito-de-sustentabilidadee-meio-ambiente. Acesso em: 18 jul. 2023. Assinale a alternativa cujos pares de conectivos substituem de forma correta e sem alterações de sentido o termo “por outro lado” presente em ambos os trechos da entrevista.",
+   "alternativas": {
+    "A": "porém – assim.",
+    "B": "entretanto – destarte.",
+    "C": "ainda assim – por conseguinte.",
+    "D": "apesar disso – mesmo assim."
+   },
+   "figuras": [],
+   "paginas": [
+    3
+   ],
+   "resposta": "D"
+  },
+  {
+   "numero": 4,
+   "apoio": null,
+   "enunciado": "Poema tirado de uma notícia de jornal João Gostoso era carregador de feira livre e morava no morro da Babilônia num [barracão sem número Uma noite ele chegou no bar Vinte de Novembro Bebeu Cantou Dançou Depois se atirou na lagoa Rodrigo de Freitas e morreu afogado.\n\nManoel BANDEIRA, Manuel. Estrela da Vida Inteira. Rio de Janeiro: José Olympio Editora, 16ª edição, 1989, p.107. A respeito do poema de Manuel Bandeira, marque a afirmativa correta:",
+   "alternativas": {
+    "A": "“João Gostoso era carregador de feira livre e morava no morro da Babilônia num barracão sem número” é uma oração coordenada aditiva.",
+    "B": "“João Gostoso era carregador de feira livre e morava no morro da Babilônia num barracão sem número” é uma oração coordenada adversativa.",
+    "C": "“João Gostoso era carregador de feira livre e morava no morro da Babilônia num barracão sem número” é uma oração coordenada assindética.",
+    "D": "“João Gostoso era carregador de feira livre e morava no morro da Babilônia num barracão sem número” é uma oração coordenada explicativa."
+   },
+   "figuras": [],
+   "paginas": [
+    3
+   ],
+   "resposta": "A"
+  },
+  {
+   "numero": 5,
+   "apoio": null,
+   "enunciado": "Leia:\n\nLAERTE. [Laerte Coutinho]. Fagundes – um puxa-saco de mão cheira. Porto Alegre: L&PM Pocket, 2007, p.16. Na tira, um aluno pede que lhe seja ensinado como ser “um bom puxa-saco”. O professor, de modo bajulador e exagerado, inicia sua aula sem que o aluno perceba. A lição subentendida é anunciada por Fagundes no último quadrinho “você acaba de ter a primeira lição” e, cabe ao outro, o ouvinte/interlocutor, a responsabilidade de compreensão. Por definição, deixar uma mensagem subentendida é o mesmo que admitir ou supor o que não é manifestado de forma direta, mas que é implicitamente compreendido. Outro recurso utilizado na tira, foi o de formação de palavras. Esse recurso pode ser encontrado em:",
+   "alternativas": {
+    "A": "“Puxa-sacos”, primeiro quadrinho, forma-se por um processo de aglutinação de palavras, havendo alteração fonética em um dos elementos formadores.",
+    "B": "“Puxa-sacos”, primeiro quadrinho, forma-se por um processo de justaposição de palavras, não havendo alteração fonética em nenhum dos elementos formadores.",
+    "C": "“Pós-graduação”, segundo quadrinho, forma-se por um processo de justaposição de palavras, não havendo alteração fonética em nenhum dos elementos formadores.",
+    "D": "“Pós-graduação”, segundo quadrinho, forma-se por derivação parassintética, pelo prefixo \"pós\" e sufixo “ção”, não havendo alteração fonética em nenhum dos elementos formadores."
+   },
+   "figuras": [
+    {
+     "arquivo": "ifsp-2025-1-a-q05-04-0059.png",
+     "largura": 488,
+     "altura": 159
+    }
+   ],
+   "paginas": [
+    4
+   ],
+   "resposta": "anulada"
+  },
+  {
+   "numero": 6,
+   "apoio": null,
+   "enunciado": "O poema “O Trenzinho do Caipira” foi escrito pelo poeta Ferreira Gullar para acompanhar a composição musical de mesmo nome de Heitor Villa-Lobos. Leia-o abaixo:\n\n**O TRENZINHO DO CAIPIRA** Lá vai o trem com o menino Lá vai a vida a rodar Lá vai ciranda e destino Cidade noite a girar Lá vai o trem sem destino Pro dia novo encontrar Correndo vai pela terra, vai pela serra, vai pelo mar Cantando pela serra do luar Correndo entre as estrelas a voar No ar, no ar, no ar... (...)\n\nFerreira Gullar faz uso de recursos estilísticos recorrentes no texto poético, como aliteração, assonância, rima interna e externa. Dentre eles, há a figura de sintaxe reconhecida como anáfora, que consiste na repetição de estruturas sintáticas iguais ou semelhantes nos versos que garantem ritmo ao poema. No poema “O Trenzinho do Caipira”, a partir da anáfora, interpreta-se que:",
+   "alternativas": {
+    "A": "O trem encontra-se parado em uma estação à espera do menino.",
+    "B": "O menino está conduzindo o trem em seu pensamento, pois é impossível o trem voar entre nuvens e ar.",
+    "C": "O destino do trem é atribuído a cada leitor, que imaginará seu movimento a partir das palavras e não dos recursos estilísticos empregados pelo poeta.",
+    "D": "O trem encontra-se em movimento, sendo que o ritmo, construído por meio das palavras, leva-nos a imaginar um trem subindo e descendo serras."
+   },
+   "figuras": [],
+   "paginas": [
+    4
+   ],
+   "resposta": "D"
+  },
+  {
+   "numero": 7,
+   "apoio": null,
+   "enunciado": "Leia o artigo 4° do Estatuto do Idoso e assinale a alternativa correta:\n\nArt. 4º. Nenhum idoso será objeto de qualquer tipo de negligência, discriminação, violência, crueldade ou opressão, e todo atentado aos seus direitos, 4 Cursos técnicos concomitantes/subsequentes e integrados ao Ensino Médio – Edital nº 088/2024 por ação ou omissão, será punido na forma da lei.\n\n§ 1º É dever de todos prevenir a ameaça ou violação aos direitos do idoso.\n\n§ 2º As obrigações previstas nesta Lei não excluem da prevenção outras decorrentes dos princípios por ela adotados.\n\nApós a leitura do trecho do artigo 4º do Estatuto do Idoso, é possível afirmar que:",
+   "alternativas": {
+    "A": "o artigo garante que os idosos devem ser tratados com prioridade em todos os serviços públicos.",
+    "B": "o Estatuto do Idoso não prevê punições para a negligência no cuidado com os idosos.",
+    "C": "a lei abrange apenas ações diretas que atentem contra os direitos dos idosos.",
+    "D": "o Estatuto do Idoso assegura que qualquer forma de violação aos direitos dos idosos, seja por ação ou omissão, será punida conforme a lei."
+   },
+   "figuras": [],
+   "paginas": [
+    4,
+    5
+   ],
+   "resposta": "D"
+  },
+  {
+   "numero": 8,
+   "apoio": null,
+   "enunciado": "Leia:\n\n**Texto 1** Disponível em: https://www.inca.gov.br/sites/ufu.sti.inca.local/ files//media/document//infografico-alimentacao-saudavelprotecao-contra-o-cancer.jpg. Acesso em: 08 jul. 2023.\n\n**Texto 2 Rótulos e embalagens, o que você anda comendo?** A nossa alimentação, como há muito já se sabe, é importante para nos dar energia e garantir os nutrientes necessários para o nosso corpo. Mas, segundo a Agência Nacional de Vigilância Sanitária – ANVISA, ela envolve também valores culturais, afetivos, sociais, sensoriais e, muitas vezes, está relacionada com momentos de prazer e confraternização. Dessa forma, a alimentação envolve muito mais que a necessidade de nutrientes, tornando o consumo de alimentos um alvo ideal de manipulação dos meios de comunicação, como já citado por Miotto no seu artigo “A influência da mídia nos hábitos alimentares de crianças de baixa renda”, do projeto Nutrir. Com a evolução da sociedade, diferentes alimentos foram criados e industrializados, introduzindo novos ingredientes nos produtos com o objetivo de ganhar maior aceitação da população. Dentre esses novos componentes, podemos destacar o açúcar, as gorduras saturadas e trans para garantir maior maciez, leveza e cremosidade ao alimento, sódio para acentuar o sabor da comida, corantes e aromatizantes. O açúcar fornece energia ao organismo, no entanto, segundo a Pesquisa de Orçamentos Familiares (POF 2008/2009), 61% da população brasileira ingere açucares em excesso devido ao consumo de sucos, refrigerantes e refrescos, adicionados de açúcares, aliado ao baixo consumo de frutas e verduras. Por outro lado, o consumo de frutas e de outros vegetais ainda não atingiu a quantidade mínima de 400g por dia, considerada adequada pela Organização Mundial da Saúde. (...)\n\nMARESSA, A. et al . Rótulos e embalagens, o que você anda comendo? **Jornal Biosfera** . Disponível em: http://www1. rc.unesp.br/biosferas/Art0072.html. Acesso em: 08 jul. 2023. De acordo com os textos 1 e 2, podemos concluir que:",
+   "alternativas": {
+    "A": "a maioria da população brasileira consome alimentos de origem vegetal e evita alimentos processados para se prevenir da obesidade e de diversos tipos de câncer.",
+    "B": "os alimentos consumidos pela maioria da população brasileira contêm ingredientes que apenas acentuam o sabor dos alimentos, mas não são nutritivos.",
+    "C": "o consumo de frutas, legumes e vegetais é baixo devido à falta de maciez, leveza e sabor desses alimentos, não garantindo, assim, energia suficiente ao organismo.",
+    "D": "há um equilíbrio entre consumo de alimentos industrializados, que envolve momentos de prazer e de confraternização, com o de frutas, verduras e legumes, que previnem câncer. Enquanto a publicidade preocupa-se em divulgar um produto ou um serviço, a propaganda pretende"
+   },
+   "figuras": [
+    {
+     "arquivo": "ifsp-2025-1-a-q08-05-0365.png",
+     "largura": 224,
+     "altura": 389
+    }
+   ],
+   "paginas": [
+    5,
+    6
+   ],
+   "resposta": "B"
+  },
+  {
+   "numero": 9,
+   "apoio": null,
+   "enunciado": "transmitir uma ideia ou um conceito, como acontece, por exemplo, na propaganda política. Leia o texto a seguir e responda:\n\nFonte: https://agenciabrasil.ebc.com.br/geral/noticia/2015-06/ascensao-de-familias-classe-media-deve-ser-associada-ao- Transcrição dos textos do anúncio: “Repense a água em garrafinhas” “Quando você usa uma gar rafa de água reutilizável em lugar de comprar mais uma garrafinha plástica, você economiza 3 litros de água para cada litro que bebe.”\n\nNa oração “você economiza 3 litros de água para cada litro que bebe”, há a ideia de proporcionalidade. Qual das alternativas a seguir tem esse mesmo sentido de proporção?",
+   "alternativas": {
+    "A": "Ora bebo água em garrafa, ora em copos.",
+    "B": "Embora eu não goste de água em garrafas plásticas, aqui não há bebedouros disponíveis. Como não há bebedouro disponível, terei de",
+    "C": "comprar uma garrafa de água.",
+    "D": "Quanto mais bebo água, mais sede eu tenho."
+   },
+   "figuras": [
+    {
+     "arquivo": "ifsp-2025-1-a-q09-06-0101.png",
+     "largura": 513,
+     "altura": 306
+    }
+   ],
+   "paginas": [
+    6
+   ],
+   "resposta": "D"
+  },
+  {
+   "numero": 10,
+   "apoio": null,
+   "enunciado": "Em 8 de março de 2023, metroviários de Minas Gerais saíram às ruas da capital do estado contra a privatização do metrô de Belo Horizonte, consumo-consciente. Acesso em: 10 ago. 2023. ocasião em que os trabalhadores da categoria entoaram o grito de ordem transcrito a seguir: “Não, não, não à privatização”.\n\nIdentifique o advérbio presente na frase “saíram às ruas da capital do estado contra a privatização do metrô de Belo Horizonte”.",
+   "alternativas": {
+    "A": "Privatização.",
+    "B": "Contra.",
+    "C": "Saíram.",
+    "D": "Da."
+   },
+   "figuras": [],
+   "paginas": [
+    6
+   ],
+   "resposta": "B"
+  },
+  {
+   "numero": 11,
+   "apoio": null,
+   "enunciado": "Leia:\n\n“Pádua era empregado em repartição dependente do ministério da guerra.\n\nNão ganhava muito, mas a mulher [D. Fortunata] gastava pouco, e a vida era barata. (...) O administrador da repartição em que Pádua trabalhava teve de ir ao Norte, em comissão. Pádua, ou por ordem 6 Cursos técnicos concomitantes/subsequentes e integrados ao Ensino Médio – Edital nº 088/2024 regulamentar, ou por especial designação, ficou substituindo o administrador com os respectivos honorários. Esta mudança de fortuna trouxe-lhe certa vertigem (...).\n\nNão se contentou de reformar a roupa e a copa, atirou-se às despesas supérfluas, deu joias à mulher, nos dias de festa matava um leitão, era visto em teatros, chegou aos sapatos de verniz. Viveu assim vinte e dois meses na suposição de uma eterna interinidade. Uma tarde entrou em nossa casa, aflito e desvairado, ia perder o lugar, porque chegara o efetivo naquela manhã.\n\nPediu a minha mãe que velasse pelas infelizes que deixava; não podia sofrer a desgraça, matava-se. Minha mãe falou-lhe com bondade, mas ele não atendia a coisa nenhuma.\n\n- Não, minha senhora, não consentirei em tal vergonha! Fazer descer a família, tornar atrás... Já disse, mato-me! Não hei de confessar à minha gente esta miséria.\n\nE os outros? Que dirão os vizinhos? E os amigos? E o público? (...)\n\nPádua enxugou os olhos e foi para casa, onde viveu prostrado alguns dias, mudo, fechado na alcova, - ou então no quintal, ao pé do poço, como se a ideia da morte teimasse nele. D. Fortunata ralhava (...).\n\nMas, tanto lhe ouviu falar em morte que teve medo, e um dia correu a pedir a minha mãe que lhe fizesse o favor de ver se lhe salvava o marido que se queria matar.\n\nMinha mãe foi achá-lo à beira do poço, e intimou-lhe que vivesse. Que maluquice era aquela de parecer que ia ficar desgraçado, por causa de uma gratificação menor, e perder um emprego interino? Não, senhor, devia ser homem, pai de família, imitar a mulher e a filha... Pádua obedeceu; confessou que acharia forças para cumprir a vontade de minha mãe.”\n\nASSIS, Machado de. O administrador interino. In.\n\nASSIS, Machado de. Dom Casmurro. 13. ed. São Paulo:\n\nÁtica, 1996. p. 32-34. Fragmento.\n\n**Vocabulário** • alcova: quarto de dormir.\n\n• efetivo :“o efetivo” é referência à pessoa que não era temporária no quadro dos funcionários.\n\n• honorários : remuneração, salário.\n\n• interinidade : o que é provisório, temporário.\n\nvelar : manter vigilância, não abandonar, cuidar. Geralmente os gêneros textuais que se compõem por estruturas da sequência narrativa se servem, de alguma maneira, dos tipos de discurso em sua construção: direto, indireto e indireto livre, dependendo das intenções do narrador. A esse respeito, observando o texto acima, assinale a alternativa correta:",
+   "alternativas": {
+    "A": "No excerto: “- Não, minha senhora, não consentirei em tal vergonha! Fazer descer a família, tornar atrás... Já disse, mato-me! Não hei de confessar à minha gente esta miséria. E os outros? Que dirão os vizinhos? E os amigos? E o público?” , o recurso ao discurso indireto, sem marcas linguísticas enunciadoras de fala, tem por finalidade mostrar o discurso de outro, o que atribui ao narrador o papel de apresentar a sua versão sobre a fala da personagem, que ele indiretamente reproduz subordinando-a a seu ponto de vista.",
+    "B": "No excerto: “Que maluquice era aquela de parecer que ia ficar desgraçado, por causa de uma gratificação menor, e perder um emprego interino? Não, senhor, devia ser homem, pai de família, imitar a mulher e a filha...” , as vozes do narrador e da perso nagem se confundem, já que não há marcas linguísticas que as separem, produzindo, assim, os efeitos de simultaneidade entre elas e de onisciência do narrador quanto aos pensamentos, sentimentos e reações da personagem.",
+    "C": "No excerto: “Pediu a minha mãe que velasse pelas infelizes que deixava; não podia sofrer a desgraça, matava-se. Minha mãe falou-lhe com bondade, mas ele não atendia a coisa nenhuma”, observamos o discurso indireto livre, em que é muito difícil delimitar o início e o fim da voz do narrador (o “eu” que fala) e a das personagens (o “Pádua” e a “mãe” de quem se fala), o que produz o efeito de mesclagem referencial no leitor.",
+    "D": "No excerto: “Pádua enxugou os olhos e foi para casa, onde viveu prostrado alguns dias, mudo, fechado na alcova, - ou então no quintal, ao pé do poço, como se a ideia da morte teimasse nele” , a fala enunciada pela personagem não se mistura com a voz do narrador; pelo contrário, ela é textualmente independente, dando a impressão de que a personagem fala “com a própria boca”."
+   },
+   "figuras": [],
+   "paginas": [
+    6,
+    7
+   ],
+   "resposta": "B"
+  },
+  {
+   "numero": 12,
+   "apoio": null,
+   "enunciado": "Leia a informação do infográfico e compa re com um trecho de uma notícia publicada sobre produtos alimentícios:\n\nInfográfico Senado Federal disponível em https://pt-br. facebook.com/SenadoFederal/posts/1334592289889956:0. Acesso em: 19 jul. 2023. “Na denúncia, o Idec apontou que os biscoitos da linha Nesfit: Aveia e Mel; Nesfit Leite e Mel; Nes fit Cookie Cacau, Aveia e Mel; e Nesfit Matinal Mel com Amêndoas, apesar de trazerem a palavra mel no nome, incluindo o alimento com destaque na embalagem, não trazem o ingrediente na lista de sua composição”.\n\nRIBEIRO, G. Nestlé é notificada por propaganda enganosa na linha fit. Diário do Nordeste. 13.jun.2022. Disponível em https://diariodonordeste.verdesmares.com.br/opiniao/ colunistas/germano-ribeiro/nestle-e-notificada-por-supostapropaganda-enganosa-em-produtos-da-linha-fit-1.324337. Acesso em: 19 jul. 2023. Ao relacionar o infográfico do Senado Federal sobre direitos do consumidor e o trecho da denúncia sobre os biscoitos Nesfit da Nestlé, é possível inferir que:",
+   "alternativas": {
+    "A": "O infográfico destaca a necessidade de re gulamentação de propaganda em alimentos, enquanto o trecho revela uma violação dessas normas pela Nestlé.",
+    "B": "O infográfico apresenta dados sobre consu mo de biscoitos no Brasil, enquanto o trecho discute a falta de ingredientes naturais nos biscoitos Nesfit.",
+    "C": "O infográfico lista os ingredientes dos bis coitos Nesfit, enquanto o trecho enfatiza a quantidade de calorias desses produtos.",
+    "D": "O infográfico discute os benefícios dos biscoi tos Nesfit, enquanto o trecho analisa os impac tos ambientais da produção desses alimentos."
+   },
+   "figuras": [
+    {
+     "arquivo": "ifsp-2025-1-a-q12-08-0100.png",
+     "largura": 204,
+     "altura": 204
+    }
+   ],
+   "paginas": [
+    8
+   ],
+   "resposta": "A"
+  },
+  {
+   "numero": 13,
+   "apoio": null,
+   "enunciado": "Leia o texto:\n\nEu ia correndo à vida. Aos sete, a gente é assim. Pula de um doce pra um brinquedo. De um brinquedo pra uma tristeza. Tudo rápido, no demorado da infância. O pai chegava, Olha o que eu trouxe pra você!, e abria a mão: um punhado de balas Chita! O mundo, então, era aquele sabor em minha boca, eu concentrado em mastigar, querendo outra, e mais outra, satisfeito de estar ali, fiel ao meu instante.\n\nCarrascoza, João Anzanello. Aos 7 e aos 40. 1. ed. Rio de Janeiro: Alfaguara, 2016. p. 8. Sobre o texto de João Anzanello Carrascoza, é correto afirmar que:",
+   "alternativas": {
+    "A": "O texto explora a ideia de que a infância é um período rápido e cheio de transições emocionais. O autor descreve sua infância como um perí-",
+    "B": "odo tranquilo e sem grandes mudanças emocionais.",
+    "C": "Aos sete anos, o autor já tinha uma visão crítica e madura sobre a vida e seus desafios.",
+    "D": "O autor reflete sobre a complexidade dos re lacionamentos familiares na adolescência."
+   },
+   "figuras": [],
+   "paginas": [
+    8
+   ],
+   "resposta": "A"
+  },
+  {
+   "numero": 14,
+   "apoio": null,
+   "enunciado": "O elogio Ao saber que tinha sido elogiado por ex-alunos seus, disse o sr. K.: “Depois que os alunos se esqueceram há muito dos erros do mestre, ele ainda se lembra muito bem deles”.\n\nBertolt Brecht, em Histórias do sr. Keuner, p. 43. Tradução de Paulo César de Souza, editora 34, 1ª edição, 2006. O excerto grifado no texto O elogio é uma oração:",
+   "alternativas": {
+    "A": "subordinada assindética.",
+    "B": "subordinada substantiva.",
+    "C": "subordinada adverbial.",
+    "D": "subordinada adjetiva."
+   },
+   "figuras": [],
+   "paginas": [
+    8
+   ],
+   "resposta": "C"
+  },
+  {
+   "numero": 15,
+   "apoio": null,
+   "enunciado": "A lei n. 13.146, de 6 de julho de 2015, institui de forma abrangente a Inclusão da Pessoa com Deficiência. O Artigo 18 trata do atendimento à saúde a que as pessoas com deficiência têm direito: Art. 18. É assegurada atenção integral à saúde da pessoa com deficiência em todos os níveis de com plexidade, por intermédio do SUS, garantido acesso universal e igualitário.\n\n8 Cursos técnicos concomitantes/subsequentes e integrados ao Ensino Médio – Edital nº 088/2024 § 1º É assegurada a participação da pessoa com deficiência na elaboração das políticas de saúde a ela destinadas.\n\n§ 2º É assegurado atendimento segundo normas éticas e técnicas, que regulamentarão a atuação dos profissionais de saúde e contemplarão aspec tos relacionados aos direitos e às especificidades da pessoa com deficiência, incluindo temas como sua dignidade e autonomia.\n\n§ 3º Aos profissionais que prestam assistência à pessoa com deficiência, especialmente em servi ços de habilitação e de reabilitação, deve ser garantida capacitação inicial e continuada.\n\n§ 4º As ações e os serviços de saúde pública destinados à pessoa com deficiência devem assegurar:\n\nI - diagnóstico e intervenção precoces, realizados por equipe multidisciplinar; II - serviços de habilitação e de reabilitação sempre que necessários, para qualquer tipo de deficiência, inclusive para a manutenção da melhor condição de saúde e qualidade de vida; III - atendimento domiciliar multidisciplinar, tratamento ambulatorial e internação; IV - campanhas de vacinação; V - atendimento psicológico, inclusive para seus familiares e atendentes pessoais; VI - respeito à especificidade, à identidade de gêne ro e à orientação sexual da pessoa com deficiência; VII - atenção sexual e reprodutiva, incluindo o direito à fertilização assistida; VIII - informação adequada e acessível à pessoa com deficiência e a seus familiares sobre sua con dição de saúde; IX - serviços projetados para prevenir a ocorrência e o desenvolvimento de deficiências e agravos adicionais; X - promoção de estratégias de capacitação permanente das equipes que atuam no SUS, em todos os níveis de atenção, no atendimento à pessoa com deficiência, bem como orientação a seus atenden tes pessoais; XI - oferta de órteses, próteses, meios auxiliares de locomoção, medicamentos, insumos e fórmulas nutricionais, conforme as normas vigentes do Ministério da Saúde.\n\n§ 5º As diretrizes deste artigo aplicam-se também às instituições privadas que participem de forma complementar do SUS ou que recebam recursos públicos para sua manutenção.\n\nFonte: https://www.planalto.gov.br/ccivil_03/_ato2015- 2018/2015/lei/l13146.htm , Acesso em: 12/07/2023.\n\nAs leis em geral são constituídas de artigos que podem vir acompanhados de parágrafos (§) e incisos (indicados por algarismos romanos). Sobre a estrutura do Artigo 18, a função dos incisos estaria corretamente descrita na alternativa:",
+   "alternativas": {
+    "A": "Os incisos indicam a unidade básica da lei, ou seja, para indicar o asseguramento integral ao atendimento à saúde pela pessoa com deficiência.",
+    "B": "Os incisos apresentam-se como desdobramentos da unidade básica da lei, com a função de indicar condições ou exceções do artigo. Nesse artigo, eles apresentam as indicações de como a pessoa com deficiência deve ser tratada no atendimento integral à saúde.",
+    "C": "Os incisos presentes no parágrafo 4º do artigo 18 da lei 13.146/2015, enumeram as ações e serviços à saúde pública, os quais devem ser oferecidos às pessoas com defi ciência pelo poder público, desde formas de prevenção às deficiências a garantias de acesso a tratamento e insumos de que as pessoas com deficiência necessitem.",
+    "D": "Os incisos indicam as restrições impostas à unidade da lei, ou seja, mostram o que o poder público não deve garantir à pessoa com deficiência, elencando desde a participação em formulação de política pública a tratamentos e insumos de que necessitem as pessoas com deficiência."
+   },
+   "figuras": [],
+   "paginas": [
+    8,
+    9
+   ],
+   "resposta": "C"
+  },
+  {
+   "numero": 16,
+   "apoio": null,
+   "enunciado": "Em uma aula de matemática, a professora passou para sua turma uma lista de exercícios, na qual era necessário calcular o valor decimal de √ 7 e era permitido aos alunos o uso da calculadora. Um aluno falou que não iria conseguir realizar a atividade, pois a tecla de calcular raiz quadrada de sua calculadora estava quebrada. A professora sugeriu, então, que ele transformasse a raiz em potência com expoente fracionário. Qual a representação de √ 7 que o aluno precisa utilizar? 1 2 7",
+   "alternativas": {
+    "A": "7 1",
+    "B": "2 2 7 1",
+    "C": "1 7 2",
+    "D": ""
+   },
+   "figuras": [],
+   "paginas": [
+    9
+   ],
+   "resposta": "D"
+  },
+  {
+   "numero": 17,
+   "apoio": null,
+   "enunciado": "O jogo de xadrez possui peças brancas e pretas. Entre elas, existem as torres que se movimentam em linhas retas, tanto na vertical quanto na horizontal, quantas casas o jogador quiser. Na imagem a seguir é possível ver um tabuleiro especial de xadrez, 4 por 4, contendo 16 casas e uma configuração na qual as referidas peças não estão alinhadas na vertical e nem na horizontal.\n\nFonte: IFSP, 2023. A quantidade de maneiras que podemos colocar uma torre branca e outra torre preta nesse tabuleiro de modo que não estejam alinhadas na vertical ou na horizontal, impossibilitando um ataque mútuo, é:",
+   "alternativas": {
+    "A": "63",
+    "B": "112",
+    "C": "144",
+    "D": "160"
+   },
+   "figuras": [
+    {
+     "arquivo": "ifsp-2025-1-a-q17-10-0155.png",
+     "largura": 189,
+     "altura": 180
+    }
+   ],
+   "paginas": [
+    10
+   ],
+   "resposta": "C"
+  },
+  {
+   "numero": 18,
+   "apoio": null,
+   "enunciado": "A figura a seguir representa um canteiro destinado a uma horta comunitária que está sendo planejada por um campus do IFSP. As plantações ficarão na área I, as áreas II e III serão para circu lação e organização da colheita. Na área IV será criada uma cabana para guardar materiais que serão utilizados na horta.\n\nFonte: IFSP, 2023.\n\nSabendo que x > 0 e que a medida de área destinada para a plantação será de 81m², pode-se concluir que a área total do canteiro, em m², será de:",
+   "alternativas": {
+    "A": "1 .806,25",
+    "B": "121,00",
+    "C": "117,00",
+    "D": "102,01"
+   },
+   "figuras": [
+    {
+     "arquivo": "ifsp-2025-1-a-q18-10-0595.png",
+     "largura": 163,
+     "altura": 160
+    }
+   ],
+   "paginas": [
+    10
+   ],
+   "resposta": "B"
+  },
+  {
+   "numero": 19,
+   "apoio": null,
+   "enunciado": "Um professor desenvolveu um dispositivo eletrônico, parecido com o ilustrado na figura a seguir, para utilizar em uma atividade com seus alunos. Fonte: IFSP, 2023. O dispositivo é composto por um botão (B) e um retângulo dividido em 6 partes de tamanhos iguais, numeradas de 1 a 6. Cada vez que o botão é pressionado, uma única parte do retângulo fica ilumina da. Cada uma das partes com um número par tem probabilidade P de ficar iluminada e cada uma das partes com um número ímpar tem probabilidade 3P de ficar iluminada. Dessa maneira, quando o profes sor pressionar o botão, a probabilidade de que uma parte com um número primo fique iluminada é:",
+   "alternativas": {
+    "A": "7 12",
+    "B": "5 6",
+    "C": "3 4",
+    "D": "1 2"
+   },
+   "figuras": [
+    {
+     "arquivo": "ifsp-2025-1-a-q19-10-0209.png",
+     "largura": 249,
+     "altura": 57
+    }
+   ],
+   "paginas": [
+    10
+   ],
+   "resposta": "A"
+  },
+  {
+   "numero": 20,
+   "apoio": null,
+   "enunciado": "Em um noticiário humorístico brasileiro que veicula notícias fictícias engraçadas, nas redes so ciais, um estudante encontrou a seguinte frase: Brasileiros esperam que o preço do litro de com bustível tenha aumento para que na Black Friday o desconto seja de 50%.\n\nSe considerarmos que o preço inicial do litro da gasolina é de R$ 5,60, e que o desconto de 50% na Black Friday realmente aconteça, é correto afirmar que: 10 Cursos técnicos concomitantes/subsequentes e integrados ao Ensino Médio – Edital nº 088/2024",
+   "alternativas": {
+    "A": "após um aumento de 40% e um desconto de 50% na Black Friday, o preço final do com bustível será 10% menor que o preço inicial.",
+    "B": "após um aumento de 60% e um desconto de 50% na Black Friday, o preço final do com bustível será 10% maior que o preço inicial.",
+    "C": "após um aumento de 70% e um desconto de 50% na Black Friday, o preço final do com bustível será R$ 5,88.",
+    "D": "após um aumento de 100% e um desconto de 50% na Black Friday, o preço final do combustível será exatamente igual ao preço inicial."
+   },
+   "figuras": [],
+   "paginas": [
+    10,
+    11
+   ],
+   "resposta": "D"
+  },
+  {
+   "numero": 21,
+   "apoio": null,
+   "enunciado": "Seja 2 x - 2 y = 4 uma equação linear de grau 1. A representação gráfica dessa equação no plano cartesiano é:",
+   "alternativas": {
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": ""
+   },
+   "figuras": [
+    {
+     "arquivo": "ifsp-2025-1-a-q21-11-0321.png",
+     "largura": 214,
+     "altura": 212
+    },
+    {
+     "arquivo": "ifsp-2025-1-a-q21-11-0565.png",
+     "largura": 214,
+     "altura": 215
+    },
+    {
+     "arquivo": "ifsp-2025-1-a-q21-11-0043.png",
+     "largura": 223,
+     "altura": 231
+    },
+    {
+     "arquivo": "ifsp-2025-1-a-q21-11-0320.png",
+     "largura": 221,
+     "altura": 220
+    }
+   ],
+   "paginas": [
+    11
+   ],
+   "resposta": "D"
+  },
+  {
+   "numero": 22,
+   "apoio": null,
+   "enunciado": "Uma pessoa deseja comprar um ingresso para o show que irá ocorrer na sua cidade. O show terá as seguintes categorias de ingressos: pista, pista premium , área vip e camarote. As formas de pagamentos são: Pix, cartão de débito e cartão de crédito. Considerando que todas as opções são igualmente prováveis, qual a probabilidade da pessoa comprar o ingresso de pista e pagamento por Pix?",
+   "alternativas": {
+    "A": "1/12",
+    "B": "1/7",
+    "C": "1/4",
+    "D": "1/3 Uma nutricionista analisou que para 325 alunos eram consumidos 195kg de alimentos em um res-"
+   },
+   "figuras": [],
+   "paginas": [
+    11,
+    12
+   ],
+   "resposta": "A"
+  },
+  {
+   "numero": 23,
+   "apoio": null,
+   "enunciado": "taurante estudantil do IFSP. Certo dia, ela percebeu que para 210 alunos foram consumidos apenas 126kg de alimentos. Com base nessas informações, ela elaborou o seguinte gráfico que relaciona a quantidade de alimentos (em kg) e a quantidade de alunos:\n\nFonte: IFSP, 2023. Com base no gráfico, é possível determinar que a quantidade de alimento consumido por aluno, em gramas, é de:",
+   "alternativas": {
+    "A": "60",
+    "B": "600",
+    "C": "1.667",
+    "D": "26.460 Uma balança digital, comum em estabelecimentos comerciais, é um instrumento que além de calcu-"
+   },
+   "figuras": [
+    {
+     "arquivo": "ifsp-2025-1-a-q23-12-0103.png",
+     "largura": 401,
+     "altura": 317
+    }
+   ],
+   "paginas": [
+    12
+   ],
+   "resposta": "B"
+  },
+  {
+   "numero": 24,
+   "apoio": null,
+   "enunciado": "lar o peso de um produto, possibilita que o usuário calcule o valor a ser pago para sua aquisição. De modo geral, além de um teclado numérico (por meio do qual o usuário pode digitar o preço do produto que está sobre ela) e outros botões com funções que envolvem, entre outras coisas, memorizar resultados. A balança possui três painéis digitais que exibem ao consumidor: (1) o peso do produto, (2) o preço do produto digitado pelo usuário responsável pela pesagem e (3) o preço a ser pago para a aquisição do produto. As imagens a seguir ajudam a ilustrar essas informações:\n\nPeso (em x Quilogramas)\n\nPreço do Produto Preço a ser pago = (em Reais) (em Reais) Imagem 1: Representação Imagem 2: Exemplo de um painel de uma balança digital.de uma balança digital. Disponível em:\n\nhttps://tinyurl.com/2s37f75v.\n\nAcesso em: 18 nov. 2023.\n\nFonte: IFSP, 2023. 12 Cursos técnicos concomitantes/subsequentes e integrados ao Ensino Médio – Edital nº 088/2024 Ao treinar um funcionário responsável pela balança digital de uma rede de supermercados presente nos estados das regiões Sudeste e Sul, um gerente construiu um quadro com os preços de determinados produtos, a partir das informações disponíveis no portal do Programa Brasileiro de Modernização do Mercado Hortigranjeiro ( Prohort ):\n\nFonte: Disponível em: http://www.ceasa.gov.br/precos.php. Os valores foram arredondados. Acesso em: 25 jan. 2023. O gerente pediu ao funcionário para calcular o valor de uma compra de 1kg de Abacate, 2 kg de Berinjela e 3 kg de Limão Taiti, utilizando uma balança digital para a obter o valor total a pagar em cada estado. Considerando os valores apresentados acima e que foi possível realizar a pesagem exata de cada uma dessas quantidades, é correto afirmar que:",
+   "alternativas": {
+    "A": "como os preços individuais dos três produtos são diferentes em cada um dos estados, os valores totais encontrados em todas as pesagens, em cada estado, serão diferentes.",
+    "B": "o maior valor para a aquisição dos três produtos, a partir das pesagens indicadas, está em um estado em que pelo menos um produto é mais caro, quando comparado a outros estados.",
+    "C": "o menor valor para a aquisição dos três produtos, a partir das pesagens indicadas, é obtido em dois estados distintos.",
+    "D": "se em dois estados os valores totais das compras forem iguais, então os valores individuais de cada produto também serão iguais. Ao explicar o Teorema de Pitágoras para a turma do 9º ano de uma escola paulista, um professor de"
+   },
+   "figuras": [
+    {
+     "arquivo": "ifsp-2025-1-a-q24-12-0674.png",
+     "largura": 98,
+     "altura": 61
+    },
+    {
+     "arquivo": "ifsp-2025-1-a-q24-13-0107.png",
+     "largura": 517,
+     "altura": 127
+    }
+   ],
+   "paginas": [
+    12,
+    13
+   ],
+   "resposta": "B"
+  },
+  {
+   "numero": 25,
+   "apoio": null,
+   "enunciado": "matemática escreveu na lousa:\n\nChamamos de terno pitagórico um conjunto de três números que satisfazem o Teorema de Pitágoras, que é uma relação matemática entre os lados de um triângulo retângulo. O teorema diz que, em um triângulo retângulo, o quadrado do valor do comprimento da hipotenusa é igual à soma dos quadrados dos valores dos comprimentos dos outros dois lados, chamados catetos.\n\nO Teorema de Pitágoras é representado pela seguinte equação: h² = a² + b² Na sequência, o professor colocou três conjuntos de números (que seriam medidas de lados de triângulos retângulos) para que os estudantes, usando o Teorema de Pitágoras, conseguissem encontrar alguns valores desconhecidos (X, Y e Z). Os conjuntos foram:\n\n1º Conjunto: h = √3, a = X e b = 1 2º Conjunto: h = 5, a = 1 e b = Y 3º Conjunto: h = Z, a = 2 e b = √3 O primeiro estudante que realizou essa tarefa identificou que X, Y e Z eram números irracionais. Ao colocar esses números em ordem crescente, a sequência correta é:",
+   "alternativas": {
+    "A": "X, Z, Y",
+    "B": "X, Y, Z",
+    "C": "Y, X, Z",
+    "D": "Y, Z, X"
+   },
+   "figuras": [],
+   "paginas": [
+    13
+   ],
+   "resposta": "A"
+  },
+  {
+   "numero": 26,
+   "apoio": null,
+   "enunciado": "Observe atentamente os triângulos ABC e DEF representados na figura a seguir:\n\nFonte: IFSP, 2023. Estes triângulos foram construídos de maneira que DE = 2.AB, DF = 2.AC e FE = 2.BC. Considerando essa informação, podemos afirmar que ABC e DEF são triângulos semelhantes porque:",
+   "alternativas": {
+    "A": "as medidas dos lados do triângulo ABC são proporcionais às medidas dos lados do triângulo DEF. nenhum dos dois triângulos possui um de",
+    "B": "seus ângulos internos igual a um ângulo reto.",
+    "C": "a medida da área do triângulo DEF é quatro vezes maior que a medida da área do triângulo ABC.",
+    "D": "a medida do perímetro do triângulo DEF é o dobro da medida do perímetro do triângulo ABC."
+   },
+   "figuras": [
+    {
+     "arquivo": "ifsp-2025-1-a-q26-14-0071.png",
+     "largura": 251,
+     "altura": 147
+    }
+   ],
+   "paginas": [
+    14
+   ],
+   "resposta": "A"
+  },
+  {
+   "numero": 27,
+   "apoio": null,
+   "enunciado": "A circunferência representada abaixo tem centro C e diâmetro AB.\n\nSobre o raio CD construiu-se um triângulo equilátero unindo-se os pontos B e C ao ponto D, que está sobre a circunferência. Qual é a medida (em ͡ graus) do arco AD?\n\nFonte: IFSP, 2023.",
+   "alternativas": {
+    "A": "60º",
+    "B": "90º",
+    "C": "120º",
+    "D": "180º"
+   },
+   "figuras": [
+    {
+     "arquivo": "ifsp-2025-1-a-q27-14-0583.png",
+     "largura": 137,
+     "altura": 148
+    }
+   ],
+   "paginas": [
+    14
+   ],
+   "resposta": "C"
+  },
+  {
+   "numero": 28,
+   "apoio": null,
+   "enunciado": "O Brasil sobe a rampa do Planalto.\n\nFonte: https://www.cartacapital.com.br/politica/o-brasilsobe-a-rampa-do-planalto. Acesso em: 26 set. 2023. Este foi o título de muitos jornais brasileiros no dia primeiro de janeiro de 2023, devido à posse do novo presidente da República. A imagem a seguir mostra a rampa citada no título da matéria e destaca um triângulo ABC.\n\nFonte: https://pt.wikipedia.org/wiki/Pal%C3%A1cio_do_ Planalto. Acesso em: 26 set. 2023. Supondo que o triângulo ABC é retângulo em A e tem as medidas indicadas na figura (AC = 4 m e AB = 12 √ 7 m), quantos metros percorrerá uma pessoa que caminha em linha reta ao longo da rampa do planalto, do ponto B ao ponto C, indicados na figura? Use: (12√ 7 m)2 = 1008",
+   "alternativas": {
+    "A": "1024 m",
+    "B": "1008 m",
+    "C": "32 m",
+    "D": "16 m"
+   },
+   "figuras": [
+    {
+     "arquivo": "ifsp-2025-1-a-q28-14-0171.png",
+     "largura": 249,
+     "altura": 170
+    }
+   ],
+   "paginas": [
+    14
+   ],
+   "resposta": "C"
+  },
+  {
+   "numero": 29,
+   "apoio": null,
+   "enunciado": "Durante o período de sua vida acadêmica, foi estudado que uma grandeza é tudo aquilo que pode ser medido e calculado. Volume, massa, comprimento, velocidade e o tempo são alguns exemplos de grandezas. Há situações em que duas ou mais grandezas podem estar relacionadas, sendo essa relação de proporcionalidade direta, inversa ou sem relação proporcional.\n\nRefletindo sobre a variação de proporcionalidade, resolva: um carro com velocidade de 60 km/h pode fazer certo percurso em 4 horas. Se a velocidade do carro aumentasse para 80 km/h, em quantas horas ele faria o mesmo percurso?",
+   "alternativas": {
+    "A": "5,3",
+    "B": "3,0",
+    "C": "2,0",
+    "D": "1,3 14 Cursos técnicos concomitantes/subsequentes e integrados ao Ensino Médio – Edital nº 088/2024"
+   },
+   "figuras": [],
+   "paginas": [
+    14
+   ],
+   "resposta": "B"
+  },
+  {
+   "numero": 30,
+   "apoio": null,
+   "enunciado": "Para responder uma questão encaminhada por seu professor de matemática, um estudante recorreu a um chatbot online de inteligência artifi cial. Ele digitou “Quais são as unidades de armazenamento de informações?” e obteve a seguinte resposta:\n\nAs unidades de armazenamento de informações são dispositivos ou meios utilizados para armazenar dados, seja em formato digital ou analógico.\n\nElas são usadas para guardar arquivos, programas, documentos, mídias e qualquer tipo de informação que precise ser preservada. As principais unidades de armazenamento de informações incluem:\n\n**Bit:** A menor unidade de informação em um computador, representada como 0 ou 1.\n\n**Byte:** É composto por 8 bits e pode representar um caractere, como uma letra, número ou símbolo.\n\n**Kilobyte** (KB): Equivale a 1024 bytes, ou seja, 210 bytes.\n\n**Megabyte** (MB): Equivale a 1024 kilobytes ou 220 bytes. É comumente usado para descrever o tamanho de arquivos e documentos.\n\n**Gigabyte** (GB): Equivale a 1024 megabytes ou 230 bytes. É frequentemente utilizado para medir a capacidade de armazenamento de dispositivos como pen drives, discos rígidos e cartões de memória.\n\n**Terabyte** (TB): Equivale a 1024 gigabytes ou 240 bytes. É comum encontrar discos rígidos com capacidades na faixa dos terabytes.\n\n**Petabyte** (PB): Equivale a 1024 terabytes ou 250 bytes. É uma unidade de armazenamento de dados muito grande, geralmente associada a centros de dados e armazenamento em nuvem.\n\n**Exabyte** (EB): Equivale a 1024 petabytes ou 260 bytes. É uma quantidade massiva de dados e geralmente é associada a grandes operações de armazenamento de dados.\n\n**Zettabyte** (ZB): Equivale a 1024 exabytes ou 270 bytes. A quantidade de dados que atingem essa escala é difícil de imaginar.\n\n**Yottabyte** (YB): Equivale a 1024 zettabytes ou 280 bytes. Atualmente, ainda não há dispositivos de armazenamento comercial que alcancem essa magnitude.\n\nEssas unidades de armazenamento são usadas para medir a quantidade de dados que podem ser armazenados em diferentes dispositivos e sistemas de computadores. É importante notar que o padrão binário é utilizado na computação, onde cada nível sucessivo é multiplicado por 1024, devido à natureza da base binária dos sistemas de computador. Isso pode levar a algumas diferenças quando comparado ao sistema decimal, que é utilizado em muitas outras áreas.\n\nNa tentativa de estabelecer relações entre as quantidades de bytes das unidades de medida presentes na resposta apresentada pelo chatbot online de inteligência artificial, o estudante escreveu qua tro afirmações e entregou para seu professor de matemática. Das quatro, a única afirmação correta identificada pelo professor foi:",
+   "alternativas": {
+    "A": "Dois Terabytes têm 280 bytes .",
+    "B": "Um Gigabyte tem a metade da quantidade de bytes de um Exabyte .",
+    "C": "Um Megabyte tem o dobro da quantidade de bytes de um Kilobyte .",
+    "D": "Um Petabyte tem mais bytes que a soma de um Gigabyte com um Terabyte ."
+   },
+   "figuras": [],
+   "paginas": [
+    15
+   ],
+   "resposta": "D"
+  }
+ ],
+ "gabarito": "2025-1-gabarito-A.pdf"
+}

@@ -1,0 +1,1093 @@
+{
+ "codigo": "etec-2023-2",
+ "tipo": "etec",
+ "arquivo": "Prova2-2023.pdf",
+ "textos": [
+  {
+   "id": "texto-01",
+   "de": 1,
+   "ate": 3,
+   "chamada": "Leia o texto para responder às questões de 01 a 03.",
+   "texto": "A história da cultura caipira nasceu do encontro entre os bandeirantes portugueses e os indígenas, e está intimamente ligada ao bandeirismo paulista. “Esses bandeirantes eram **meio** indígenas, meio portugueses”, avalia o professor Ivan Vilela Pinto, da Escola de Comunicações e Artes (ECA) da USP. Andavam descalços e teciam suas próprias roupas, imagem que está longe “daquela romantizada, de um homem de botas com roupas imensas”.\n\nÉ nesse contexto que surge também a viola caipira. Trazida para o Brasil pelo colonialismo português, a viola, em Portugal, era um instrumento das classes mais pobres da população e “dificilmente chegou à corte ou andou em casas senhoriais”. E, no solo brasileiro, não foi diferente. Inicialmente, seu uso foi associado aos negros escravizados e, mais tarde, tornou-se “um instrumento que tem ligação com essa crônica que, de certa forma, é a **gênese** da música popular”.\n\nPara o professor, essa é uma cultura que possui linguagem própria no dialeto, além de uma música “muito autêntica”, pois afirma não existir nenhum segmento da música popular brasileira com tantos ritmos **distintos** convivendo. “Se, por um lado, a música caipira é muito simples sob o aspecto técnico, do ponto de vista rítmico é muito sofisticada.”\n\nMas, durante a era da industrialização, a cultura caipira foi depreciada junto com o caipira paulista, visto como uma figura que estava em contradição com o ideário de modernização das cidades. Segundo Vilela, nessa época, o caipira “representa a oposição a isso tudo; mas, de forma muito ampla, acaba sendo uma âncora de representação identitária até da elite paulista” já que, “no fundo, São Paulo estava procurando uma identidade **própria** diante de todo o Brasil e viu no caipira uma maneira forte de representar isso”.\n\n<https://tinyurl.com/5n8ajwn4> Acesso em: 02.03.2023. Adaptado.",
+   "figuras": []
+  },
+  {
+   "id": "texto-06",
+   "de": 6,
+   "ate": 9,
+   "chamada": "Leia o texto para responder às questões 06 a 09.",
+   "texto": "A origem da coxinha é rodeada de histórias e lendas.\n\nHá quem diga que ela foi criada em Limeira, no século XIX , e estaria ligada a um dos filhos da Princesa Isabel que comia apenas coxas de galinha. Dizem que, certa vez, a cozinheira não tinha número suficiente de coxas dessa ave para o menino e, por medo de represálias, resolveu transformar uma galinha inteira em coxas. Desfiando-lhe a carne e preparando uma massa de batatas, ela teria tentado recriar uma coxa de galinha.\n\nOutros defendem que o salgadinho foi criado em São Paulo, durante o processo de industrialização, para oferecer um lanche mais barato e durável do que as tradicionais coxas de galinha, que eram vendas certeiras nas portas de fábricas.\n\nEntretanto, a tese mais apoiada é que a receita original da coxinha é francesa e que foi modificada no Brasil, como demonstra a receita de “Coxas de frangas ou galinhas novas”, presente em um livro de 1780: “Tomem doze coxas de galinhas, desossem-nas, recheiem-nas, e que levem no meio um pouco de salpicão, (…) fechem as coxas muito bem com barbante e agulha; depois de bem aradas, ponhamnas a cozer (…) estando cozidas, passem-nas por ovos batidos, cubram-nas muito bem duas vezes de pão ralado fino e fritem-nas com manteiga de porco bem quente.”\n\n<https://tinyurl.com/334bw4zb> Acesso em: 21.02.2023. Adaptado.",
+   "figuras": []
+  },
+  {
+   "id": "texto-29",
+   "de": 29,
+   "ate": 30,
+   "chamada": "Leia o texto para responder às questões 29 e 30.",
+   "texto": "<https://tinyurl.com/2zhyhejb> Acesso em: 03.03.2023. Original colorido.",
+   "figuras": [
+    {
+     "arquivo": "etec-2023-2-texto-29-13-0046.png",
+     "largura": 375,
+     "altura": 253
+    }
+   ]
+  },
+  {
+   "id": "texto-31",
+   "de": 31,
+   "ate": 32,
+   "chamada": "Leia o texto para responder às questões 31 e 32.",
+   "texto": "Na década de 1830, não havia mais dúvida, entre os paulistas, sobre a necessidade de uma estrada de ferro que ligasse o interior ao porto de Santos. A grande produção de café demandava uma boa logística de transporte para o seu escoamento. Na década de 1850, estimava-se em dois milhões e meio de arrobas a produção do café no estado.\n\nInaugurada em 1867 com o nome de São Paulo Railway, a Estrada de Ferro Santos-Jundiaí foi a primeira do estado. Tinha o seu marco zero na Estação Valongo, na cidade de Santos, e chegava a Jundiaí depois de percorrer 139 quilômetros, passando por diversas estações, como a Alto da Serra, em Paranapiacaba, no quilômetro 30, e a da Luz, na cidade de São Paulo, no quilômetro 79.",
+   "figuras": []
+  },
+  {
+   "id": "texto-37",
+   "de": 37,
+   "ate": 39,
+   "chamada": "Leia o texto para responder às questões de 37 a 39.",
+   "texto": "Em 1899, foi criado o cargo de prefeito em São Paulo e o primeiro a ser eleito foi Antônio da Silva Prado, que aí ficaria até 1911, direcionando a modernização da capital, a remodelação dos espaços e do aparelhamento urbano. O centro da cidade e, particularmente, o chamado triângulo formado pelas ruas São Bento, Direita e Quinze de Novembro, receberia especial atenção. Procurou-se eliminar os estigmas que ligavam São Paulo ao passado colonial, e em seu lugar erigir símbolos modernos que a colocassem entre países civilizados. Esse foi o caso da demolição da antiga Igreja de Nossa Senhora do Rosário dos Homens Pretos, onde os negros ainda realizavam antigos rituais que, na visão dos moradores das cercanias, eram assustadores.\n\n<https://tinyurl.com/2ubz9h45> Acesso em: 01.03.2023.",
+   "figuras": []
+  }
+ ],
+ "questoes": [
+  {
+   "numero": 1,
+   "apoio": "texto-01",
+   "enunciado": "Os termos em destaque no texto podem ser substituídos, correta e respectivamente, por",
+   "alternativas": {
+    "A": "um pouco, contribuição, salientes, apropriada.",
+    "B": "metade, ascendência, respeitáveis, inata.",
+    "C": "um pouco, origem, diferentes, particular.",
+    "D": "metade, força, discretos, inerente.",
+    "E": "ora, origem, diferentes, genérica."
+   },
+   "figuras": [],
+   "paginas": [
+    2
+   ],
+   "resposta": "C",
+   "competencia": "C1"
+  },
+  {
+   "numero": 2,
+   "apoio": "texto-01",
+   "enunciado": "O termo “crônica”, no segundo parágrafo do texto, refere-se",
+   "alternativas": {
+    "A": "ao período de longa duração da viola caipira antes de seu desaparecimento.",
+    "B": "à biografia dos reis portugueses responsáveis pela educação musical popular.",
+    "C": "ao texto jornalístico desenvolvido para comentar o conflito entre indígenas e portugueses.",
+    "D": "à brevidade do próprio texto, cuja concisão se deve à origem popular do tema.",
+    "E": "aos elementos históricos ligados à incorporação da viola em nossa cultura."
+   },
+   "figuras": [],
+   "paginas": [
+    2
+   ],
+   "resposta": "E",
+   "competencia": "C3"
+  },
+  {
+   "numero": 3,
+   "apoio": "texto-01",
+   "enunciado": "De acordo com o texto, é correto afirmar que",
+   "alternativas": {
+    "A": "os bandeirantes, que exploraram o interior de São Paulo, impuseram a vestimenta e o estilo musical europeus aos povos nativos.",
+    "B": "a viola caipira foi trazida pelos portugueses ao Brasil durante a Revolução Industrial, período de formação da cidade de São Paulo.",
+    "C": "o conceito de cultura caipira é anterior à Colonização, uma vez que se origina nos hábitos dos povos indígenas.",
+    "D": "o caipira, cuja cultura fora menosprezada por ser tachada como atrasada, tornou-se símbolo da identidade paulista.",
+    "E": "a técnica e o ritmo da música caipira são simples por serem resultado da junção das culturas indígena, africana e portuguesa."
+   },
+   "figuras": [],
+   "paginas": [
+    2
+   ],
+   "resposta": "D",
+   "competencia": "C1"
+  },
+  {
+   "numero": 4,
+   "apoio": null,
+   "enunciado": "O encontro que, segundo o texto, gerou a cultura caipira ocorreu devido",
+   "alternativas": {
+    "A": "às diferentes ondas migratórias que, das regiões norte e centro-oeste, trouxeram novos artistas e instrumentos, promovendo grande miscigenação cultural no início do século XX .",
+    "B": "à atuação dos bandeirantes, que realizavam expedições ao interior para escravizar populações indígenas e procurar metais preciosos no período colonial.",
+    "C": "ao dialeto falado pelos portugueses da corte que, quando chegaram ao Brasil, desenvolveram uma linguagem própria, traduzida no ritmo sofisticado da viola caipira.",
+    "D": "ao processo de industrialização, na década de 1960, em que a viola caipira virou símbolo de modernidade e foi adotada pelos membros da burguesia.",
+    "E": "ao uso que os bandeirantes deram ao instrumento trazido ao Brasil pelos negros escravizados no continente africano, no início do século XVI ."
+   },
+   "figuras": [],
+   "paginas": [
+    3
+   ],
+   "resposta": "B",
+   "competencia": "C2"
+  },
+  {
+   "numero": 5,
+   "apoio": null,
+   "enunciado": "O som gerado por uma viola caipira provém da vibração de uma ou mais de suas cordas, o que forma um padrão vibracional que perturba o ar, produzindo uma onda sonora. Os diferentes sons que podem ser produzidos ao tocar uma viola decorrem de diferentes frequências emitidas pelo instrumento: quanto menor for a frequência, mais grave será o som percebido. Diferentes frequências são produzidas conforme a variação de alguns parâmetros, sendo um deles o comprimento: quanto maior o comprimento da corda vibrando, menor será a frequência.\n\nConsidere a imagem.\n\nAssinale a alternativa que apresenta o ponto na imagem em que um violeiro deve pressionar a corda para que seja gerado o som mais agudo na viola.",
+   "alternativas": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E"
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-2-q05-03-0345.png",
+     "largura": 174,
+     "altura": 85
+    }
+   ],
+   "paginas": [
+    3
+   ],
+   "resposta": "A",
+   "competencia": "C4"
+  },
+  {
+   "numero": 6,
+   "apoio": "texto-06",
+   "enunciado": "De acordo com o texto, é correto afirmar que",
+   "alternativas": {
+    "A": "a receita original da coxinha tem origem francesa, data do século XIX e se manteve inalterada até os dias atuais.",
+    "B": "o formato do alimento é resultado da tentativa falha de evidenciar, na forma, os ingredientes principais: batata e galinha.",
+    "C": "a gênese da coxinha é incerta, sua receita sofreu modificações no decorrer dos anos, e é um alimento popular em São Paulo.",
+    "D": "o salgadinho, apesar de ser feito com ingredientes acessíveis e populares, é símbolo da elite industrial paulista.",
+    "E": "a atribuição da origem da coxinha à família real é estratégia de marketing para aumentar o preço da iguaria popular."
+   },
+   "figuras": [],
+   "paginas": [
+    4
+   ],
+   "resposta": "C",
+   "competencia": "C1"
+  },
+  {
+   "numero": 7,
+   "apoio": "texto-06",
+   "enunciado": "O texto selecionado é híbrido, pois contém características de tipologias textuais diferentes. Ele é expositivo, por apresentar ao leitor informações sobre a origem da coxinha; e é também",
+   "alternativas": {
+    "A": "argumentativo, por expor evidências históricas irrefutáveis sobre a origem aristocrática desse prato.",
+    "B": "injuntivo, por fornecer comandos que podem ser seguidos na receita do alimento.",
+    "C": "narrativo, por contar a trajetória do alimento, desde a sua invenção até à chegada ao Brasil.",
+    "D": "descritivo, por caracterizar as impressões sensoriais de quem prova uma coxinha.",
+    "E": "prescritivo, por enfatizar a criatividade dos cozinheiros no preparo das coxinhas."
+   },
+   "figuras": [],
+   "paginas": [
+    4
+   ],
+   "resposta": "B",
+   "competencia": "C2"
+  },
+  {
+   "numero": 8,
+   "apoio": "texto-06",
+   "enunciado": "Um aluno, do curso de Gastronomia da Etec Santa Ifigênia, deseja seguir as instruções do último parágrafo do texto. Contudo, ao procurar em sua cozinha, ele notou que possui cinco coxas de galinha a menos do que o indicado. Desse modo ele decide reduzir proporcionalmente os ingredientes.\n\nSe originalmente usam-se 840 g de pão ralado, para a quantidade de coxas de galinha que o estudante dispõem, será necessária uma quantidade de pão ralado, em gramas, igual a",
+   "alternativas": {
+    "A": "210.",
+    "B": "350.",
+    "C": "490.",
+    "D": "630.",
+    "E": "770."
+   },
+   "figuras": [],
+   "paginas": [
+    4
+   ],
+   "resposta": "C",
+   "competencia": "C2"
+  },
+  {
+   "numero": 9,
+   "apoio": "texto-06",
+   "enunciado": "O texto retrata, no segundo parágrafo, a coxinha como uma inovação.\n\nDe acordo com o mesmo parágrafo, é correto afirmar que, dentre as competências mobilizadas pela cozinheira para a criação da coxinha, estão",
+   "alternativas": {
+    "A": "paciência e empatia, visto que a idealizadora da receita estava preocupada com o bem-estar do menino.",
+    "B": "zelo e responsabilidade, na medida em que se sensibilizou com as restrições alimentares do garoto.",
+    "C": "disciplina e perseverança, uma vez que a tentativa e o erro eram estimuladores do seu processo criativo.",
+    "D": "persistência e determinação, dado que o fracasso era uma opção aceitável dentro do contexto.",
+    "E": "iniciativa e empreendedorismo, pois a experimentação de novas ideias criou um produto."
+   },
+   "figuras": [],
+   "paginas": [
+    4
+   ],
+   "resposta": "E",
+   "competencia": "C5"
+  },
+  {
+   "numero": 10,
+   "apoio": null,
+   "enunciado": "O culto a Nossa Senhora Aparecida começou em outubro de 1717, na cidade de Guaratinguetá, no Vale do Paraíba paulista. Foi no rio Paraíba do Sul que a santa apareceu, primeiro o corpo, depois a cabeça, nas redes de pescadores locais. Na segunda metade do século XIX , a princesa Isabel, uma de suas devotas mais famosas, mandou confeccionar uma coroa de ouro e um manto de veludo azul escuro, bordado com vinte e um brilhantes que representavam a capital e as vinte províncias do Império. Nossa Senhora Aparecida foi proclamada padroeira do Brasil em 1930, após um decreto do papa Pio XI . Em 1980, o dia 12 de outubro passou a ser feriado oficial no Brasil.\n\nConforme as informações do texto, é correto afirmar que a devoção a Nossa Senhora Aparecida",
+   "alternativas": {
+    "A": "foi trazida ao país pela princesa Isabel, herdeira da família imperial, que presenteou a santa com uma coroa de ouro e um manto de veludo azul escuro.",
+    "B": "marca a divisão de classes presente na sociedade brasileira na medida em que está restrita aos representantes das classes baixas.",
+    "C": "foi imposta pelos poderes político e religioso, por meio de decretos papais e projetos de lei, embora não tivesse apelo popular.",
+    "D": "é um fenômeno inexpressivo na história do Brasil, tendo sido ignorada pelas autoridades desde o período colonial.",
+    "E": "iniciou-se no Brasil colônia, atravessou o período imperial e se manteve viva na República."
+   },
+   "figuras": [],
+   "paginas": [
+    5
+   ],
+   "resposta": "E",
+   "competencia": "C1"
+  },
+  {
+   "numero": 11,
+   "apoio": null,
+   "enunciado": "",
+   "alternativas": {
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": "",
+    "E": ""
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-2-q11-inteira-05l.png",
+     "largura": 283,
+     "altura": 191
+    }
+   ],
+   "paginas": [
+    5
+   ],
+   "resposta": "C",
+   "modo": "imagem",
+   "competencia": "C5"
+  },
+  {
+   "numero": 12,
+   "apoio": null,
+   "enunciado": "",
+   "alternativas": {
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": "",
+    "E": ""
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-2-q12-inteira-05r.png",
+     "largura": 280,
+     "altura": 455
+    },
+    {
+     "arquivo": "etec-2023-2-q12-inteira-05l.png",
+     "largura": 283,
+     "altura": 274
+    }
+   ],
+   "paginas": [
+    5
+   ],
+   "resposta": "B",
+   "modo": "imagem",
+   "competencia": "C5"
+  },
+  {
+   "numero": 13,
+   "apoio": null,
+   "enunciado": "A Companhia Ambiental do Estado de São Paulo (CETESB) é a agência do Governo do Estado responsável pelo controle, pela fiscalização, pelo monitoramento e pelo licenciamento de atividades geradoras de poluição.\n\nEm relação à qualidade do ar, há monitoramento automático para a avaliação de SO2, de material particulado inalável (MP10), de ozônio (O3), de óxidos de nitrogênio (NO e NO2 – NOx), de monóxido de carbono (CO) e de hidrocarbonetos não-metânicos (NMHC); além disso, monitoramse os parâmetros meteorológicos, como direção e velocidade do vento, temperatura e umidade relativa do ar.\n\n<https://tinyurl.com/496kkmmb> Acesso em: 01.03.23. Adaptado. Entre as substâncias monitoradas pela CETESB, temos o",
+   "alternativas": {
+    "A": "SO2, formado por átomos de 3 elementos químicos.",
+    "B": "O , formado por 3 átomos de 1 elemento químico.",
+    "C": "NO2, formado por átomos de 3 elementos químicos.",
+    "D": "NO e o NO2, que diferem por 1 elemento químico.",
+    "E": "CO, que, diferentemente do CO2, é formado por 2 elementos químicos."
+   },
+   "figuras": [],
+   "paginas": [
+    6
+   ],
+   "resposta": "B",
+   "competencia": "C2"
+  },
+  {
+   "numero": 14,
+   "apoio": null,
+   "enunciado": "No final do século XIX , um surto de peste bubônica tomou conta da cidade paulista de Santos. Essa peste é uma doença de origem bacteriana, causada pela bactéria Yersinia pestis , cuja transmissão ao ser humano ocorre por pulgas que parasitam animais de pequeno porte (em especial, ratos).\n\nPor causa disso, surgiu em São Paulo um centro de pesquisas, atualmente conhecido pelos brasileiros como Instituto Butantan. Este, naquele período, iniciou uma grande campanha de saneamento, de combate aos ratos e de produção do soro antipestoso para ser injetado nas pessoas contaminadas a fim de controlar o surto da peste.\n\nEm pouco tempo, o Instituto Butantan ampliou seu escopo de atuação no estudo e na prevenção de doenças comuns no Brasil, tais como cólera, febre amarela, verminoses, tuberculose, poliomielite e muitas outras enfermidades, além de atuar também no combate a envenenamentos por animais e plantas.\n\nAtualmente, o Instituto Butantan desenvolve estudos e pesquisas orientados para a saúde pública, produz não só vacinas contra vírus e bactérias, mas também diversos tipos de soros contra os venenos de animais peçonhentos a partir da imunização de cavalos com antígenos de vários tipos diferentes de toxinas.\n\nA partir das informações apresentadas no texto, pode-se concluir corretamente que",
+   "alternativas": {
+    "A": "a Yersinia pestis é o agente causador de doenças como a febre amarela, a poliomielite e muitas outras enfermidades.",
+    "B": "a epidemia de peste bubônica, na cidade de Santos, foi controlada pela ação de antígenos antivirais específicos, produzidos por organismos vacinados.",
+    "C": "a produção do soro antipestoso, utilizado para eliminar as pulgas parasitas dos ratos contaminados, acabou com o surto da peste bubônica na cidade de Santos.",
+    "D": "a prevenção contra casos de envenenamentos por animais e contra doenças comuns no Brasil, como tuberculose e verminoses, é feita através de vacinação da população.",
+    "E": "o soro é obtido de um animal que recebe o antígeno e, posteriormente, tem parte do seu sangue retirado para extração dos anticorpos."
+   },
+   "figuras": [],
+   "paginas": [
+    6
+   ],
+   "resposta": "E",
+   "competencia": "C2"
+  },
+  {
+   "numero": 15,
+   "apoio": null,
+   "enunciado": "Uma das atrações turísticas da ilha de São Vicente, no estado de São Paulo, é a Ponte Pênsil localizada entre os morros do Japuí e dos Barbosas. Ela é responsável pela ligação da ilha ao continente e é considerada um marco na construção desse tipo de ponte no Brasil. Em 1910, a Comissão de Saneamento de Santos, liderada pelo engenheiro sanitarista Saturnino de Brito, sugeriu a construção da ponte com o propósito de servir de suporte à instalação de uma tubulação a fim de conduzir o esgoto coletado nas cidades de Santos e de São Vicente para lançamento no Oceano Atlântico, na Ponta de Itaipu, localizada na cidade de Praia Grande. Os canais de Santos também fizeram parte deste plano de saneamento. Boa parte da população da região, no início do século XX , era vítima de doenças ocasionadas pela ausência de saneamento básico, como febre amarela, cólera, leptospirose e peste bubônica.\n\nA ponte foi inaugurada em 21 de maio de 1914. <https://tinyurl.com/2jw6yrhf> Acesso em: 14.03.2023. Adaptado. De acordo com o texto, é correto afirmar que",
+   "alternativas": {
+    "A": "os esgotos provenientes do oceano Atlântico são transportados para Santos e São Vicente por canos que passam pela Ponte Pênsil.",
+    "B": "o médico Saturnino de Brito construiu a Ponte Pênsil, que liga Santos a São Vicente, com o propósito de eliminar o vírus que causava a peste bubônica.",
+    "C": "a Ponte Pênsil foi construída para sustentar os encanamentos responsáveis pelo carregamento do esgoto colhido nas cidades de São Vicente e de Santos.",
+    "D": "a usina hidrelétrica de Itaipu, em São Vicente, foi a responsável pela construção da Ponte Pênsil, encarregada de enviar água para movimentar suas turbinas.",
+    "E": "os municípios do Japuí e dos Barbosas passaram a ter uma ligação terrestre por meio da Ponte Pênsil, pois, anteriormente, a ligação entre eles era realizada por intermédio de barcos."
+   },
+   "figuras": [],
+   "paginas": [
+    6,
+    7
+   ],
+   "resposta": "C",
+   "competencia": "C1"
+  },
+  {
+   "numero": 16,
+   "apoio": null,
+   "enunciado": "Entre as décadas de 1940 e 1950, a cidade de São Paulo era servida por duas indústrias cerâmicas principais. Um dos produtos dessas cerâmicas era uma lajota quadrada, produzida nas cores vermelha, amarela e preta.\n\nNo processo industrial, aconteciam muitas quebras e esse material quebrado era enterrado em grandes buracos.\n\nNessa época, os terrenos dos operários na Grande São Paulo tinham área para jardim e quintal, que eram revestidos com cimentado porque os operários não tinham dinheiro para comprar lajotas cerâmicas. Mas um dia, um dos empregados de uma das cerâmicas lembrou-se do refugo da fábrica e pediu parte do material para usar em sua nova casa. A moda de pavimentar os quintais com caquinhos, como em mosaicos, “pegou” em toda a região metropolitana de São Paulo, inclusive nas casas de classe média.\n\nA história termina nos anos 1960 com o surgimento dos prédios em condomínio.\n\nA classe média que usava esse caquinho foi para os prédios e a classe operária passou a ter terrenos menores ou foi morar em favelas.\n\n<https://tinyurl.com/4vpb6c2z> Acesso em: 17.03.2023. Adaptado.\n\n<https://tinyurl.com/2p85yzyn> Acesso em: 29.04.2023. O texto faz referência ao período histórico em que a cidade de São Paulo",
+   "alternativas": {
+    "A": "permaneceu como capital do Brasil e uma das cidades mais importantes do mundo, sendo o principal centro de missionação católica e destacando-se por sua arquitetura arrojada.",
+    "B": "foi visitada por Mem de Sá, governador- -geral do Brasil, que ordenou a transferência da população da vila de Santo André da Borda do Campo para os arredores do colégio, denominado “Colégio de São Paulo de Piratininga”.",
+    "C": "consolidou-se como metrópole industrial, concentrando o parque industrial brasileiro na capital e em sua região metropolitana, principalmente a partir da década de 1950, com a chegada das indústrias automobilísticas.",
+    "D": "permaneceu como uma vila pobre e isolada do litoral, sendo a única vila no interior do Brasil, mantendo-se por meio de lavouras de subsistência cultivadas por mulheres e crianças.",
+    "E": "vivenciou a expansão da produção do café, inicialmente na região da Avenida Paulista e depois nas regiões de Cidade Ademar, Santo Amaro, Butantã, Morumbi e Casa Verde."
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-2-q16-07-0072.png",
+     "largura": 252,
+     "altura": 205
+    }
+   ],
+   "paginas": [
+    7
+   ],
+   "resposta": "C",
+   "competencia": "C2"
+  },
+  {
+   "numero": 17,
+   "apoio": null,
+   "enunciado": "O litoral de São Paulo possui cerca de 880 km de extensão de linha de costa e abrange 16 municípios. Ele é banhado pelo Oceano Atlântico, cuja água apresenta densidade média de 1,03 g/cm3.\n\n<https://tinyurl.com/bdhu88jp> Acesso em: 28.02.23. Adaptado. Considere que densidade (d) é a razão entre a massa ( m ) e o volume (V) de uma amostra: m .\n\nd V Quando coletarmos 1 kg de água do Oceano Atlântico, necessitaremos de um recipiente cujo volume mínimo, em cm3, deverá ser aproximadamente de",
+   "alternativas": {
+    "A": "1 030,0.",
+    "B": "103,0.",
+    "C": "350,0.",
+    "D": "970,9.",
+    "E": "97,0."
+   },
+   "figuras": [],
+   "paginas": [
+    8
+   ],
+   "resposta": "D",
+   "competencia": "C3"
+  },
+  {
+   "numero": 18,
+   "apoio": null,
+   "enunciado": "O cloreto de sódio é o sal mais abundante nas águas do Oceano Atlântico, que também contém cloreto de potássio e cloreto de magnésio. <https://tinyurl.com/udtxz52v> Acesso em: 28.02.23. Adaptado. Os sais são formados por cátions (íons positivos) e ânions (íons negativos).\n\nSaiba que as representações dos íons presentes nos sais citados no texto são:\n\nCátions: Na+, K+ e Mg2+ Ânion: C l – Assinale a alternativa que apresenta a fórmula correta para os sais presentes no texto.",
+   "alternativas": {
+    "A": "NaC l , KC l , MgC l l l l",
+    "B": "NaC , KC , MgC 2",
+    "C": "NaC l , KC l , Mg2C l",
+    "D": "C l Na, C l K, C l 2Mg",
+    "E": "C l Na, C l K, C l Mg **Leia os textos para responder às questões 19 e 20.** **Lenda do Peixe Tapa** Andava São Pedro passeando pelas praias de Ilhabela, em São Paulo, quando, preocupado com a maré, perguntou ao linguado: “a maré enche ou vaza?”. O linguado, em vez de responder direito, imitou São Pedro com voz fanhosa e boca torta. Então, São Pedro deu-lhe um tapa e lhe falou: “com os olhos para trás hás de ficar”. É por isso que o linguado é chamado de peixe tapa, é chato, tem boca torta e os olhos “por cima” das costas em um lado só. <https://tinyurl.com/4kawxktv> Acesso em:15.04.2023. Adaptado."
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-2-q18-08-0343.png",
+     "largura": 228,
+     "altura": 128
+    }
+   ],
+   "paginas": [
+    8
+   ],
+   "resposta": "B",
+   "competencia": "C4"
+  },
+  {
+   "numero": 19,
+   "apoio": null,
+   "enunciado": "O linguado é um animal bentônico, que vive sob areia e cascalho no fundo do mar, ficando apenas com os olhos para fora. Por isso, ele consegue visualizar o chão ao seu redor e imitar os locais onde vive, mudando sua própria cor.\n\nEssa importante adaptação do linguado, que lhe permite tornar-se praticamente invisível, recebe o nome de",
+   "alternativas": {
+    "A": "protocooperação.",
+    "B": "comensalismo.",
+    "C": "camuflagem.",
+    "D": "inquilinismo.",
+    "E": "predatismo."
+   },
+   "figuras": [],
+   "paginas": [
+    8
+   ],
+   "resposta": "C",
+   "competencia": "C2"
+  },
+  {
+   "numero": 20,
+   "apoio": null,
+   "enunciado": "",
+   "alternativas": {
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": "",
+    "E": ""
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-2-q20-inteira-09l.png",
+     "largura": 283,
+     "altura": 691
+    },
+    {
+     "arquivo": "etec-2023-2-q20-inteira-09r.png",
+     "largura": 280,
+     "altura": 418
+    }
+   ],
+   "paginas": [
+    9
+   ],
+   "resposta": "E",
+   "modo": "imagem",
+   "competencia": "C4"
+  },
+  {
+   "numero": 21,
+   "apoio": null,
+   "enunciado": "De acordo com os textos, é correto afirmar que",
+   "alternativas": {
+    "A": "a Sabesp é produto da união entre empresas públicas e privadas que atuavam na coleta de esgotos.",
+    "B": "a Sabesp obteve a adesão de outros estados, conseguindo expandir o tratamento de água para regiões próximas a São Paulo.",
+    "C": "a Sabesp contribuiu na prevenção da mortalidade infantil por meio não só da produção e da distribuição de água potável, mas também da coleta de esgoto.",
+    "D": "o Sistema Cantareira é responsável pela distribuição de água potável em todo o estado de São Paulo.",
+    "E": "as ETAs são fábricas produtoras de água destilada que, posteriormente, é tratada para ser, então, distribuída."
+   },
+   "figuras": [],
+   "paginas": [
+    9
+   ],
+   "resposta": "C",
+   "competencia": "C1"
+  },
+  {
+   "numero": 22,
+   "apoio": null,
+   "enunciado": "Suponha que a média de adesão relatada no texto seja mantida e que a Sabesp hoje atenda 375 municípios. Entre as alternativas dadas, assinale a que apresenta o menor número inteiro que corresponde ao tempo necessário, em anos, para a empresa conseguir ultrapassar a adesão de mais da metade desses municípios.",
+   "alternativas": {
+    "A": "1,00",
+    "B": "1,25",
+    "C": "1,50",
+    "D": "1,75",
+    "E": "2,00"
+   },
+   "figuras": [],
+   "paginas": [
+    10
+   ],
+   "resposta": "E",
+   "competencia": "C1"
+  },
+  {
+   "numero": 23,
+   "apoio": null,
+   "enunciado": "A vazão (z) é a rapidez com que o volume (v) de um determinado fluido escoa ao longo do tempo (t), v ou seja, z .\n\nt De acordo com o texto, podemos considerar que a vazão de água potável da Sabesp é de aproximadamente 1,2 105 L/s.\n\n× Para determinar o volume tratado em 1 minuto, temos que:\n\nv v 105 105 106 z → 1,2 105 → v = (1,2 × L/s) × 60 s → v = 72 × L = 7,2 × L.\n\n× L/s t 60s Dessa forma, ao fim de um dia, a Sabesp terá tratado um volume, em litros, de aproximadamente",
+   "alternativas": {
+    "A": "1,0 107. ×",
+    "B": "1,0 108. ×",
+    "C": "1,0 109. ×",
+    "D": "1,0 1010. ×",
+    "E": "1,0 1011. ×"
+   },
+   "figuras": [],
+   "paginas": [
+    10
+   ],
+   "resposta": "D",
+   "competencia": "C3"
+  },
+  {
+   "numero": 24,
+   "apoio": null,
+   "enunciado": "O processo convencional de tratamento de água é dividido em fases que contam com um rígido controle de dosagem de produtos químicos e com o acompanhamento dos padrões de qualidade.\n\nUma dessas fases é a **Floculação** , que serve para provocar a formação de flocos aglutinando as partículas de sujeira. Essa fase é seguida pela **Decantação** , em que a água passa por grandes tanques para separar os flocos de sujeira formados na etapa anterior.\n\n<https://tinyurl.com/ycfrmbt5> Acesso em: 28.02.23. Adaptado. Nessa última etapa, os flocos de sujeira são separados usando uma propriedade específica da matéria denominada",
+   "alternativas": {
+    "A": "ponto de fusão, pois os flocos são fundidos e retirados quando se depositam no fundo dos tanques.",
+    "B": "ponto de fusão, pois os flocos formam vapores que serão eliminados no ar.",
+    "C": "solubilidade, pois os flocos são dissolvidos e separados na filtração.",
+    "D": "solubilidade, pois os flocos formados irão para a superfície dos tanques e serão retirados com peneiras.",
+    "E": "densidade, pois os flocos formados irão para o fundo dos tanques e serão aspirados lentamente."
+   },
+   "figuras": [],
+   "paginas": [
+    10
+   ],
+   "resposta": "E",
+   "competencia": "C2"
+  },
+  {
+   "numero": 25,
+   "apoio": null,
+   "enunciado": "Toda vez que nos alimentamos, resíduos ficam depositados em nossos dentes e, se a higienização não for realizada corretamente, o ambiente bucal fica propício à proliferação de bactérias e à formação de placas bacterianas. As bactérias degradam os carboidratos dos alimentos, elas produzem ácidos que desmineralizam o esmalte dos dentes, dando origem as cáries.\n\nPara prevenir as cáries, adiciona-se o flúor à água potável distribuída à população, essa prática é chamada de fluoretação e é uma importante medida de saúde pública.\n\nIsso ocorre, pois o flúor se une ao cálcio e ao fosfato, naturalmente presentes no esmalte dos dentes, criando um material resistente que ajuda a prevenir as cáries.\n\nA partir da leitura do texto, podemos concluir corretamente que",
+   "alternativas": {
+    "A": "a higiene bucal, quando realizada com eficiência diariamente, ocasiona um elevado índice de proliferação de bactérias e de formação de placas bacterianas.",
+    "B": "a ação de bactérias na degradação dos carboidratos aumenta a acidez bucal, que é fundamental para o processo de proteção e de mineralização dos dentes.",
+    "C": "o flúor, adicionado à água potável, atua na digestão dos resíduos alimentares que ficam na cavidade bucal quando a higienização não é realizada corretamente.",
+    "D": "a fluoretação da água aumenta a desmineralização do esmalte dos dentes, reduzindo o aparecimento de cáries, por isso é um processo importante na saúde bucal.",
+    "E": "o flúor é usado na prevenção de cáries, pois fortalece o esmalte dos dentes, formando um material resistente à acidez decorrente da ação de bactérias."
+   },
+   "figuras": [],
+   "paginas": [
+    11
+   ],
+   "resposta": "E",
+   "competencia": "C1"
+  },
+  {
+   "numero": 26,
+   "apoio": null,
+   "enunciado": "Promessa vem, promessa vai. Já são muitos anos de juras e sonhos de despoluição do Tietê, o maior rio do estado de São Paulo.\n\nA degradação dessa veia aquática começou ainda na década de 1940, e, hoje, quem passa pelas suas margens tem que tapar as narinas. Estudo recém-divulgado pela Fundação SOS Mata Atlântica traz o retrato da degradação: o trecho morto do rio Tietê chegou a 163 km em 2019, aumento de 33,6% em relação aos 122 km do ano anterior e está muito maior que a poluição registrada na série histórica (71 km em 2014).\n\n<https://tinyurl.com/4kcsn444> Acesso em: 13.03.2023. Adaptado. De acordo com o texto, é correto afirmar que",
+   "alternativas": {
+    "A": "as promessas de limpeza do rio Tietê ocorrem desde o século XIX .",
+    "B": "faz menos de vinte anos que o rio Tietê começou a ser poluído.",
+    "C": "o rio Tietê possui 122 quilômetros, sendo que, destes, 71 estão poluídos.",
+    "D": "o trecho morto do rio Tietê aumentou 41 quilômetros entre os anos de 2018 e 2019.",
+    "E": "as promessas de limpeza do rio Tietê já ocorriam em 1940 devido a pressões populares."
+   },
+   "figuras": [],
+   "paginas": [
+    11
+   ],
+   "resposta": "D",
+   "competencia": "C3"
+  },
+  {
+   "numero": 27,
+   "apoio": null,
+   "enunciado": "O Museu Paulista da Universidade de São Paulo, também conhecido como Museu do Ipiranga, é o museu público mais antigo da nossa capital, e sua sede é um monumento-edifício. É o mais importante museu da Universidade de São Paulo (USP) e um dos mais visitados da cidade. O museu foi inaugurado oficialmente em 7 de setembro de 1895 com o nome Museu de História Natural. Atualmente caracteriza-se como uma instituição científica, cultural e educacional que exerce pesquisa, ensino e extensão com atuação no campo da História.\n\n<https://tinyurl.com/2ehjfu5f> Acesso em: 17.03.2023. Adaptado. O museu apresentado no texto foi fundado para celebrar",
+   "alternativas": {
+    "A": "a anexação do território do Acre.",
+    "B": "a vitória do Império do Brasil na Guerra do Paraguai.",
+    "C": "a chegada da Família Real Portuguesa ao Rio de Janeiro.",
+    "D": "o extermínio dos povos indígenas do Planalto Paulista.",
+    "E": "a Proclamação da Independência do Brasil."
+   },
+   "figuras": [],
+   "paginas": [
+    11
+   ],
+   "resposta": "E",
+   "competencia": "C2"
+  },
+  {
+   "numero": 28,
+   "apoio": null,
+   "enunciado": "No site Inova Educação, do estado de São Paulo, encontramos este infográfico.\n\n<https://tinyurl.com/y2zk2fsr> Acesso em: 26.02.23. Original colorido. Adaptado. De acordo com o infográfico, assinale a alternativa que apresenta, corretamente, uma atividade relacionada à pergunta “Como ser um cidadão mais participativo?”.",
+   "alternativas": {
+    "A": "Trabalhar com carteira assinada como atendente em uma pizzaria.",
+    "B": "Produzir lanches saudáveis para vender na escola.",
+    "C": "Ser estagiário remunerado em uma empresa de distribuição de alimentos.",
+    "D": "Visitar e conversar com pacientes internados em hospitais.",
+    "E": "Atuar profissionalmente na elaboração de jogos on-line."
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-2-q28-12-0086.png",
+     "largura": 595,
+     "altura": 503
+    }
+   ],
+   "paginas": [
+    12
+   ],
+   "resposta": "D",
+   "competencia": "C5"
+  },
+  {
+   "numero": 29,
+   "apoio": "texto-29",
+   "enunciado": "Tendo como base a linguagem verbal e não verbal, é correto afirmar que",
+   "alternativas": {
+    "A": "a charge aborda a oposição entre mobilidade e imobilidade, sendo esta representada pela imagem de uma expressão figurada.",
+    "B": "a tirinha ironiza o trânsito nos centros urbanos, insinuando que apenas uma intervenção divina é capaz de solucionar o problema.",
+    "C": "o cartum demonstra, por meio da linguagem não verbal, que as bicicletas não são veículos viáveis para a mobilidade urbana.",
+    "D": "a charge tematiza a impossibilidade de solucionar a falta de mobilidade nos grandes centros urbanos.",
+    "E": "o cartum representa a dificuldade de vivenciar plenamente a cidade devido à falta de automóveis."
+   },
+   "figuras": [],
+   "paginas": [
+    13
+   ],
+   "resposta": "A",
+   "competencia": "C4"
+  },
+  {
+   "numero": 30,
+   "apoio": "texto-29",
+   "enunciado": "Sobre a linguagem verbal utilizada no texto, é correto concluir que",
+   "alternativas": {
+    "A": "“enquanto” é um conectivo de alternância e pode ser substituído por “ou”.",
+    "B": "“isso” é um pronome indefinido e aponta para o passado do leitor.",
+    "C": "as reticências utilizadas expressam a continuidade de uma enumeração não concluída.",
+    "D": "“que” é um conectivo de comparação e está subordinado ao termo “melhor”.",
+    "E": "“para” é uma preposição final utilizada, no texto, para indicar o destino da personagem."
+   },
+   "figuras": [],
+   "paginas": [
+    13
+   ],
+   "resposta": "D",
+   "competencia": "C2"
+  },
+  {
+   "numero": 31,
+   "apoio": "texto-31",
+   "enunciado": "O texto menciona a necessidade de uma obra de infraestrutura para atender à demanda da produção de café, que",
+   "alternativas": {
+    "A": "perdia espaço para o tabaco como principal produto de exportação do Brasil no período mencionado.",
+    "B": "era voltado para o mercado interno, consumido principalmente nos estados da região Centro-Oeste.",
+    "C": "entrava no país pelo porto de Santos, vindo da Etiópia, e era distribuído nos entrepostos e armazéns do interior de São Paulo.",
+    "D": "ocupava posição irrelevante na pauta de exportações brasileiras, sendo consumido em países pequenos, como Guiana Francesa e Suriname.",
+    "E": "era enviado principalmente para os Estados Unidos e para diferentes países da Europa, sendo o principal produto de exportação do Brasil."
+   },
+   "figuras": [],
+   "paginas": [
+    14
+   ],
+   "resposta": "E",
+   "competencia": "C3"
+  },
+  {
+   "numero": 32,
+   "apoio": "texto-31",
+   "enunciado": "No início da década de 1970, eram necessárias aproximadamente 2 horas para realizar o trajeto entre a estação Valongo e a estação da Luz.\n\nNesse percurso, o trem se locomovia com uma velocidade escalar média, aproximadamente, de",
+   "alternativas": {
+    "A": "69,5 km/h",
+    "B": "54,5 km/h",
+    "C": "39,5 km/h",
+    "D": "34,5 km/h",
+    "E": "24,5 km/h"
+   },
+   "figuras": [],
+   "paginas": [
+    14
+   ],
+   "resposta": "C",
+   "competencia": "C2"
+  },
+  {
+   "numero": 33,
+   "apoio": null,
+   "enunciado": "No estado de São Paulo, durante a segunda metade do século XIX , grandes ferrovias foram construídas. O principal motivo desse empreendimento foi o escoamento da produção do café até às proximidades do porto de Santos.\n\nAtualmente, um dos principais produtos exportados pelo porto de Santos é",
+   "alternativas": {
+    "A": "semicondutor.",
+    "B": "óleo de palma.",
+    "C": "fertilizante.",
+    "D": "trigo.",
+    "E": "soja."
+   },
+   "figuras": [],
+   "paginas": [
+    14
+   ],
+   "resposta": "E",
+   "competencia": "C2"
+  },
+  {
+   "numero": 34,
+   "apoio": null,
+   "enunciado": "Em 1904, a Companhia Paulista de Estradas de Ferro demonstrou interesse em continuar com seus trilhos pela zona da futura Alta Paulista. Adolpho Pinto, engenheiro da Companhia, determinou o nome das futuras estações ao longo da linha. Por se tratar de uma linha nova, o engenheiro pode dar uma nomenclatura especial para as futuras estações, com as iniciais dos nomes formando um abecedário. Cada um dos nomes recordaria vários acontecimentos históricos que marcaram o estado de São Paulo. Seguindo essa lógica, os nomes escolhidos por Adolpho Pinto para o Abecedário da Paulista foram: América, Brasília, Cabrália, Duartina, Esmeraldas, Fernandina, Gália, Hespéria, Italina, Jafa, Kobe, Lácio, Marília, Nipônica, Ormuz, Pompeia, Tupã e Universo. Referências históricas presentes nos nomes fazem menção à localização geográfica do país (América Latina) e às correntes imigratórias vindas de países como Itália e Japão. Muitos desses nomes foram posteriormente mudados, mas a companhia empenhou-se em manter a ideia do abecedário. CAMPOS, C.; INOUE, L. M. “A Ferrovia e a Ocupação do Sertão Paulista: A companhia Paulista e sua Linha Tronco Oeste”. Projeto História: Revista do Programa de Estudos Pós-Graduados de História, [S. l.], v. 69, 2020. DOI: 10.23925/2176-2767.2020v69p172-203. <https://tinyurl.com/mry5hu2t> Acesso em: 16.03.2023. Adaptado. Com base no texto, é correto afirmar que",
+   "alternativas": {
+    "A": "as outras ferrovias paulistas nomeavam suas estações seguindo um padrão estabelecido pelo governo federal desde 1808.",
+    "B": "as outras ferrovias paulistas copiaram o modelo abecedário da Companhia Paulista de Estradas de Ferro, utilizado por esta desde o século XVII .",
+    "C": "a estação Nipônica foi assim nomeada como uma homenagem aos imigrantes japoneses que vieram ao Brasil no século XIX para participar da construção de ferrovias.",
+    "D": "o nome de cada estação da linha citada estava ligado tanto a eventos históricos vinculados ao estado de São Paulo quanto a correntes imigratórias e à localização geográfica.",
+    "E": "o nome das estações coincide com o nome das cidades que se formaram ao seu redor, pois elas mantiveram suas denominações e, portanto, não houve trocas de nomes até os dias de hoje."
+   },
+   "figuras": [],
+   "paginas": [
+    14,
+    15
+   ],
+   "resposta": "D",
+   "competencia": "C3"
+  },
+  {
+   "numero": 35,
+   "apoio": null,
+   "enunciado": "Leia os textos A única revolução possível é a que se faz dentro de nós. Não é possível libertar um povo sem, antes, livrar-se da escravidão de si mesmo. Sem esta [revolução interna], qualquer outra será insignificante, efêmera e ilusória, quando não um retrocesso. Cada pessoa tem sua caminhada própria. Faça o melhor que puder. Seja o melhor que puder. O resultado virá na mesma proporção de seu esforço. Compreenda que, se não veio, cumpre a você (a mim e a todos) modificar suas (nossas) técnicas, visões, verdades etc. Nossa caminhada somente termina no túmulo. Ou até mesmo além… Segue a essência de quem teve sucesso em vencer um império… GANDHI, Mahatma. A única revolução possível é dentro de nós . […] O sentido da vida é tudo aquilo que nos encaminha na direção da realização do nosso projeto. Cada vez que você dá um passo […] na direção da consecução do seu projeto, você se realiza como pessoa. […] Uma vida sem rumo deve ser como um barco sem bússola, um filme sem roteiro. COSTA, Antônio Carlos Gomes da. Educação e vida . Belo Horizonte: Modus Faciendi, 2001. p. 34-35. Com base nos textos, é correto afirmar que <https://tinyurl.com/2tk27pm2> Acesso em: 13.03.2023. Adaptado.",
+   "alternativas": {
+    "A": "a realização do nosso projeto de vida passa pelas revoluções industriais, que ajudaremos a construir, para que nossa caminhada tenha sentido.",
+    "B": "o estabelecimento dos próprios caminhos e o esforço para fazer o nosso melhor são ações fundamentais para empreender qualquer projeto de vida.",
+    "C": "um projeto de vida bem estruturado é como um barco sem instrumentos de navegação e sem cinemas que nos permitam assistir a filmes sem roteiros previamente traçados.",
+    "D": "toda revolução é um retrocesso e a única possível é aquela que faz nossa caminhada seguir além do túmulo, ou seja, quando transformamos o regime social de nosso país em um império.",
+    "E": "nossa realização como pessoa necessita de retrocessos para que possamos nos desvencilhar de qualquer caminho pré-estabelecido e, assim, construirmos nossos sonhos sem as amarras da sociedade."
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-2-q35-15-0717.png",
+     "largura": 75,
+     "altura": 38
+    }
+   ],
+   "paginas": [
+    15
+   ],
+   "resposta": "B",
+   "competencia": "C5"
+  },
+  {
+   "numero": 36,
+   "apoio": null,
+   "enunciado": "Em 1968, o Prof. Dr. Euryclides de Jesus Zerbini, cirurgião cardiologista, realizou no Hospital das Clínicas de São Paulo, com sucesso, o primeiro transplante cardíaco em humano no Brasil.\n\nNo caso de cardiopatias de alta complexidade, o transplante de coração surge como a forma mais indicada para que o paciente volte a ter uma vida com qualidade.\n\nNo entanto, apesar de as cardiopatias estarem associadas a alguns fatores que não podem ser modificados, como a hereditariedade, o sexo e a idade, outros fatores podem e devem ser modificados pelas mudanças no estilo de vida e pelo uso de medicamentos.\n\nAssim, para o paciente que já tem predisposição ou que tem esse tipo de problema, é importante",
+   "alternativas": {
+    "A": "manter o nível elevado de pressão arterial e deixar de realizar exames preventivos periodicamente.",
+    "B": "não só evitar as atividades físicas, como também reduzir o consumo de água ao longo do dia.",
+    "C": "manter o consumo elevado de sal, e aumentar o consumo de bebida alcoólica.",
+    "D": "controlar o excesso de peso, e tomar as medicações quando indicadas.",
+    "E": "comer alimentos ricos em carboidratos, óleos e gorduras; e excluir legumes, verduras e cereais."
+   },
+   "figuras": [],
+   "paginas": [
+    16
+   ],
+   "resposta": "D",
+   "competencia": "C5"
+  },
+  {
+   "numero": 37,
+   "apoio": "texto-37",
+   "enunciado": "Segundo o texto,",
+   "alternativas": {
+    "A": "o chamado triângulo, formado pelas ruas São Bento, Direita e Quinze de Novembro, foi excluído dos planos de reforma do centro, uma vez que ali se localizava a Igreja de Nossa Senhora do Rosário dos Homens Pretos, considerada um símbolo de atraso.",
+    "B": "a reforma do centro da cidade tinha o objetivo de preservar os elementos mais significativos do passado colonial, exaltando a presença negra em São Paulo e sua contribuição para o desenvolvimento cultural da cidade.",
+    "C": "a demolição da Igreja de Nossa Senhora do Rosário dos Homens Pretos era parte do objetivo de eliminar do centro da cidade qualquer elemento considerado atrasado, que lembrasse o passado colonial.",
+    "D": "embora São Paulo possuísse símbolos modernos, ela só passou a ser considerada moderna, como as cidades dos países civilizados, quando Antônio da Silva Prado criou o cargo de prefeito em 1911.",
+    "E": "a criação do cargo de prefeito interrompeu os esforços de modernização da capital, a remodelação dos espaços e do aparelhamento urbano, especialmente no centro da cidade."
+   },
+   "figuras": [],
+   "paginas": [
+    16
+   ],
+   "resposta": "C",
+   "competencia": "C1"
+  },
+  {
+   "numero": 38,
+   "apoio": "texto-37",
+   "enunciado": "A região triangular, mencionada no texto, expandiu-se ao longo do tempo. Entretanto ela permanece sendo conhecida como Triângulo Histórico de São Paulo e sua configuração atual é mostrada no mapa. Ao considerar o polígono demarcado pelas linhas pretas no mapa, matematicamente, ele seria descrito como um",
+   "alternativas": {
+    "A": "triângulo.",
+    "B": "quadrilátero.",
+    "C": "heptágono.",
+    "D": "undecágono.",
+    "E": "dodecágono."
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-2-q38-17-0143.png",
+     "largura": 340,
+     "altura": 311
+    }
+   ],
+   "paginas": [
+    17
+   ],
+   "resposta": "D",
+   "competencia": "C2"
+  },
+  {
+   "numero": 39,
+   "apoio": "texto-37",
+   "enunciado": "No mapa da questão anterior, é possível traçar um triângulo ao utilizar como vértices o Pateo do Collegio, o Largo São Bento e o Largo São Francisco. Sobre esse polígono, considere que a distância, em linha reta, entre • o Pateo do Collegio e o Largo São Francisco é de 500 m; • o Pateo do Collegio e o Largo São Bento é de 500 m; e • o Largo São Francisco e o Largo São Bento é de 800 m.\n\nLogo, sobre o triângulo traçado, é possível concluir que ele é",
+   "alternativas": {
+    "A": "isósceles e acutângulo.",
+    "B": "escaleno e acutângulo.",
+    "C": "isósceles e obtusângulo.",
+    "D": "escaleno e obtusângulo.",
+    "E": "isósceles e retângulo."
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-2-q39-17-0717.png",
+     "largura": 75,
+     "altura": 38
+    }
+   ],
+   "paginas": [
+    17
+   ],
+   "resposta": "C",
+   "competencia": "C1"
+  },
+  {
+   "numero": 40,
+   "apoio": null,
+   "enunciado": "O Jardim Botânico de São Paulo é uma importante área de conservação ambiental e de pesquisa científica. Ele possui atrações como o museu botânico, as estufas de plantas, o orquidário e outros espaços de visitação. Nestes espaços, há não só diferentes tipos de palmeiras, ciprestes, pinheiros, árvores de madeiras nobres, plantas ameaçadas de extinção e árvores frutíferas, mas também várias espécies de animais, como os bichos-preguiça e os bugios.\n\nEntre os espaços de visitação, destacam-se:\n\n• Lago das Ninfeias — onde há não apenas ninfeias, plantas aquáticas que apresentam flores de várias cores, mas também borboletas, libélulas, peixes, aves e tartarugas; • Bosque das Imbuias — lugar dedicado às imbuias, que, atualmente, estão em perigo de extinção devido à exploração de sua madeira para fabricação de móveis; e • Bosque do Pau-Brasil — em que se pode ver essa espécie típica da Mata Atlântica, o pau-brasil, que pode alcançar até 30 metros de altura e que também está ameaçado de extinção.\n\nConsiderando os seres vivos citados no texto , podemos afirmar que",
+   "alternativas": {
+    "A": "as borboletas e as libélulas liberam pela respiração o gás oxigênio, o qual é fundamental para a sobrevivência das ninfeias.",
+    "B": "os ciprestes e os pinheiros são plantas conhecidas como gimnospermas, pois formam sementes não envolvidas por frutos.",
+    "C": "todos os vegetais descritos nos espaços de visitação são aclorofilados, portanto incapazes de realizar fotossíntese e de produzir seu próprio alimento.",
+    "D": "as espécies pau-brasil e imbuia são plantas arbustivas, de dois a seis metros de altura, que estão ameaçadas de extinção, pois não possuem vasos condutores de seiva.",
+    "E": "a presença de bichos-preguiça e bugios no Jardim Botânico é prejudicial ao equilíbrio do ecossistema, pois são carnívoros e competem entre si pelo alimento escasso."
+   },
+   "figuras": [],
+   "paginas": [
+    18
+   ],
+   "resposta": "B",
+   "competencia": "C2"
+  },
+  {
+   "numero": 41,
+   "apoio": null,
+   "enunciado": "A Figueira das Lágrimas é a árvore mais antiga do município de São Paulo e já foi passagem de mercadores, soldados, viajantes e até do Imperador D. Pedro I .\n\nMães chorosas, pais apreensivos e esposas angustiadas encostavam no tronco dessa figueira para ver seus filhos e maridos viajarem rumo à Guerra do Paraguai (1865-1870).\n\nA árvore, cuja idade é mais antiga que a própria história da Independência do Brasil, está em uma área de 100 m² na Praça Figueira das Lágrimas. Em 2019, suas raízes foram objeto de análise pelo Instituto de Pesquisas Tecnológicas. A árvore pode ter entre 360 e 400 anos.\n\nA figueira chegou a correr riscos, como quando o dono do terreno quis derrubá-la, em 1909; a mobilização da imprensa conseguiu impedir essa tragédia. Em 1920, o então prefeito Firmiano Pinto mandou construir uma mureta com grades ao redor da figueira para protegê-la. No dia da Árvore de 1952, a Sociedade Geográfica Brasileira produziu uma placa de bronze; nos anos 1980, ela foi considerada patrimônio ambiental e declarada imune de corte por iniciativa da Secretaria de Estado do Meio Ambiente.\n\nNas proximidades dessa figueira, está a Estrada das Lágrimas, assim batizada em homenagem à árvore. <https://tinyurl.com/3p7zchde> Acesso em: 14.03.2023. Adaptado. De acordo com o texto, é correto afirmar que",
+   "alternativas": {
+    "A": "essa árvore nasceu no século XX , de acordo com o Instituto de Pesquisas Tecnológicas.",
+    "B": "o prefeito Firmiano Pinto resolveu cortar essa árvore em 1909, mas foi impedido pela imprensa paulista.",
+    "C": "Dom Pedro I se dirigia a essa árvore para chorar e lamentar a ida de milhares de paulistas para lutarem na Guerra do Paraguai.",
+    "D": "essa árvore foi trazida do Paraguai durante a Guerra para servir de apoio psicológico para as mães que tinham perdido seus filhos no conflito.",
+    "E": "a árvore, que dá nome a uma estrada localizada no município de São Paulo, está protegida, hoje em dia, pelo poder público, que proíbe seu corte."
+   },
+   "figuras": [],
+   "paginas": [
+    18,
+    19
+   ],
+   "resposta": "E",
+   "competencia": "C1"
+  },
+  {
+   "numero": 42,
+   "apoio": null,
+   "enunciado": "Em 2022, alguns fósseis de dinossauro foram encontrados por acaso durante as obras de duplicação da rodovia BR-153, em Mirassol, no interior de São Paulo.\n\nOs paleontólogos identificaram esses fósseis como sendo um fragmento de fêmur, um úmero, uma vértebra caudal e um dente, provavelmente partes pertencentes ao grupo de Titanossauros Saurópodes. Esses animais eram quadrúpedes, de pescoço longo e herbívoros. Eles viveram no período Cretáceo, o período final da “Era dos dinossauros”, há 80 milhões de anos, teriam aproximadamente de 12 a 15 metros de comprimento, e massa entre 10 e 15 toneladas.\n\nA descoberta descrita no texto evidencia corretamente que <https://tinyurl.com/5bsxkp3x> Acesso em: 04.03.2023. Adaptado.",
+   "alternativas": {
+    "A": "as espécies existentes há milhões de anos eram iguais às atuais.",
+    "B": "os seres vivos se transformam em fósseis quando são totalmente decompostos após sua morte.",
+    "C": "as partes duras dos animais, como dentes, ossos, vértebras e carapaças, não são passíveis de fossilização.",
+    "D": "os registros paleontológicos revelam informações as quais permitem os estudos sobre seres vivos de determinadas épocas.",
+    "E": "as partes moles dos animais e dos vegetais são rapidamente fossilizadas devido à presença de bactérias e fungos decompositores."
+   },
+   "figuras": [],
+   "paginas": [
+    19
+   ],
+   "resposta": "D",
+   "competencia": "C2"
+  },
+  {
+   "numero": 43,
+   "apoio": null,
+   "enunciado": "O estado de São Paulo possui diversos pontos turísticos, sendo alguns exemplos de possíveis destinos:\n\n• a Igreja Matriz de Santa Ana, em Santana do Parnaíba; • a Capela das Mercês, em São Luiz do Paraitinga; • a Estação Ferroviária, em Paranapiacaba; • o Museu Frei Galvão, em Guaratinguetá; • a Cachoeira Salto Botelho, em Lucélia; • a Fazenda Vila Rica, em Itatiba; e • o Museu do Café, em Santos.\n\nUm turista pretende visitar três dos destinos listados, sendo que sua primeira parada será o Museu do Café, e os outros dois destinos serão escolhidos de forma aleatória. O número máximo de roteiros diferentes, levando em conta a ordem de visitação aos pontos turísticos, corresponde a",
+   "alternativas": {
+    "A": "15.",
+    "B": "30.",
+    "C": "36.",
+    "D": "42.",
+    "E": "210."
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-2-q43-19-0717.png",
+     "largura": 75,
+     "altura": 38
+    }
+   ],
+   "paginas": [
+    19
+   ],
+   "resposta": "B",
+   "competencia": "C2"
+  },
+  {
+   "numero": 44,
+   "apoio": null,
+   "enunciado": "Considere o mapa.\n\nVamos supor que a equipe de futebol da Ferroviária de Araraquara irá disputar uma partida de futebol amistosa contra a equipe do Paulista de Jundiaí no estádio deste.\n\nO avião que transportará a equipe de Araraquara voará deste município, em linha reta, em direção ao município de Jundiaí no sentido",
+   "alternativas": {
+    "A": "Noroeste.",
+    "B": "Nordeste.",
+    "C": "Sudoeste.",
+    "D": "Sudeste.",
+    "E": "Norte."
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-2-q44-20-0104.png",
+     "largura": 428,
+     "altura": 304
+    }
+   ],
+   "paginas": [
+    20
+   ],
+   "resposta": "D",
+   "competencia": "C4"
+  },
+  {
+   "numero": 45,
+   "apoio": null,
+   "enunciado": "Dados do relatório de inteligência turística do estado de São Paulo, de novembro de 2022, resumem a avaliação dos turistas que visitaram alguns de seus municípios. No quadro, apresentam-se certos destinos e suas avaliações realizadas em dois sites. Nessa escala, 0 seria a pior avaliação e 5, a melhor.\n\nDe acordo com os dados apresentados, é correto afirmar que o destino turístico que possui a melhor avaliação média, considerando os dois sites, é",
+   "alternativas": {
+    "A": "Aparecida.",
+    "B": "Campos do Jordão.",
+    "C": "Eldorado.",
+    "D": "Ilhabela.",
+    "E": "Olímpia."
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-2-q45-20-0589.png",
+     "largura": 397,
+     "altura": 153
+    }
+   ],
+   "paginas": [
+    20,
+    21
+   ],
+   "resposta": "A",
+   "competencia": "C2"
+  },
+  {
+   "numero": 46,
+   "apoio": null,
+   "enunciado": "As estâncias hidrominerais possuem fontes de águas minerais, com cachoeiras e rios, sendo uma opção de passeio no estado de São Paulo.\n\nNa região centro-oeste do estado, fica Águas de Santa Bárbara e, perto de Minas Gerais, Águas da Prata. No Parque Estadual de Águas da Prata, a água é tida como a mais radioativa das Américas. Essa radiação, contudo, não faz mal, já que possui propriedades medicinais.\n\n<https://tinyurl.com/8pctdtht> Acesso em: 01.03.23. Adaptado. O produto dessas fontes, a água mineral, é um exemplo de",
+   "alternativas": {
+    "A": "substância composta.",
+    "B": "substância simples.",
+    "C": "substância pura.",
+    "D": "mistura destilada.",
+    "E": "mistura."
+   },
+   "figuras": [],
+   "paginas": [
+    21
+   ],
+   "resposta": "E",
+   "competencia": "C2"
+  },
+  {
+   "numero": 47,
+   "apoio": null,
+   "enunciado": "Ao subir ou descer uma serra, como quando se viaja entre Santos e Paranapiacaba (distrito de Santo André, no alto da Serra do Mar), é bastante comum sentir a orelha entupir ou escutar sons abafados. Esse fenômeno, chamado autofonia, decorre da mudança de altitude. Quando a pressão atmosférica muda, é necessário que a pressão da orelha média se iguale à do meio externo. Em situações em que ocorre mudança rápida de pressão, é necessário um tempo para que as pressões se igualem e, enquanto isso não ocorre, sentimos a orelha entupir.\n\nSabendo que a pressão atmosférica é inversamente proporcional à altitude, ao partir de Paranapiacaba em direção ao Porto de Santos, podemos sentir a orelha entupir porque a altitude ( I ) e, por isso, a pressão da orelha média irá ( II ) em relação ao seu valor no início da viagem.\n\nAssinale a alternativa que completa correta e respectivamente as lacunas do texto.",
+   "alternativas": {
+    "A": "__diminui aumentar__",
+    "B": "__diminui diminuir__",
+    "C": "__diminui se manter igual__",
+    "D": "__aumenta diminuir__",
+    "E": "__aumenta aumentar__"
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-2-q47-21-0579.png",
+     "largura": 238,
+     "altura": 140
+    },
+    {
+     "arquivo": "etec-2023-2-q47-21-0717.png",
+     "largura": 75,
+     "altura": 38
+    }
+   ],
+   "paginas": [
+    21
+   ],
+   "resposta": "A",
+   "competencia": "C1"
+  },
+  {
+   "numero": 48,
+   "apoio": null,
+   "enunciado": "Multicampeã pela Seleção Brasileira Feminina, duas vezes medalhista de prata nos jogos Olímpicos e com diversas taças importantes no currículo — como Libertadores e Copa do Brasil — Cristiane, nascida em 1985, no município de Osasco, região metropolitana de São Paulo, e atualmente jogadora do Santos, avalia a situação do futebol feminino no Brasil como “muito melhor” do que antigamente. “Comecei no futebol de rua, somente com meninos — não tinha menina — com muito preconceito. Não tinha oportunidades, porque minha família não tinha condições financeiras, meu pai era caminhoneiro, minha mãe empregada doméstica, nós morávamos no quintal da minha avó. Graças a um vizinho meu, que me apadrinhou na infância, eu tive a condição de ir para uma escolinha e comprar material. Eu olho tudo isso que foi construído para as meninas poderem aproveitar aquilo que a gente batalhou muito para ter. É um orgulho muito grande”.\n\n<https://tinyurl.com/4j66unk3> Acesso em: 01.03.2023. Adaptado. Segundo o texto,",
+   "alternativas": {
+    "A": "a presença de meninas nas partidas de futebol de sua infância foi o impulso necessário para o alto rendimento da atleta na vida adulta.",
+    "B": "o futebol feminino gozava de melhores condições no passado, pois as meninas eram aceitas nas partidas dos meninos.",
+    "C": "a atleta enfrentou dificuldades relacionadas às condições financeiras de sua família e ao fato de que, em sua infância, não havia muitas meninas com quem pudesse jogar.",
+    "D": "a atleta considera o futebol profissional um esporte democrático, pois, sem condições financeiras e sem ajuda, ela encontrou facilidade para praticá-lo.",
+    "E": "para ser bem sucedida no esporte que escolheu, bastou a atleta acreditar em seu potencial e se empenhar nos treinos."
+   },
+   "figuras": [],
+   "paginas": [
+    22
+   ],
+   "resposta": "C",
+   "competencia": "C1"
+  },
+  {
+   "numero": 49,
+   "apoio": null,
+   "enunciado": "Uma das principais atrações turísticas da cidade de Boituva, no estado de São Paulo, é o passeio de balão de ar quente. O princípio de funcionamento desses balões está relacionado ao aumento ou à diminuição da densidade média do balão resultantes do resfriamento ou do aquecimento do ar em seu interior, respectivamente.\n\nDessa forma, para iniciar um passeio, o balonista deve __(__ I __)__\n\no ar no interior do balão. Assim, o ar irá se ( II ) , ( III ) a densidade média do balão e, consequentemente, fazendo-o subir.\n\nAssinale a alternativa que completa correta e respectivamente as lacunas do texto.",
+   "alternativas": {
+    "A": "__aquecer expandir__",
+    "B": "__resfriar expandir__",
+    "C": "__aquecer expandir__",
+    "D": "__resfriar contrair__",
+    "E": "__aquecer contrair__"
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-2-q49-22-0575.png",
+     "largura": 350,
+     "altura": 140
+    },
+    {
+     "arquivo": "etec-2023-2-q49-23-0024.png",
+     "largura": 453,
+     "altura": 516
+    }
+   ],
+   "paginas": [
+    22,
+    23
+   ],
+   "resposta": "A",
+   "competencia": "C1"
+  },
+  {
+   "numero": 50,
+   "apoio": null,
+   "enunciado": "Nos quadrinhos dados, o humor é utilizado para criticar o uso constante de alguns recursos tecnológicos que podem levar à perda da autonomia.\n\nUma atitude possível para combater esse processo na sociedade atual é",
+   "alternativas": {
+    "A": "a utilização do celular como ferramenta de comunicação por todos, garantindo, assim, igualdade entre os indivíduos.",
+    "B": "a substituição do celular por computadores pessoais portáteis, já que oferecem mais recursos de verificação de informação.",
+    "C": "o ensino da resiliência nas escolas, pois o entendimento da realidade do próximo acarreta a necessidade de contatos interpessoais virtuais e físicos.",
+    "D": "o uso constante de linguagem informal e acessível, pois o desconhecimento linguístico impede a concretização de uma comunicação efetiva fora da internet.",
+    "E": "a valorização do autoconhecimento e do senso crítico, competências capazes de gerar um indivíduo questionador, atento à realidade e independente. Vestibulinho 2o SEM/2023 Exame: 04/06/2023 (domingo), às 13h30"
+   },
+   "figuras": [
+    {
+     "arquivo": "etec-2023-2-q50-23-0069.png",
+     "largura": 362,
+     "altura": 446
+    },
+    {
+     "arquivo": "etec-2023-2-q50-23-0717.png",
+     "largura": 75,
+     "altura": 38
+    }
+   ],
+   "paginas": [
+    23,
+    24
+   ],
+   "resposta": "E",
+   "competencia": "C5"
+  }
+ ],
+ "competencias": {
+  "C1": "Interpretar diferentes tipos de textos como crônicas, poesias, charges, tabelas, gráficos, mapas, imagens e outras formas de representação",
+  "C2": "Aplicar conhecimentos desenvolvidos no ensino fundamental para a compreensão da realidade e para a resolução de problemas",
+  "C3": "Analisar criticamente argumentos apresentados nas questões",
+  "C4": "Reconhecer e relacionar diferentes formas de linguagens, abordagens e técnicas de comunicação e expressão",
+  "C5": "Avaliar ações e resoluções de acordo com critérios estabelecidos. Arquivo gerado em 07/06/2023 10:36:22 | Página 1 de 1"
+ },
+ "gabarito": "gabarito-2023-2sem.pdf"
+}

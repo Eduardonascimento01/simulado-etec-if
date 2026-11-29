@@ -1,0 +1,639 @@
+{
+ "codigo": "ifsp-2027-1",
+ "tipo": "ifsp",
+ "arquivo": "2027-1-integrado-prova.pdf",
+ "textos": [
+  {
+   "id": "texto-01",
+   "de": 1,
+   "ate": 8,
+   "chamada": "as questões de 01 a 08 se referem ao texto a",
+   "texto": "**seguir.**\n\n**um gol e dois pastel** Pedro Tavares* Eu não gostava muito de futebol, mas adorava pastel.\n\nTalvez por isso, todo aquele esforço de acordar às 6 da manhã aos domingos – fizesse frio ou calor, chuva ou sol – parecesse valer a pena. Depois do jogo do meu pai, era certo, comeríamos pastel. Assim eu tinha forças para levantar da cama, mesmo com o céu ainda escuro, e ia feito um zumbi até a cozinha tomar um leite com chocolate enquanto ele passava o café e ouvia as notícias no rádio.\n\nO ônibus cruzava a cidade em direção ao campinho de terra. Meu pai já ia trocado, as chuteiras enfiadas no meião desbotado e o uniforme exalando cheiro de amaciante. Quando chegávamos, era preciso cumprimentar todo mundo. E eu ia, de um em um, a mãozinha de criança quase esmagada por aquela dezena de mãos firmes e calejadas. “Fala, Caneta!”, “Bom dia, Canetinha!”.\n\nDepois, achava um lugar na mureta e ficava assistindo ao jogo, por vezes prestando pouca ou nenhuma atenção nos lances. Pensava no colégio, em algum desenho animado, na vizinha da frente, no sabor de pastel que eu poderia pedir na feira (embora sempre acabasse escolhendo queijo). Então vinha o apito final, o que nunca significava o fim do futebol, como fui descobrindo com o tempo. Ainda precisava espe rar meu pai tomar banho e voltar para conversar com os amigos, beber cerveja, jogar dominó.\n\nAí eu e meu pai trocávamos olhares em alguma oportunidade e pronto, era hora de ir. O momento do pastel. Nos banquinhos de plástico da barraca de feira, dividíamos uma garrafa de caldo de cana com limão ou abacaxi e falávamos sobre qualquer assunto.\n\nQuando cresci, comecei a entrar nos jogos. Os mais velhos cansavam ou alegavam dores nos joelhos, coxas e tornozelos e, nos minutos finais, meu pai pedia para eu completar o time. Foi duro. Ninguém aliviava e eu não era exatamente a nova joia do futebol brasileiro. Nasci com dois pés esquerdos, apesar de ser destro. Mas peguei gosto, entendi o ritmo, perdi a timidez. Aumentei os meus minutos em campo e não acordava mais ansioso somente pelos pastéis de fim de tarde, queria jogar.\n\nFizemos muitas partidas juntos, eu e meu pai. Confesso que não lembro qual foi a última. Um domingo, ele não me acordou às 6 da manhã. Parei de cruzar a cidade até o campinho de terra, não vi mais os seus amigos que também tinham virado os meus amigos. Muitos anos se passaram e algo me chamou de volta. Nada mágico, sobrenatural, só uma vontade repentina de voltar. E foi o que fiz.\n\nSigo até hoje. Não posso dizer que melhorei, pelo contrário. Agora sou eu quem alega dores espalhadas pelo corpo, mas entendi que o futebol é muito mais do que aparenta. Do mesmo jeito que pode ser nada para alguns, pode ser tudo para outros. Eu, por exemplo, acho que é tudo. Futebol são as pessoas que eu encontrava e ainda encontro toda semana. Futebol é o campinho de terra que insiste em existir nessa cidade que só pensa em prédios, prédios e prédios. É o domingo de manhã, o ônibus que cruza a cidade, o cheiro de amaciante. E futebol, claro, é um pastel, daqueles bem dourados, que eu e meu pai vamos dividir em um banquinho de plástico na feira para sempre.\n\n* Escritor, autor premiado, jornalista e roteirista.\n\n(Disponível em: https://apublica.org/2026/05/futebol-pastel-e-memorias-uma-cronica-de-pai-e-filho/ Acesso em: 14 de set. 2026. Adaptado.)",
+   "figuras": []
+  },
+  {
+   "id": "texto-13",
+   "de": 13,
+   "ate": 15,
+   "chamada": "as questões de 13 a 15 se referem À imagem a",
+   "texto": "**seguir.**\n\nDisponível em: https://www.instagram.com/p/Dcjs9_bDggm/ Acesso em: 15 set. 2026. Adaptado.)",
+   "figuras": [
+    {
+     "arquivo": "ifsp-2027-1-texto-13-07-0102.png",
+     "largura": 243,
+     "altura": 165
+    }
+   ]
+  }
+ ],
+ "questoes": [
+  {
+   "numero": 1,
+   "apoio": "texto-01",
+   "enunciado": "No início do texto, o narrador afirma que não gostava muito de futebol, mas fazia questão de acompanhar o pai aos jogos. Isso acontecia principalmente porque ele",
+   "alternativas": {
+    "A": "queria aprender a jogar futebol com os amigos do pai.",
+    "B": "precisava ajudar o pai a organizar o time antes das partidas.",
+    "C": "tinha curiosidade em conhecer o campinho onde o pai jogava.",
+    "D": "sabia que depois dos jogos teria um momento especial com o pai.",
+    "E": "pretendia acompanhar o pai em suas atividades todos os domingos. **3**"
+   },
+   "figuras": [],
+   "paginas": [
+    3
+   ],
+   "resposta": "D",
+   "disciplina": "Língua Portuguesa"
+  },
+  {
+   "numero": 2,
+   "apoio": "texto-01",
+   "enunciado": "A partir da leitura do texto, é possível inferir que o título **“um gol e dois pastel”** se relaciona principalmente à",
+   "alternativas": {
+    "A": "preferência do narrador pelos pastéis em compa ração com o futebol.",
+    "B": "maneira informal como os jogadores costumavam falar durante as partidas.",
+    "C": "lembrança do gol marcado pelo pai no momento mais importante da infância do narrador.",
+    "D": "combinação entre futebol e alimentação que marcou os domingos do narrador.",
+    "E": "quantidade de gols e de pastéis consumidos pelo narrador durante sua infância."
+   },
+   "figuras": [],
+   "paginas": [
+    4
+   ],
+   "resposta": "D",
+   "disciplina": "Língua Portuguesa"
+  },
+  {
+   "numero": 3,
+   "apoio": "texto-01",
+   "enunciado": "No título \"Um gol e dois pastel\", a palavra \"pastel\" não está flexionada no plural, embora acompanhe o numeral \"dois\". Essa construção é um exemplo de",
+   "alternativas": {
+    "A": "recurso apenas estético, sem relação com nenhuma forma de falar em português.",
+    "B": "construção inadequada à modalidade escrita formal, que deveria ser corrigida para “dois pastéis”.",
+    "C": "erro de revisão, já que crônicas costumam ser publicadas sem qualquer tipo de correção gramatical.",
+    "D": "regionalismo típico de determinadas áreas do Brasil, onde substantivos terminados em \"-el\" não recebem plural.",
+    "E": "variação linguística presente na fala cotidiana, empregada de forma intencional para aproximar o texto da linguagem popular."
+   },
+   "figuras": [],
+   "paginas": [
+    4
+   ],
+   "resposta": "E",
+   "disciplina": "Língua Portuguesa"
+  },
+  {
+   "numero": 4,
+   "apoio": "texto-01",
+   "enunciado": "A frase “Fizemos muitas partidas juntos, eu e meu pai. Confesso que não lembro qual foi a última” produz no texto um efeito de",
+   "alternativas": {
+    "A": "revolta, porque o pai teria abandonado o filho sem explicações.",
+    "B": "surpresa, dado que o narrador descobre que não gostava realmente de futebol.",
+    "C": "arrependimento, uma vez que o narrador considera ter desperdiçado sua infância.",
+    "D": "humor, visto que o narrador demonstra não dar importância aos jogos que disputou.",
+    "E": "nostalgia, pois revela que o narrador entende que momentos importantes podem terminar sem que percebamos. **4**"
+   },
+   "figuras": [],
+   "paginas": [
+    4
+   ],
+   "resposta": "E",
+   "disciplina": "Língua Portuguesa"
+  },
+  {
+   "numero": 5,
+   "apoio": "texto-01",
+   "enunciado": "Algumas palavras, mesmo sem mudar o sentido principal de uma frase, indicam como os fatos se organizam no tempo dentro da narrativa.\n\nConsidere esse princípio e informe se é verdadeiro **(V)** ou falso **(f)** o que se afirma sobre o trecho a seguir. \"Então vinha o apito final, o que nunca significava o fim do futebol, como fui descobrindo com o tempo. Ainda precisava esperar meu pai tomar banho e voltar para conversar com os amigos, beber cerveja, jogar dominó.\"\n\n( ) A palavra \"Então\" marca um momento que acontece na sequência do jogo.\n\n( ) A palavra \"nunca\" indica que o apito final sempre representava, de fato, o fim do futebol para o narrador.\n\n( ) A palavra \"Ainda\" sugere que a espera pelo banho do pai acontecia em um momento posterior ao apito final, prolongando o tempo até o pastel. De acordo com as afirmações, a sequência correta é:",
+   "alternativas": {
+    "A": "F; V; F.",
+    "B": "V; F; V.",
+    "C": "V; V; F.",
+    "D": "F; F; V.",
+    "E": "F; V; V."
+   },
+   "figuras": [],
+   "paginas": [
+    4
+   ],
+   "resposta": "B",
+   "disciplina": "Língua Portuguesa"
+  },
+  {
+   "numero": 6,
+   "apoio": "texto-01",
+   "enunciado": "Complete as lacunas da afirmação a seguir.\n\nA palavra \"todo\", no trecho \"todo aquele esforço de acordar às 6 da manhã\", é um __________________, pois expressa ideia de totalidade, enquanto \"aquele\", no mesmo trecho, é um _______________, pois situa o “esforço” ___________________.\n\nA sequência que preenche corretamente as lacunas é:",
+   "alternativas": {
+    "A": "pronome possessivo — pronome pessoal — próximo de quem fala.",
+    "B": "pronome demonstrativo — pronome possessivo — distante de quem fala.",
+    "C": "pronome indefinido — pronome demonstrativo — como algo distante no tempo.",
+    "D": "pronome demonstrativo — pronome indefinido — como posse do termo anterior.",
+    "E": "pronome indefinido — pronome pessoal — como algo já vivido, distante e específico."
+   },
+   "figuras": [],
+   "paginas": [
+    4
+   ],
+   "resposta": "C",
+   "disciplina": "Língua Portuguesa"
+  },
+  {
+   "numero": 7,
+   "apoio": "texto-01",
+   "enunciado": "Considerando o emprego dos substantivos no texto, é correto afirmar que",
+   "alternativas": {
+    "A": "as palavras “cidade” e “pai” são substantivos próprios, pois identificam elementos específicos da narrativa.",
+    "B": "os termos “criança” e “futebol” são substantivos próprios, pois se referem a elementos importantes nas lembranças do narrador.",
+    "C": "as palavras “Caneta” e “Canetinha” assumem valor de nomes próprios por individualizarem o narrador naquele contexto.",
+    "D": "a palavra “pai” é substantivo próprio porque se refere especificamente ao pai do narrador.",
+    "E": "a palavra “domingo” assume valor de substantivo próprio, por designar um dia específico da semana."
+   },
+   "figuras": [],
+   "paginas": [
+    5
+   ],
+   "resposta": "C",
+   "disciplina": "Língua Portuguesa"
+  },
+  {
+   "numero": 8,
+   "apoio": "texto-01",
+   "enunciado": "A acentuação gráfica segue regras específicas conforme a posição da sílaba tônica, a terminação da palavra e a presença de ditongos.\n\nA esse respeito, avalie as afirmações acerca das palavras destacadas nas passagens a seguir, retiradas do texto \"Um gol e dois pastel\".\n\nI - Em \"e ia feito um zumbi até a cozinha tomar um leite com chocolate enquanto ele passava o café e ouvia as notícias no rádio\", a palavra “notícias” é acentuada por se tratar de uma paroxítona terminada em \"s\". II - Em \"Aumentei os meus minutos em campo e não acordava mais ansioso somente pelos pastéis de fim de tarde, queria jogar”, a palavra destacada é acentuada por se tratar de uma oxítona terminada em ditongo \"ei\". III - Em \"Meu pai já ia trocado, as chuteiras enfiadas no meião desbotado e o uniforme exalando cheiro de amaciante\", a palavra “meião” é acentuada por se tratar de uma proparoxítona, já que a sílaba tônica recai na antepenúltima posição.\n\nEstá correto **apenas** o que se afirma em",
+   "alternativas": {
+    "A": "I.",
+    "B": "II.",
+    "C": "III.",
+    "D": "I e II.",
+    "E": "II e III. **questões de 9 a 12 se referem À tirinHa a seguir.** (Disponível em: https://www.guiasjp.com/vida_crista/tirinhas+biblicas/mig+e+meg+14/ Acesso em: 15 set. 2026) **5**"
+   },
+   "figuras": [
+    {
+     "arquivo": "ifsp-2027-1-q08-05-0621.png",
+     "largura": 474,
+     "altura": 155
+    }
+   ],
+   "paginas": [
+    5
+   ],
+   "resposta": "B",
+   "disciplina": "Língua Portuguesa"
+  },
+  {
+   "numero": 9,
+   "apoio": null,
+   "enunciado": "Tanto na crônica “Um gol e dois pastel” quanto na tirinha, o elemento \"bola/futebol\" aparece como um(a)",
+   "alternativas": {
+    "A": "motivo de conflito na relação entre pai e filho.",
+    "B": "desejo de ser diferente do pai quando crescer.",
+    "C": "atividade que os pais rejeitam por não gostarem de esportes.",
+    "D": "elo que revela como o tempo é vivido ou negado entre pais e filhos.",
+    "E": "lembrança apenas do passado, sem relação com o presente dos personagens."
+   },
+   "figuras": [],
+   "paginas": [
+    6
+   ],
+   "resposta": "D",
+   "disciplina": "Língua Portuguesa"
+  },
+  {
+   "numero": 10,
+   "apoio": null,
+   "enunciado": "Na tirinha, o pai é desenhado com o foco voltado para o jornal, sem contato visual direto com o filho ao longo dos quadrinhos. Esse recurso visual reforça a ideia de que o pai está",
+   "alternativas": {
+    "A": "desinteressado pelo bem-estar do filho.",
+    "B": "cansado após um dia inteiro de trabalho.",
+    "C": "presente fisicamente, mas alheio à conversa do filho.",
+    "D": "ausente de fato da vida do filho na maior parte do tempo.",
+    "E": "interessado em ensinar o filho a lidar com responsabilidades."
+   },
+   "figuras": [],
+   "paginas": [
+    6
+   ],
+   "resposta": "C",
+   "disciplina": "Língua Portuguesa"
+  },
+  {
+   "numero": 11,
+   "apoio": null,
+   "enunciado": "I – Na tirinha, o humor é construído exclusivamente pela linguagem verbal, presente nos balões de fala PORQUE II – as imagens, nesse gênero, servem apenas como ilustração, sem função narrativa.\n\nSobre as afirmações, é correto afirmar que:",
+   "alternativas": {
+    "A": "as duas são falsas.",
+    "B": "a primeira é falsa e a segunda é verdadeira.",
+    "C": "a primeira é verdadeira e a segunda é falsa.",
+    "D": "as duas são verdadeiras, mas não estabelecem relação entre si.",
+    "E": "as duas são verdadeiras, e a segunda é uma justificativa correta da primeira. **6**"
+   },
+   "figuras": [],
+   "paginas": [
+    6
+   ],
+   "resposta": "A",
+   "disciplina": "Língua Portuguesa"
+  },
+  {
+   "numero": 12,
+   "apoio": null,
+   "enunciado": "A pontuação usada nos balões de fala da tirinha ajuda a construir o sentido de cada quadrinho.\n\nConsidere esse princípio e informe se é verdadeiro **(V)** ou falso **(f)** o que se afirma.\n\n( ) No trecho \"É? Pra quê?\", o ponto de interrogação indica que se trata de uma pergunta indireta, feita pelo pai ao menino.\n\n( ) No trecho \"Preciso economizar tempo desde já!\", o ponto de exclamação reforça o tom de urgência na fala do menino, no segundo quadrinho. ( ) No trecho \"Pai, a partir de hoje eu quero ganhar um relógio em cada aniversário!\", a vírgula após \"Pai\" separa o vocativo, indicando a quem o menino está se dirigindo diretamente.\n\nDe acordo com as afirmações, a sequência correta é:",
+   "alternativas": {
+    "A": "V; F; V.",
+    "B": "F; V; V.",
+    "C": "V; V; F.",
+    "D": "F; F; V.",
+    "E": "V; F; F."
+   },
+   "figuras": [],
+   "paginas": [
+    6
+   ],
+   "resposta": "B",
+   "disciplina": "Língua Portuguesa"
+  },
+  {
+   "numero": 13,
+   "apoio": "texto-13",
+   "enunciado": "A imagem apresenta, à esquerda, a obra Mona Lisa, de Leonardo da Vinci, e, à direita, uma releitura contemporânea da mesma figura.\n\nO diálogo entre as duas imagens ocorre principalmente porque a pintura à direita",
+   "alternativas": {
+    "A": "substitui o significado original da Mona Lisa, estabelecendo uma relação de oposição entre arte e alimentação.",
+    "B": "utiliza uma personagem conhecida da história da arte, criando um efeito de humor relacionado ao ato de comer.",
+    "C": "apresenta uma personagem semelhante à Mona Lisa, mas sem estabelecer relação com a pintura original de Leonardo da Vinci.",
+    "D": "reproduz fielmente a obra de Leonardo da Vinci e acrescenta uma frase relacionada à alimentação, sem modificar o sentido original da pintura.",
+    "E": "apresenta uma obra de arte antiga para demonstrar que o consumo de alimentos industrializados faz parte da cultura desde o Renascimento."
+   },
+   "figuras": [],
+   "paginas": [
+    7
+   ],
+   "resposta": "B",
+   "disciplina": "Língua Portuguesa"
+  },
+  {
+   "numero": 14,
+   "apoio": "texto-13",
+   "enunciado": "René Descartes, filósofo francês, é conhecido pela afirmação “Penso, logo, existo”, por meio da qual expressa a ideia de que o ato de pensar é uma certeza da existência humana. Na imagem apresentada, essa conhecida frase é retomada e modificada para “Penso, logo, peço”, estabelecendo uma aproximação entre a afirmação filosófica e a situação representada. A relação estabelecida entre a frase de Descartes e a frase presente na imagem caracteriza-se como",
+   "alternativas": {
+    "A": "p aródia, pois a frase original tem sua estrutura retomada e modificada para produzir um novo sentido.",
+    "B": "paráfrase, pois a frase original é reproduzida com outras palavras, preservando essencialmente o sentido.",
+    "C": "citação, pois a frase original é reproduzida integralmente no novo texto, mantendo suas palavras e seu sentido.",
+    "D": "epígrafe, pois a frase original é colocada em destaque antes mesmo que o sentido do diálogo se estabeleça.",
+    "E": "pastiche, pois a frase original tem seu estilo imitado como forma de homenagem, sem alterar o sentido da frase original."
+   },
+   "figuras": [],
+   "paginas": [
+    7
+   ],
+   "resposta": "A",
+   "disciplina": "Língua Portuguesa"
+  },
+  {
+   "numero": 15,
+   "apoio": "texto-13",
+   "enunciado": "I - Na frase “Penso, logo, peço.”, a palavra “logo” estabelece uma relação de sentido entre as duas ações. PORQUE II - “Logo” é uma conjunção que indica uma conclusão ou consequência a respeito da ideia apresentada anteriormente.\n\nSobre as afirmações, é correto afirmar que",
+   "alternativas": {
+    "A": "as duas são falsas.",
+    "B": "a primeira é falsa e a segunda é verdadeira.",
+    "C": "a primeira é verdadeira e a segunda é falsa.",
+    "D": "as duas são verdadeiras, mas não estabelecem relação entre si.",
+    "E": "as duas são verdadeiras, e a segunda é uma justificativa correta da primeira. **7 matemática**"
+   },
+   "figuras": [],
+   "paginas": [
+    7,
+    8
+   ],
+   "resposta": "E",
+   "disciplina": "Língua Portuguesa"
+  },
+  {
+   "numero": 16,
+   "apoio": null,
+   "enunciado": "O Colégio Santa Felicidade promoveu um concurso de oratória para os alunos do 6º ao 9º ano do Ensino Fundamental. Os alunos receberam conceito A (óti mo), B (bom), C (regular) e D (insufi ciente). Os resultados estão expressos na tabela a seguir. **__resultado__ alunos por __ano do ensino__ fundamental** CONCEITO 6º ano 7º ano 8º ano 9º ano A 12 12 15 20 B 45 30 25 30 C 20 60 40 35 D 50 15 20 15 Considerando os dados da tabela, analise as afi rmações a seguir atribuindo **(V)** para as verdadeiras e **(f)** para as falsas.\n\n( ) No 8º e no 9º anos foi avaliada a mesma quanti dade de alunos.\n\n( ) A maior quanti dade de alunos que ti rou conceito C e está no 7º ano.\n\n( ) Metade dos alunos que ti rou conceito D está no 6º ano.\n\nA sequência correta é:",
+   "alternativas": {
+    "A": "F; V; V.",
+    "B": "F; V; F.",
+    "C": "V; V; V.",
+    "D": "F; F; V.",
+    "E": "V; V; F."
+   },
+   "figuras": [],
+   "paginas": [
+    8
+   ],
+   "resposta": "C",
+   "disciplina": "Matemática"
+  },
+  {
+   "numero": 17,
+   "apoio": null,
+   "enunciado": "João e Antônio são comissários de bordo em uma companhia aérea que faz a rota entre as cidades A e B, diariamente.\n\nNo entanto, eles têm escalas diferentes: João trabalha nessa rota a cada 15 dias e Antônio a cada 24 dias. No dia 31 de agosto de 2026, os dois estavam trabalhando nessa rota.\n\n**8** Respeitando as escalas, João e Antônio estarão nessa rota, pela últi ma vez, no ano de 2026, em",
+   "alternativas": {
+    "A": "03 de setembro.",
+    "B": "15 de setembro.",
+    "C": "09 de outubro.",
+    "D": "29 de dezembro.",
+    "E": "31 de dezembro."
+   },
+   "figuras": [],
+   "paginas": [
+    8
+   ],
+   "resposta": "D",
+   "disciplina": "Matemática"
+  },
+  {
+   "numero": 18,
+   "apoio": null,
+   "enunciado": "A fi gura a seguir, contém um cubo, um cone circular reto, um cilindro circular reto, um paralelepípedo retângulo e uma pirâmide quadrangular regular. O número de sólidos dentre os listados que possuem alguma projeção ortogonal em forma de retângulo, é:",
+   "alternativas": {
+    "A": "1.",
+    "B": "2.",
+    "C": "3.",
+    "D": "4.",
+    "E": "5."
+   },
+   "figuras": [
+    {
+     "arquivo": "ifsp-2027-1-q18-08-0261.png",
+     "largura": 228,
+     "altura": 176
+    }
+   ],
+   "paginas": [
+    8
+   ],
+   "resposta": "D",
+   "disciplina": "Matemática"
+  },
+  {
+   "numero": 19,
+   "apoio": null,
+   "enunciado": "Uma fração que corresponde ao valor da expressão (0,333…)² + 0,52222… é:\n\n57",
+   "alternativas": {
+    "A": "90 63",
+    "B": "99 61",
+    "C": "90 85",
+    "D": "99 143",
+    "E": "90"
+   },
+   "figuras": [],
+   "paginas": [
+    8
+   ],
+   "resposta": "A",
+   "disciplina": "Matemática"
+  },
+  {
+   "numero": 20,
+   "apoio": null,
+   "enunciado": "O sólido da figura a seguir é um cilindro circular reto de altura igual a 6 m e raio da base igual a 3 m. O segmento AB é perpendicular ao plano da base. Uma formiga parte do ponto A e segue até o ponto B; em seguida, percorre a circunferência BCDB; e, finalmente, retorna de B para A.\n\nAssim, o comprimento da trajetória percorrida pela formiga, em metros, é igual a",
+   "alternativas": {
+    "A": "2 . (6 + π)",
+    "B": "3 . (4 + 3π)",
+    "C": "6 . (1 + π)",
+    "D": "6 . (2 + π)",
+    "E": "12 . (2 + π)"
+   },
+   "figuras": [
+    {
+     "arquivo": "ifsp-2027-1-q20-09-0122.png",
+     "largura": 123,
+     "altura": 168
+    }
+   ],
+   "paginas": [
+    9
+   ],
+   "resposta": "D",
+   "disciplina": "Matemática"
+  },
+  {
+   "numero": 21,
+   "apoio": null,
+   "enunciado": "Joana comprou um terreno e o dividiu em três par tes: um paralelogramo (cor preta), um triângulo (cinza) e um trapézio (branco), como mostrado na figura a seguir.\n\nNa área triangular, Joana construirá sua casa. Na área representada pelo paralelogramo ela vai plantar árvores e na área branca ela construirá uma piscina.\n\nNessas condições, é correto afirmar que a medida da área do terreno",
+   "alternativas": {
+    "A": "onde será construída a casa é um terço da medida da área total do terreno.",
+    "B": "onde será construída a piscina é metade da área total do terreno.",
+    "C": "destinada à construção da casa é igual a 800 m².",
+    "D": "destinada ao plantio das árvores é 200 m 2.",
+    "E": "total é igual a 880 m2."
+   },
+   "figuras": [
+    {
+     "arquivo": "ifsp-2027-1-q21-09-0598.png",
+     "largura": 193,
+     "altura": 150
+    }
+   ],
+   "paginas": [
+    9
+   ],
+   "resposta": "D",
+   "disciplina": "Matemática"
+  },
+  {
+   "numero": 22,
+   "apoio": null,
+   "enunciado": "Uma mistura de dois líquidos é composta por 60% do líquido A e 40% do líquido B.\n\nA essa mistura, foi acrescentado mais líquido B dobrando a sua quantidade original. Enquanto isso, metade do líquido A evaporou.\n\nAssim, a porcentagem do líquido A na nova composição da mistura estará mais próxima de",
+   "alternativas": {
+    "A": "10%.",
+    "B": "17%.",
+    "C": "23%.",
+    "D": "27%.",
+    "E": "30%."
+   },
+   "figuras": [],
+   "paginas": [
+    9
+   ],
+   "resposta": "D",
+   "disciplina": "Matemática"
+  },
+  {
+   "numero": 23,
+   "apoio": null,
+   "enunciado": "a² − b² O valor numérico da expressão quana² + 2 ab + b² do a = 45 e b = 55 é:",
+   "alternativas": {
+    "A": "− 10",
+    "B": "−0,1",
+    "C": "0",
+    "D": "0,1",
+    "E": "10"
+   },
+   "figuras": [],
+   "paginas": [
+    9
+   ],
+   "resposta": "B",
+   "disciplina": "Matemática"
+  },
+  {
+   "numero": 24,
+   "apoio": null,
+   "enunciado": "Um usuário de notebook realiza o download de um arquivo de 2 GB a uma taxa constante de 256 MB/s. O tempo necessário para concluir esse download, em segundo, é igual a",
+   "alternativas": {
+    "A": "2.",
+    "B": "4.",
+    "C": "8.",
+    "D": "16.",
+    "E": "32. **9**"
+   },
+   "figuras": [],
+   "paginas": [
+    9
+   ],
+   "resposta": "C",
+   "disciplina": "Matemática"
+  },
+  {
+   "numero": 25,
+   "apoio": null,
+   "enunciado": "Tipos diferentes de gráfi cos podem ser uti lizados para representar as mesmas informações. Um gráfi co de barras e um de setores circulares, por exemplo, podem conter as mesmas informações, mas enquanto o primeiro permite uma comparação mais fácil entre os dados, o segundo facilita a visualização da parti cipação de uma parte dos dados em comparação com sua totalidade.\n\nObserve, na Figura 1, o visual de um gráfi co de barras.\n\nFigura 1 Na Figura 2, são apresentados cinco gráfi cos de setores.\n\nFigura 2 O único gráfi co de setores capaz de conter dados equivalentes aos do gráfi co de barras é o de número",
+   "alternativas": {
+    "A": "I.",
+    "B": "II.",
+    "C": "III.",
+    "D": "IV.",
+    "E": "V."
+   },
+   "figuras": [
+    {
+     "arquivo": "ifsp-2027-1-q25-10-0181.png",
+     "largura": 305,
+     "altura": 164
+    },
+    {
+     "arquivo": "ifsp-2027-1-q25-10-0414.png",
+     "largura": 434,
+     "altura": 94
+    }
+   ],
+   "paginas": [
+    10
+   ],
+   "resposta": "A",
+   "disciplina": "Matemática"
+  },
+  {
+   "numero": 26,
+   "apoio": null,
+   "enunciado": "323 − 321 Considere a fração dada por 322 − 3²¹ Esta fração é equivalente a",
+   "alternativas": {
+    "A": "3.",
+    "B": "4.",
+    "C": "5.",
+    "D": "320.",
+    "E": "321. **10**"
+   },
+   "figuras": [],
+   "paginas": [
+    10
+   ],
+   "resposta": "B",
+   "disciplina": "Matemática"
+  },
+  {
+   "numero": 27,
+   "apoio": null,
+   "enunciado": "Observe a fi gura a seguir:\n\nConsidere que:\n\n• ABCD é um quadrado, • o ponto P pertence ao lado AB, • os segmentos OD e OP são perpendiculares, e • OD = 20 cm, OP = 15 cm e BP = 17 cm. Com base nos dados apresentados, é correto afi rmar que a medida dos lados do quadrado ABCD, em cm, é igual a",
+   "alternativas": {
+    "A": "21.",
+    "B": "22.",
+    "C": "23.",
+    "D": "24.",
+    "E": "25."
+   },
+   "figuras": [
+    {
+     "arquivo": "ifsp-2027-1-q27-11-0088.png",
+     "largura": 158,
+     "altura": 159
+    }
+   ],
+   "paginas": [
+    11
+   ],
+   "resposta": "D",
+   "disciplina": "Matemática"
+  },
+  {
+   "numero": 28,
+   "apoio": null,
+   "enunciado": "3 Um tanque teve da sua capacidade preenchidos 4 com água. Um ralo foi aberto nesse tanque e 30% dessa água foram eliminados, restando, ainda, 42 litros de água no tanque.\n\nÉ correto afirmar que a capacidade total desse tanque, em litros, é um número",
+   "alternativas": {
+    "A": "igual ou inferior a 50.",
+    "B": "entre 50 e 60.",
+    "C": "entre 60 e 70.",
+    "D": "entre 70 e 80.",
+    "E": "igual ou superior a 80."
+   },
+   "figuras": [],
+   "paginas": [
+    11
+   ],
+   "resposta": "E",
+   "disciplina": "Matemática"
+  },
+  {
+   "numero": 29,
+   "apoio": null,
+   "enunciado": "",
+   "alternativas": {
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": "",
+    "E": ""
+   },
+   "figuras": [
+    {
+     "arquivo": "ifsp-2027-1-q29-inteira-11r.png",
+     "largura": 281,
+     "altura": 205
+    }
+   ],
+   "paginas": [
+    11
+   ],
+   "resposta": "A",
+   "modo": "imagem",
+   "disciplina": "Matemática"
+  },
+  {
+   "numero": 30,
+   "apoio": null,
+   "enunciado": "Um dado honesto, também chamado de dado não viciado, é aquele em que todas as faces têm a mesma probabilidade de sair. Considere, então, um dado honesto em forma de cubo, cujas faces são numeradas de 1 a 6.\n\nLançando-se esse dado duas vezes seguidas, a soma dos números das faces voltadas para cima nos dois lançamentos pode variar de 2 até 12.\n\nNessas condições, é correto afi rmar que",
+   "alternativas": {
+    "A": "a soma ser igual a 2 tem probabilidade maior do que a soma ser igual a 12.",
+    "B": "a soma ser igual a 2 tem probabilidade menor do que a soma ser igual a 12.",
+    "C": "a maior probabilidade possível para essa soma ocorre para a soma igual a 6.",
+    "D": "a maior probabilidade possível para essa soma ocorre para a soma igual a 7.",
+    "E": "a s onze possíveis somas, de 2 a 12, têm a mesma probabilidade de ocorrência. **11 processo seletiV o ifsp GABARITO língua portuguesa** (RASCUNHO) **matemática** O gabarito e o caderno de provas serão divulgados no endereço eletrônico: **concurso.fundacaocefetminas.org.br ATENÇÃO:** AGUARDE AUTORIZAÇÃO PARA VIRAR O CADERNO DE PROVA."
+   },
+   "figuras": [
+    {
+     "arquivo": "ifsp-2027-1-q30-11-0362.png",
+     "largura": 179,
+     "altura": 130
+    },
+    {
+     "arquivo": "ifsp-2027-1-q30-13-0209.png",
+     "largura": 188,
+     "altura": 419
+    },
+    {
+     "arquivo": "ifsp-2027-1-q30-13-0213.png",
+     "largura": 188,
+     "altura": 409
+    }
+   ],
+   "paginas": [
+    11,
+    13,
+    14
+   ],
+   "resposta": "D",
+   "disciplina": "Matemática"
+  }
+ ],
+ "gabarito": "2027-1-integrado-gabarito-PRELIMINAR.pdf"
+}
