@@ -527,6 +527,13 @@ def montar(itens, tipo, codigo, paginas_pdf):
                 pagina.crop((x0, topo, x1, base)).to_image(resolution=160).save(FIGURAS / nome)
                 imagens.append({'arquivo': nome, 'largura': round(x1 - x0), 'altura': round(base - topo)})
             saida.update({'modo': 'imagem', 'enunciado': '', 'figuras': imagens, 'alternativas': {l: '' for l in letras}})
+        elif regra.startswith('extra:'):
+            # figura extra recortada à mão (ex: texto de apoio que ficou numa imagem), a questão continua em texto
+            pag, x0, topo, x1, base = (float(v) for v in regra[len('extra:'):].split(','))
+            pagina = paginas_pdf[int(pag)]
+            nome = f"{codigo}-q{q['numero']:02d}-extra-{int(pag):02d}.png"
+            pagina.crop((x0, topo, x1, base)).to_image(resolution=160).save(FIGURAS / nome)
+            saida['figuras'] = [{'arquivo': nome, 'largura': round(x1 - x0), 'altura': round(base - topo)}] + saida['figuras']
         elif regra == 'imagem' or questao_quebrada(alternativas, letras):
             saida.update(questao_em_imagem(q, codigo, paginas_pdf, letras))
         saida_q.append(saida)

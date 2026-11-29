@@ -1,5 +1,5 @@
 {
- "_comentario": "Ajustes por questão. \"imagem\" = mostra a questão recortada do caderno (fórmulas, tabelas). \"figuras-da-N\" = usa também as figuras da questão N (gráfico que vale para duas). Formato: {\"codigo\": {\"numero\": \"regra\"}} \"recorte:pag,x0,topo,x1,base;...\" = recorte manual em pontos do PDF.",
+ "_comentario": "Ajustes por questão. \"imagem\" = mostra a questão recortada do caderno (fórmulas, tabelas). \"figuras-da-N\" = usa também as figuras da questão N (gráfico que vale para duas). Formato: {\"codigo\": {\"numero\": \"regra\"}} \"recorte:pag,x0,topo,x1,base;...\" = recorte manual em pontos do PDF. \"extra:pag,x0,topo,x1,base\" = acrescenta uma figura recortada à mão (a questão continua em texto).",
  "etec-2026-2": {
   "10": "imagem",
   "13": "imagem"
@@ -40,5 +40,12 @@
   "18": "imagem",
   "23": "imagem",
   "49": "imagem"
+ },
+ "etec-2023-1": {
+  "20": "recorte:12,25,320,570,712",
+  "21": "extra:13,100,35,500,456",
+  "22": "figuras-da-21",
+  "36": "imagem",
+  "37": "imagem"
  }
 }

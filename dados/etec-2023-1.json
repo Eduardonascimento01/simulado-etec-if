@@ -427,14 +427,9 @@
    },
    "figuras": [
     {
-     "arquivo": "etec-2023-1-q20-inteira-12f.png",
-     "largura": 555,
-     "altura": 393
-    },
-    {
-     "arquivo": "etec-2023-1-q20-inteira-13f.png",
-     "largura": 555,
-     "altura": 363
+     "arquivo": "etec-2023-1-q20-inteira-12m0.png",
+     "largura": 545,
+     "altura": 392
     }
    ],
    "paginas": [
@@ -458,6 +453,11 @@
    },
    "figuras": [
     {
+     "arquivo": "etec-2023-1-q21-extra-13.png",
+     "largura": 400,
+     "altura": 421
+    },
+    {
      "arquivo": "etec-2023-1-q21-13-0040.png",
      "largura": 333,
      "altura": 55
@@ -480,7 +480,18 @@
     "D": "químico, denominado evaporação.",
     "E": "químico, denominado ebulição."
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q21-extra-13.png",
+     "largura": 400,
+     "altura": 421
+    },
+    {
+     "arquivo": "etec-2023-1-q21-13-0040.png",
+     "largura": 333,
+     "altura": 55
+    }
+   ],
    "paginas": [
     14
    ],
@@ -736,7 +747,7 @@
   {
    "numero": 36,
    "apoio": "texto-36",
-   "enunciado": "No texto, houve um erro de impressão, uma vez que, no lugar da mancha, deveria ter sido impresso um número.\n\nAdmita que esse número é a solução da equação: 4(n + 6) = 5n – (28 – 3n)\n\nAssinale a alternativa que apresenta o valor que deveria estar no lugar onde aparece .",
+   "enunciado": "",
    "alternativas": {
     "A": "",
     "B": "",
@@ -744,29 +755,53 @@
     "D": "",
     "E": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q36-inteira-21l.png",
+     "largura": 354,
+     "altura": 179
+    },
+    {
+     "arquivo": "etec-2023-1-q36-inteira-21f.png",
+     "largura": 555,
+     "altura": 72
+    }
+   ],
    "paginas": [
     21
    ],
    "resposta": "B",
+   "modo": "imagem",
    "competencia": "C2"
   },
   {
    "numero": 37,
    "apoio": "texto-36",
-   "enunciado": "De acordo com o texto, é possível estimar que o comprimento médio dos cabos submarinos é, em quilômetros, igual a aproximadamente",
+   "enunciado": "",
    "alternativas": {
-    "A": "3,0×104.",
-    "B": "3,0×103.",
-    "C": "3,0×102.",
-    "D": "3,0×101.",
-    "E": "3,0×100."
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": "",
+    "E": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2023-1-q37-inteira-21l.png",
+     "largura": 354,
+     "altura": 142
+    },
+    {
+     "arquivo": "etec-2023-1-q37-inteira-21f.png",
+     "largura": 555,
+     "altura": 23
+    }
+   ],
    "paginas": [
     21
    ],
    "resposta": "B",
+   "modo": "imagem",
    "competencia": "C2"
   },
   {
