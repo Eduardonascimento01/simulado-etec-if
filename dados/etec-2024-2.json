@@ -42,6 +42,14 @@
    "figuras": []
   },
   {
+   "id": "texto-23",
+   "de": 23,
+   "ate": 24,
+   "chamada": "Leia o texto, retirado do livro Um Corpo Negro , de Lubi Prates, para responder às questões 23 e 24.",
+   "texto": "meu corpo é meu lugar de fala e eu falo com meus cabelos e meus olhos e meu nariz meu corpo é meu lugar de fala e eu falo com minha raça PRATES, Lubi. Um corpo negro . 2.ed.São Paulo: Nosostros Editorial, 2019. p. 63",
+   "figuras": []
+  },
+  {
    "id": "texto-34",
    "de": 34,
    "ate": 34,
@@ -500,7 +508,7 @@
     "B": "__(2) Aumento da probabilidade de formação de coágulos no sangue.__",
     "C": "__(3) Diminuição no transporte dos gases respiratórios.__",
     "D": "__(2) Diminuição da produção de anticorpos.__",
-    "E": "__(1) Dificuldade de coagulação sanguínea.__ **Leia o texto, retirado do livro Um Corpo Negro , de Lubi Prates, para responder às questões 23 e 24.** meu corpo é meu lugar de fala e eu falo com meus cabelos e meus olhos e meu nariz meu corpo é meu lugar de fala e eu falo com minha raça PRATES, Lubi. Um corpo negro . 2.ed.São Paulo: Nosostros Editorial, 2019. p. 63"
+    "E": "__(1) Dificuldade de coagulação sanguínea.__"
    },
    "figuras": [
     {
@@ -515,15 +523,14 @@
     }
    ],
    "paginas": [
-    11,
-    12
+    11
    ],
    "resposta": "E",
    "competencia": "C4"
   },
   {
    "numero": 23,
-   "apoio": null,
+   "apoio": "texto-23",
    "enunciado": "No texto, o corpo do eu lírico",
    "alternativas": {
     "A": "representa o acolhimento e a vivência harmônica com a sociedade, que se confirmam historicamente.",
@@ -541,7 +548,7 @@
   },
   {
    "numero": 24,
-   "apoio": null,
+   "apoio": "texto-23",
    "enunciado": "As informações do texto estão expressas em",
    "alternativas": {
     "A": "verso, organizadas em três parágrafos e um período.",

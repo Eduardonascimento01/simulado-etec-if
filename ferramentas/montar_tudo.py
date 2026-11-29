@@ -41,6 +41,8 @@ def rodar(*args):
     r = subprocess.run([sys.executable, '-X', 'utf8', *args], capture_output=True, text=True, encoding='utf-8')
     linhas = [l for l in (r.stdout + r.stderr).splitlines() if 'warn' not in l.lower() and 'cropbox' not in l.lower()]
     print('\n'.join(linhas))
+    if r.returncode != 0:                      # não seguir em silêncio se o extrator quebrar
+        raise SystemExit(f'ERRO ao rodar {args[0]} (código {r.returncode}): pare e conserte antes de continuar')
 
 
 def main():

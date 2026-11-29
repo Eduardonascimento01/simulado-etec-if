@@ -28,7 +28,7 @@ LIXO = [
     re.compile(r'^Rascunho$', re.I),
 ]
 CABECALHO_IFSP = re.compile(r'^PROCESSO SELETIVO PARA', re.I)
-APOIO = re.compile(r'^(Leia|Observe|Analise|Considere|Examine|As|Os)\b.{0,120}?\bquest(?:ão|ões)\s+(?:de\s+)?0?(\d{1,2})(?:\s*(?:a|e|até)\s*0?(\d{1,2}))?', re.I)
+APOIO = re.compile(r'^(Leia|Observe|Analise|Considere|Examine|As|Os)\b.{0,220}?\bquest(?:ão|ões)\s+(?:de\s+)?0?(\d{1,2})(?:\s*(?:a|e|até)\s*0?(\d{1,2}))?', re.I)
 FIM = re.compile(r'^(FOLHA DE RESPOSTAS|Folha de Respostas Intermedi|GABARITO DO CANDIDATO|ANOTE SEU GABARITO)', re.I)
 ALT = re.compile(r'^(?:\(\s*([A-Ea-e])\s*\)|([a-e])\))\s*(.*)$')   # "( A )" ou "a)"
 
@@ -247,7 +247,7 @@ def ler_pagina(pagina, n, tipo):
         w, h = g['x1'] - g['x0'], g['bottom'] - g['top']
         if w < 30 or h < 20:
             continue
-        if g['bottom'] < 45 or g['top'] > pagina.height - 40:   # enfeite do cabeçalho/rodapé
+        if g['bottom'] < 45 or g['top'] > pagina.height - 40 or g['top'] < 0:   # enfeite do cabeçalho/rodapé ou fora da folha
             continue
         if not g['img'] and g['n'] <= 4:                         # caixa/moldura (título "Questão 01", quadro em volta de texto)
             continue
@@ -294,6 +294,14 @@ def limpar(itens, tipo):
                 continue
             if tipo == 'etec' and re.match(r'^\d{1,2}$', t):  # número da página
                 continue
+            # "| 15 Leia a letra..." ou "| 9 9": traço e número de página grudados no começo da linha
+            m = re.match(r'^\|\s*(\d{1,2}(\s+|$))*', t) or re.match(r'^\d{1,2}\s+(?=Leia|Observe|Analise|Considere|Examine)', t)
+            if m and m.group(0):
+                tira = len(m.group(0).split())
+                i = dict(i, partes=i['partes'][tira:])
+                i['texto'] = ' '.join(p['t'] for p in i['partes'])
+                if not i['partes']:
+                    continue
         saida.append(i)
     return saida
 
@@ -331,10 +339,16 @@ def paragrafos(linhas):
     if atual:
         blocos.append(atual)
     limpo = [re.sub(r'\s+', ' ', b).strip() for b in blocos]
+    # parágrafo que é só o número da página ("**3**") não é conteúdo
+    limpo = [b for b in limpo if not re.fullmatch(r'\**\d{1,2}( \d{1,2})?\**', b)]
     # emenda marcações vizinhas: "**a** **b**" -> "**a b**"
     limpo = [re.sub(r'\*\* \*\*', ' ', re.sub(r'__ __', ' ', b)) for b in limpo]
     # espaço sobrando antes de pontuação depois de índice/expoente: "O₂ ," -> "O₂,"
     limpo = [re.sub(r'([₀-₉⁰-⁹]) ([,.;:)])', r'\1\2', b) for b in limpo]
+    # sobra de fim de página: "| **3**" (traço + número da página) ou "|" solto no fim
+    limpo = [re.sub(r'\s*\|\s*(\*\*[\d ]{1,6}\*\*|[\d ]{1,6})?\s*$', '', b) for b in limpo]
+    # número de página grudado no fim de frase: "...tecnológico. **9**"
+    limpo = [re.sub(r'([.!?”")])\s*\*\*\d{1,2}( \d{1,2})?\*\*\s*$', r'\1', b) for b in limpo]
     return '\n\n'.join(b for b in limpo if b)
 
 
@@ -390,7 +404,13 @@ def montar(itens, tipo, codigo, paginas_pdf):
         pagina.crop(caixa).to_image(resolution=150).save(FIGURAS / nome)
         return {'arquivo': nome, 'largura': round(caixa[2] - caixa[0]), 'altura': round(caixa[3] - caixa[1])}
 
-    for item in itens:
+    pular = 0
+    for k, item in enumerate(itens):
+        if pular:                                    # linha que já entrou na chamada do texto de apoio
+            pular -= 1
+            if apoio_atual is not None:
+                apoio_atual['chamada'] += ' ' + item['texto']
+            continue
         if questoes and item['tipo_item'] == 'linha' and FIM.match(item['texto']):
             break                                    # acabaram as questões (folha de respostas, rascunho final)
         n = numero_questao(item, tipo)
@@ -403,11 +423,26 @@ def montar(itens, tipo, codigo, paginas_pdf):
             continue
         if item['tipo_item'] == 'linha':
             m_apoio = APOIO.match(item['texto'])
+            junta = 0
+            if not m_apoio and re.match(r'^(Leia|Observe|Analise|Considere|Examine)\b', item['texto']):
+                # a chamada pode ocupar 2 ou 3 linhas ("...e responda às questões 34 e 35.")
+                seguintes = []
+                for x in itens[k + 1:k + 3]:
+                    if x['tipo_item'] != 'linha' or numero_questao(x, tipo) is not None or ALT.match(x['texto']):
+                        break                        # nunca engolir título de questão, alternativa ou figura
+                    seguintes.append(x)
+                for n_juntar in (1, 2):
+                    texto_junto = ' '.join([item['texto']] + [x['texto'] for x in seguintes[:n_juntar]])
+                    m_apoio = APOIO.match(texto_junto)
+                    if m_apoio:
+                        junta = n_juntar
+                        break
             if m_apoio and (atual is None or atual['_letra'] in ('D', 'E')):
                 de = int(m_apoio.group(2)); ate = int(m_apoio.group(3) or de)
                 apoio_atual = {'id': f'texto-{de:02d}', 'de': de, 'ate': ate, 'chamada': item['texto'], '_linhas': [], 'figuras': []}
                 apoios.append(apoio_atual)
                 atual = None                         # o que vem agora é do texto de apoio
+                pular = junta
                 continue
         if atual is None:
             if apoio_atual is not None:

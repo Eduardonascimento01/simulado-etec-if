@@ -278,7 +278,7 @@
    "apoio": null,
    "enunciado": "Em uma aula de matemática, a professora passou para sua turma uma lista de exercícios, na qual era necessário calcular o valor decimal de √ 7 e era permitido aos alunos o uso da calculadora. Um aluno falou que não iria conseguir realizar a atividade, pois a tecla de calcular raiz quadrada de sua calculadora estava quebrada. A professora sugeriu, então, que ele transformasse a raiz em potência com expoente fracionário. Qual a representação de √ 7 que o aluno precisa utilizar? 1 2 7",
    "alternativas": {
-    "A": "7 1",
+    "A": "",
     "B": "2 2 7 1",
     "C": "1 7 2",
     "D": ""
@@ -294,7 +294,7 @@
    "apoio": null,
    "enunciado": "O jogo de xadrez possui peças brancas e pretas. Entre elas, existem as torres que se movimentam em linhas retas, tanto na vertical quanto na horizontal, quantas casas o jogador quiser. Na imagem a seguir é possível ver um tabuleiro especial de xadrez, 4 por 4, contendo 16 casas e uma configuração na qual as referidas peças não estão alinhadas na vertical e nem na horizontal.\n\nFonte: IFSP, 2023. A quantidade de maneiras que podemos colocar uma torre branca e outra torre preta nesse tabuleiro de modo que não estejam alinhadas na vertical ou na horizontal, impossibilitando um ataque mútuo, é:",
    "alternativas": {
-    "A": "63",
+    "A": "",
     "B": "112",
     "C": "144",
     "D": "160"
@@ -338,10 +338,10 @@
    "apoio": null,
    "enunciado": "Um professor desenvolveu um dispositivo eletrônico, parecido com o ilustrado na figura a seguir, para utilizar em uma atividade com seus alunos. Fonte: IFSP, 2023. O dispositivo é composto por um botão (B) e um retângulo dividido em 6 partes de tamanhos iguais, numeradas de 1 a 6. Cada vez que o botão é pressionado, uma única parte do retângulo fica ilumina da. Cada uma das partes com um número par tem probabilidade P de ficar iluminada e cada uma das partes com um número ímpar tem probabilidade 3P de ficar iluminada. Dessa maneira, quando o profes sor pressionar o botão, a probabilidade de que uma parte com um número primo fique iluminada é:",
    "alternativas": {
-    "A": "7 12",
-    "B": "5 6",
-    "C": "3 4",
-    "D": "1 2"
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": ""
    },
    "figuras": [
     {
@@ -431,7 +431,7 @@
    "apoio": null,
    "enunciado": "taurante estudantil do IFSP. Certo dia, ela percebeu que para 210 alunos foram consumidos apenas 126kg de alimentos. Com base nessas informações, ela elaborou o seguinte gráfico que relaciona a quantidade de alimentos (em kg) e a quantidade de alunos:\n\nFonte: IFSP, 2023. Com base no gráfico, é possível determinar que a quantidade de alimento consumido por aluno, em gramas, é de:",
    "alternativas": {
-    "A": "60",
+    "A": "",
     "B": "600",
     "C": "1.667",
     "D": "26.460 Uma balança digital, comum em estabelecimentos comerciais, é um instrumento que além de calcu-"

@@ -48,6 +48,22 @@
    ]
   },
   {
+   "id": "texto-32",
+   "de": 32,
+   "ate": 33,
+   "chamada": "Leia um excerto do texto O que eu vi, o que veremos, escrito por Santos Dumont em 1918, para responder às questões 32 e 33.",
+   "texto": "Eu vos falei do comércio e da dificuldade do seu desenvolvimento, da facilidade de transporte e comunicações e do incremento das relações amistosas. Estou convencido de que os obstáculos de tempo e distância serão removidos. As cidades exiladas na América do Sul entrarão em contato direto com o mundo. Os países distantes se encontrarão, apesar das barreiras de montanhas, rios e florestas. Os Estados Unidos e os países sul-americanos se conhecerão tão bem como a Inglaterra e a França se conhecem. A distância de Nova York ao Rio de Janeiro, que é agora de mais de vinte dias de viagem por mar, será reduzida a 2 ou 3 dias. Anulados o tempo e a distância, as relações comerciais, por tanto tempo retardadas, se desenvolverão espontaneamente. Teremos facilidades para as comunicações rápidas. Chegaremos a um contato mais íntimo. Seremos mais fortes nos nossos laços de compreensão e amizade. Tudo isto, senhores, será realizado pelo aeroplano.",
+   "figuras": []
+  },
+  {
+   "id": "texto-34",
+   "de": 34,
+   "ate": 35,
+   "chamada": "Leia a letra da música O Trenzinho do Caipira, composta por Ferreira Gullar para a música de Heitor Villa-Lobos, e responda às questões 34 e 35.",
+   "texto": "Lá vai o trem com o menino Lá vai a vida a rodar Lá vai ciranda e destino Cidade e noite a girar Lá vai o trem sem destino Pro dia novo encontrar Correndo vai pela **terra** Vai pela **serra** , vai pelo **mar** Cantando pela serra, o luar Correndo entre as estrelas, a voar No ar No ar <https://tinyurl.com/59s3tn6y> Acesso em: 15.05.2026. Adaptado.",
+   "figuras": []
+  },
+  {
    "id": "texto-38",
    "de": 38,
    "ate": 39,
@@ -92,7 +108,7 @@
     "B": "religiosa, com a visita a locais sagrados como Santiago de Compostela e Roma, o que resultou na dinamização do comércio e na revitalização das cidades e das rotas.",
     "C": "política, visando à centralização do poder nas mãos dos reis, o que ocasionou o fim do sistema de suserania e vassalagem.",
     "D": "militar, com a participação de diferentes exércitos nas Cruzadas, o que permitiu a expansão do Império Bizantino sobre a Europa Oriental.",
-    "E": "acadêmica, e estava relacionada às primeiras universidades, cujas fundações favoreceram a padronização do latim como língua universal. |"
+    "E": "acadêmica, e estava relacionada às primeiras universidades, cujas fundações favoreceram a padronização do latim como língua universal."
    },
    "figuras": [],
    "paginas": [
@@ -146,7 +162,7 @@
     "B": "inovações nos transportes geram oportunidades de trabalho restritas aos físicos e aos engenheiros.",
     "C": "a mobilidade espacial é fator secundário na vida moderna, pois, com a adoção do trabalho remoto, as necessidades de deslocamento cessaram.",
     "D": "transformações nos transportes geram profissões e oportunidades, logo, o desenvolvimento pessoal e profissional vincula-se a mudanças históricas e tecnológicas.",
-    "E": "a escolha profissional deve ignorar o contexto histórico e tecnológico, focando nas aptidões individuais, que são imutáveis. | **3**"
+    "E": "a escolha profissional deve ignorar o contexto histórico e tecnológico, focando nas aptidões individuais, que são imutáveis."
    },
    "figuras": [],
    "paginas": [
@@ -188,7 +204,7 @@
     "B": "o governo evitou o endividamento externo, financiando a construção da nova capital, Belo Horizonte, com recursos provenientes da venda de café e da exportação de minério de ferro.",
     "C": "a mudança da capital para São Paulo foi uma decisão impopular que gerou grandes protestos, sendo necessária a utilização de aviões da FAB para transportar os operários à força.",
     "D": "a mensagem se refere à construção de Brasília, cidade cujo projeto priorizava o transporte individual, refletindo a crença no progresso e o incentivo à indústria automobilística.",
-    "E": "as obras de infraestrutura para as reformas da cidade do Rio de Janeiro, a nova capital, paralisaram os investimentos em transportes nas demais regiões do país. |"
+    "E": "as obras de infraestrutura para as reformas da cidade do Rio de Janeiro, a nova capital, paralisaram os investimentos em transportes nas demais regiões do país."
    },
    "figuras": [],
    "paginas": [
@@ -224,7 +240,7 @@
     "B": "bases metálicas.",
     "C": "sais metálicos.",
     "D": "óxidos metálicos.",
-    "E": "óxidos de não metais. | **5**"
+    "E": "óxidos de não metais."
    },
    "figuras": [],
    "paginas": [
@@ -236,19 +252,31 @@
   {
    "numero": 10,
    "apoio": null,
-   "enunciado": "O elemento cromo apresenta número atômico (Z) 24 e número de massa (A) 52. Portanto, ele é representado corretamente por",
+   "enunciado": "",
    "alternativas": {
-    "A": "24 Cr .",
-    "B": "52 Cr .",
-    "C": "76 Cr .",
-    "D": "52 Cu .",
-    "E": "24 Cu ."
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": "",
+    "E": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2026-2-q10-inteira-06l.png",
+     "largura": 296,
+     "altura": 186
+    },
+    {
+     "arquivo": "etec-2026-2-q10-inteira-06f.png",
+     "largura": 541,
+     "altura": 22
+    }
+   ],
    "paginas": [
     6
    ],
    "resposta": "B",
+   "modo": "imagem",
    "competencia": "C4"
   },
   {
@@ -278,7 +306,7 @@
     "B": "a base foi totalmente neutralizada, mas a solução de HC l está contaminada com pequena quantidade de NaC l .",
     "C": "a solução transportada era apenas de NaC l devido à neutralização total do HC l pelo NaOH.",
     "D": "a solução transportada era uma mistura de HC l e NaOH devido à neutralização parcial do HC l .",
-    "E": "a solução transportada, devido à reação, apresentava as três substâncias: HC l , NaOH e NaC l . |"
+    "E": "a solução transportada, devido à reação, apresentava as três substâncias: HC l , NaOH e NaC l ."
    },
    "figuras": [],
    "paginas": [
@@ -290,19 +318,36 @@
   {
    "numero": 13,
    "apoio": "texto-13",
-   "enunciado": "C H₂ OH C O HO C H H C OH H C OH C H₂ OH **Frutose** (C₆ H₁₂ O₆)\n\nSabendo que isômeros são compostos que apresentam a mesma fórmula molecular e diferentes fórmulas estruturais, pode-se afirmar, corretamente, que",
+   "enunciado": "",
    "alternativas": {
-    "A": "glicose e frutose são isômeros, pois apresentam fórmulas moleculares iguais e estruturais diferentes.",
-    "B": "glicose e frutose são isômeros, pois apresentam fórmulas moleculares e estruturais diferentes.",
-    "C": "glicose e frutose são isômeros, pois apresentam fórmulas moleculares e estruturais iguais.",
-    "D": "glicose e frutose não podem ser isômeros, pois apresentam fórmulas moleculares e estruturais diferentes.",
-    "E": "glicose e frutose não podem ser isômeros, pois apresentam fórmulas moleculares diferentes e estruturais iguais."
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": "",
+    "E": ""
    },
-   "figuras": [],
+   "figuras": [
+    {
+     "arquivo": "etec-2026-2-q13-inteira-07r.png",
+     "largura": 254,
+     "altura": 165
+    },
+    {
+     "arquivo": "etec-2026-2-q13-inteira-07l.png",
+     "largura": 295,
+     "altura": 154
+    },
+    {
+     "arquivo": "etec-2026-2-q13-inteira-07f.png",
+     "largura": 541,
+     "altura": 117
+    }
+   ],
    "paginas": [
     7
    ],
    "resposta": "A",
+   "modo": "imagem",
    "competencia": "C4"
   },
   {
@@ -314,7 +359,7 @@
     "B": "grande quantidade de sacarose, pois será usada como fonte de insulina.",
     "C": "grande quantidade de sacarose, pois é benéfica para o funcionamento do fígado.",
     "D": "pequena quantidade de sacarose, pois a glicose é metabolizada no fígado.",
-    "E": "pequena quantidade de sacarose, pois seu excesso leva à esteatose hepática. | **7**"
+    "E": "pequena quantidade de sacarose, pois seu excesso leva à esteatose hepática."
    },
    "figuras": [],
    "paginas": [
@@ -368,7 +413,7 @@
     "B": "economizar tempo, combustível e garantir segurança operacional.",
     "C": "fugir do tráfego aéreo intenso de satélites que ocorre na linha do Equador.",
     "D": "aproveitar a ausência de gravidade nos polos para economizar combustível.",
-    "E": "garantir que o avião esteja sempre em contato visual com o solo congelado para facilitar a navegação. |"
+    "E": "garantir que o avião esteja sempre em contato visual com o solo congelado para facilitar a navegação."
    },
    "figuras": [],
    "paginas": [
@@ -422,7 +467,7 @@
     "B": "da construção de portos secos destinados ao comércio de matérias-primas com países do Mercosul.",
     "C": "do surgimento de um microclima árido causado pela circulação intensa de caminhões de carga.",
     "D": "da transformação do Vale do Paraíba na principal área agrícola e pastoril do Brasil.",
-    "E": "da consolidação do Vale do Paraíba como um importante eixo industrial e tecnológico. | **9 9**"
+    "E": "da consolidação do Vale do Paraíba como um importante eixo industrial e tecnológico."
    },
    "figuras": [],
    "paginas": [
@@ -476,7 +521,7 @@
     "B": "3,1 m/s",
     "C": "4,3 m/s",
     "D": "5,6 m/s",
-    "E": "7,5 m/s |"
+    "E": "7,5 m/s"
    },
    "figuras": [],
    "paginas": [
@@ -512,7 +557,7 @@
     "B": "246 m3.",
     "C": "492 m3.",
     "D": "738 m3.",
-    "E": "984 m3. | **11**"
+    "E": "984 m3."
    },
    "figuras": [
     {
@@ -542,7 +587,7 @@
     "B": "1 400 m2",
     "C": "850 m2",
     "D": ". 750 m2",
-    "E": "650 m2 |"
+    "E": "650 m2"
    },
    "figuras": [
     {
@@ -567,11 +612,11 @@
    "apoio": null,
    "enunciado": "A eritropoietina (EPO), produzida principalmente pelos rins, é um hormônio que induz naturalmente a produção de glóbulos vermelhos, responsáveis pelo transporte de oxigênio para os tecidos e os órgãos.\n\nExiste uma forma sintética de EPO para tratar anemias, por exemplo. Mas também há o uso indevido de EPO para melhora do desempenho de um atleta. Seu uso deve ser cuidadosamente monitorado devido ao risco de efeitos colaterais, como aumento da viscosidade sanguínea e trombose.\n\nEstima-se que o mercado de EPO deverá apresentar um crescimento acelerado nos próximos anos, conforme mostrado no gr áfico.\n\n**Crescimento previsto do mercado de EPO em bilhões de dólares americanos (2026)**\n\n2025 2026 2027 2028 2029 2030 <https://tinyurl.com/2w28p4x5> Acesso em: 28.03.2026. Traduzido e adaptado.\n\nAssinale a alternativa que contém o valor médio do tamanho do mercado de EPO durante o período de 2025 a 2030, em bilhões de dólares americanos.",
    "alternativas": {
-    "A": "16",
-    "B": "18",
-    "C": "24",
-    "D": "26",
-    "E": "27"
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": "",
+    "E": ""
    },
    "figuras": [
     {
@@ -595,7 +640,7 @@
     "B": "William Shakespeare, dramaturgo e poeta inglês, autor de obras que exploram a complexidade das emoções humanas e das relações sociais, e que influenciaram profundamente a literatura, o teatro e a cultura ocidental.",
     "C": "Drauzio Varella, médico e escritor brasileiro, tornou-se conhecido por sua atuação na comunicação sobre temas de saúde por meio de livros, programas de televisão e campanhas educativas em nosso país.",
     "D": "Alberto Santos Dumont, aeronauta e inventor brasileiro, destacou-se por desenvolver o avião 14-Bis, contribuindo para o avanço dos transportes e possibilitando maior integração entre diferentes regiões do mundo.",
-    "E": "Neymar Jr., jogador de futebol brasileiro, ganhou notoriedade devido a sua habilidade e desempenho em clubes e na seleção nacional, conquistando títulos importantes e reconhecimento internacional no esporte. | **13**"
+    "E": "Neymar Jr., jogador de futebol brasileiro, ganhou notoriedade devido a sua habilidade e desempenho em clubes e na seleção nacional, conquistando títulos importantes e reconhecimento internacional no esporte."
    },
    "figuras": [],
    "paginas": [
@@ -631,7 +676,7 @@
     "B": "“somente” e “porém”.",
     "C": "“logo que” e “portanto”.",
     "D": "“dificilmente” e “embora”.",
-    "E": "“principalmente” e “porque”. |"
+    "E": "“principalmente” e “porque”."
    },
    "figuras": [],
    "paginas": [
@@ -643,36 +688,24 @@
   {
    "numero": 31,
    "apoio": "texto-29",
-   "enunciado": "",
+   "enunciado": "O texto tem por objetivo",
    "alternativas": {
-    "A": "",
-    "B": "",
-    "C": "",
-    "D": "",
-    "E": ""
+    "A": "apresentar dados sobre a poluição nos grandes centros urbanos de forma imparcial.",
+    "B": "comover o leitor por meio da exposição emotiva da opinião do autor sobre um fato recente.",
+    "C": "informar regras de conduta para espaços compartilhados e as consequências de uma infração.",
+    "D": "posicionar-se diante de um tema relevante, representando a opinião de uma empresa jornalística.",
+    "E": "mobilizar o leitor a realizar determinadas ações em prol de um tema relevante para a sociedade."
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2026-2-q31-inteira-15l.png",
-     "largura": 310,
-     "altura": 336
-    },
-    {
-     "arquivo": "etec-2026-2-q31-inteira-15f.png",
-     "largura": 541,
-     "altura": 278
-    }
-   ],
+   "figuras": [],
    "paginas": [
     15
    ],
    "resposta": "E",
-   "modo": "imagem",
    "competencia": "C1"
   },
   {
    "numero": 32,
-   "apoio": null,
+   "apoio": "texto-32",
    "enunciado": "O autor do texto defende a ideia de que <https://tinyurl.com/59yztvdc> Acesso em: 13.04.2026. Adaptado.",
    "alternativas": {
     "A": "as relações de amizade entre os países se tornarão difíceis devido ao desenvolvimento comercial.",
@@ -690,26 +723,25 @@
   },
   {
    "numero": 33,
-   "apoio": null,
+   "apoio": "texto-32",
    "enunciado": "A frase “Os países distantes se encontrarão, apesar das barreiras de montanhas, rios e florestas” tem seu sentido corretamente reproduzido em",
    "alternativas": {
     "A": "“Embora haja barreiras de montanhas, rios e florestas, os países distantes se encontrarão.”",
     "B": "“As barreiras são de montanhas, rios e florestas, portanto os países distantes se encontram.”",
     "C": "“Como inexistem barreiras entre montanhas, rios e florestas, os países distantes se encontrarão.”",
     "D": "“Se os países distantes se encontrarem, as montanhas, rios e florestas construirão barreiras entre eles.”",
-    "E": "“Ainda que existam países distanciados por barreiras de montanhas, rios e florestas, nos encontraremos.” | **15 Leia a letra da música O Trenzinho do Caipira, composta por Ferreira Gullar para a música de Heitor Villa-Lobos, e responda às questões 34 e 35.** Lá vai o trem com o menino Lá vai a vida a rodar Lá vai ciranda e destino Cidade e noite a girar Lá vai o trem sem destino Pro dia novo encontrar Correndo vai pela **terra** Vai pela **serra** , vai pelo **mar** Cantando pela serra, o luar Correndo entre as estrelas, a voar No ar No ar <https://tinyurl.com/59s3tn6y> Acesso em: 15.05.2026. Adaptado."
+    "E": "“Ainda que existam países distanciados por barreiras de montanhas, rios e florestas, nos encontraremos.”"
    },
    "figuras": [],
    "paginas": [
-    15,
-    16
+    15
    ],
    "resposta": "A",
    "competencia": "C4"
   },
   {
    "numero": 34,
-   "apoio": null,
+   "apoio": "texto-34",
    "enunciado": "O uso dos termos destacados na canção",
    "alternativas": {
     "A": "representa o percurso planejado do trem, refletindo o destino certo do personagem.",
@@ -727,14 +759,14 @@
   },
   {
    "numero": 35,
-   "apoio": null,
+   "apoio": "texto-34",
    "enunciado": "Sobre a canção, é correto afirmar que",
    "alternativas": {
     "A": "a imagem do luar “correndo entre as estrelas” evidencia a nostalgia do menino que sente falta de sua casa.",
     "B": "predomina a linguagem denotativa devido ao uso literal dos termos, como em “lá vai a vida a rodar”.",
     "C": "“pro dia novo encontrar” auxilia a construção de uma hipérbole que louva os meios de transporte.",
     "D": "os termos “rodar”, “ciranda” e “girar” reforçam a imagem do movimento do trem e da vida.",
-    "E": "as informações estão organizadas em três parágrafos com quatro versos, e sem rimas. |"
+    "E": "as informações estão organizadas em três parágrafos com quatro versos, e sem rimas."
    },
    "figuras": [],
    "paginas": [
@@ -776,7 +808,7 @@
     "B": "diminui quando a embarcação se desloca tanto no mesmo sentido quanto em sentido contrário à correnteza.",
     "C": "aumenta quando a embarcação se desloca tanto no mesmo sentido quanto em sentido contrário à correnteza.",
     "D": "diminui quando a embarcação se desloca no mesmo sentido da correnteza, e aumenta quando se desloca em sentido contrário.",
-    "E": "aumenta quando a embarcação se desloca no mesmo sentido da correnteza, e diminui quando se desloca em sentido contrário. | **17**"
+    "E": "aumenta quando a embarcação se desloca no mesmo sentido da correnteza, e diminui quando se desloca em sentido contrário."
    },
    "figuras": [],
    "paginas": [
@@ -812,7 +844,7 @@
     "B": "permanecem acesas, mas com brilho menor.",
     "C": "apagam, pois a corrente elétrica deixa de circular.",
     "D": "ficam mais brilhantes, pois a corrente se concentra nelas.",
-    "E": "apagam-se, exceto a lâmpada mais próxima da fonte. | L"
+    "E": "apagam-se, exceto a lâmpada mais próxima da fonte. L"
    },
    "figuras": [
     {
@@ -872,7 +904,7 @@
     "B": "30 minutos.",
     "C": "40 minutos.",
     "D": "50 minutos.",
-    "E": "60 minutos. | **19**"
+    "E": "60 minutos."
    },
    "figuras": [],
    "paginas": [
@@ -890,7 +922,7 @@
     "B": "o uso de canudos plásticos representa o principal e mais grave problema de poluição ambiental da atualidade.",
     "C": "os problemas ambientais são causados exclusivamente por grandes indústrias, não tendo relação com hábitos individuais.",
     "D": "as pessoas valorizam atitudes ambientais simbólicas, mas ignoram outros hábitos que também geram impactos ambientais.",
-    "E": "pequenas atitudes individuais, como evitar o uso de canudos, são suficientes para solucionar os problemas ambientais do planeta. |"
+    "E": "pequenas atitudes individuais, como evitar o uso de canudos, são suficientes para solucionar os problemas ambientais do planeta."
    },
    "figuras": [
     {
@@ -932,7 +964,7 @@
     "B": "a presença de hemoglobina no sangue, que se desloca em um sistema circulatório fechado.",
     "C": "a existência de estruturas contráteis, que garantem a circulação do fluido corporal até os tecidos.",
     "D": "uma conexão direta do sistema circulatório com os rins, o que permite eficiência nas trocas gasosas.",
-    "E": "um sistema circulatório fechado, no qual o fluído corporal sai dos vasos para o interior de lacunas, onde ocorrem as trocas de substâncias. | **21**"
+    "E": "um sistema circulatório fechado, no qual o fluído corporal sai dos vasos para o interior de lacunas, onde ocorrem as trocas de substâncias."
    },
    "figuras": [
     {
@@ -974,7 +1006,7 @@
     "B": "a temperatura corporal diminui durante o processo de difusão do oxigênio das hemácias para os tecidos do corpo.",
     "C": "o oxigênio é atraído pelo nitrogênio, presente nas células, para neutralizar o gás carbônico dos tecidos do corpo.",
     "D": "as hemácias são destruídas ao chegar aos tecidos do corpo, liberando o oxigênio para o metabolismo celular.",
-    "E": "o aumento da concentração de gás carbônico é maior nas hemácias do que nos tecidos do corpo. |"
+    "E": "o aumento da concentração de gás carbônico é maior nas hemácias do que nos tecidos do corpo."
    },
    "figuras": [],
    "paginas": [
@@ -1028,15 +1060,9 @@
     "B": "proporciona maior vitalidade e energia.",
     "C": "provoca o estresse emocional e a irritabilidade.",
     "D": "dispensa a necessidade de uma hidratação regular.",
-    "E": "diminui o metabolismo a ponto de dispensar o descanso. | **23**"
+    "E": "diminui o metabolismo a ponto de dispensar o descanso. **Realização:** **VESTIBULINHO 2º semestre 2026 Exame: 21/06/26 (domingo), às 13h30**"
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2026-2-q50-24--017.png",
-     "largura": 467,
-     "altura": 115
-    }
-   ],
+   "figuras": [],
    "paginas": [
     23,
     24

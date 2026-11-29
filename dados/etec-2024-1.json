@@ -18,6 +18,14 @@
    ]
   },
   {
+   "id": "texto-05",
+   "de": 5,
+   "ate": 7,
+   "chamada": "Leia a letra da Canção pra Amazônia , composta por Nando Reis e Carlos Rennó, para responder às questões de 05 a 07.",
+   "texto": "1 Maior floresta tropical da Terra 2 a toda hora sofre um duro golpe.\n\n3 Contra trator, corrente, motosserra, 4 a bela flora clama em vão: “Me poupe!”\n\n5 Porém tem uma gente surda e cega 6 para a beleza e o valor da mata, 7 embora o mundo grite que já chega, 8 pois é a vida que o desmate mata.\n\n9 Mais vasta ainda todavia é a devastação e o trauma:\n\n10 focos de fogo nos sufocam fauna, flora e até a alma.\n\n11 Amazônia!\n\n12 Razão de tanta insânia e tanta insônia!\n\n13 Objeto de omissão e ação errônea!\n\n14 É sem igual, sem plano B nem clone a 15 Amazônia!\n\n[...] 16 Dos povos da floresta sob pressão, 17 o indígena, seu grande guardião, 18 em comunhão com ela há milênios, 19 nos últimos e trágicos decênios, 20 vem vendo a mata sendo ameaçada 21 e cada terra deles atacada 22 por levas de peões de poderosos 23 com planos de riqueza horrorosos.\n\n24 É invasão!, destruição!, ódio a quem são seus empecilhos!\n\n25 Eles não pensam no amanhã nem do planeta nem dos próprios filhos! <https://tinyurl.com/wk2zp473> Acesso em: 16.08.2023. Adaptado.",
+   "figuras": []
+  },
+  {
    "id": "texto-09",
    "de": 9,
    "ate": 11,
@@ -124,52 +132,30 @@
   {
    "numero": 4,
    "apoio": null,
-   "enunciado": "",
+   "enunciado": "Considerando o tipo de vegetação, é correto afirmar que o Bioma Amazônia se caracteriza, principalmente, por apresentar",
    "alternativas": {
-    "A": "",
-    "B": "",
-    "C": "",
-    "D": "",
-    "E": ""
+    "A": "gramíneas e plantas arbustivas; árvores de pequeno e médio porte, com folhas transformadas em espinhos para diminuir a transpiração e caules suculentos que armazenam água.",
+    "B": "plantas, que se desenvolvem em solos lamacentos e salgados, com troncos finos, cujas raízes se adaptam à fixação e se elevam à superfície para permitir a respiração.",
+    "C": "plantas herbáceas e arbustivas que compõem os campos; árvores de médio porte, geralmente com troncos grossos e retorcidos, folhas de superfície reduzida e raízes profundas.",
+    "D": "árvores de médio e grande porte, com folhas largas e perenes; vários tipos de flores e frutos; além de diversos tipos de arbustos, trepadeiras, cipós e planta epífitas.",
+    "E": "gramíneas; plantas herbáceas; leguminosas; algumas árvores de pequeno porte; além da presença de matas ciliares e algumas árvores decíduas."
    },
    "figuras": [
     {
-     "arquivo": "etec-2024-1-q04-inteira-03l.png",
-     "largura": 348,
-     "altura": 205
-    },
-    {
-     "arquivo": "etec-2024-1-q04-inteira-03f.png",
-     "largura": 555,
-     "altura": 164
-    },
-    {
-     "arquivo": "etec-2024-1-q04-inteira-03r.png",
-     "largura": 215,
-     "altura": 42
-    },
-    {
-     "arquivo": "etec-2024-1-q04-inteira-04f.png",
-     "largura": 555,
-     "altura": 441
-    },
-    {
-     "arquivo": "etec-2024-1-q04-inteira-04l.png",
-     "largura": 362,
-     "altura": 351
+     "arquivo": "etec-2024-1-q04-03-0714.png",
+     "largura": 75,
+     "altura": 38
     }
    ],
    "paginas": [
-    3,
-    4
+    3
    ],
    "resposta": "D",
-   "modo": "imagem",
    "competencia": "C2"
   },
   {
    "numero": 5,
-   "apoio": null,
+   "apoio": "texto-05",
    "enunciado": "Segundo a letra da canção,",
    "alternativas": {
     "A": "a falta de mobilização dos povos originários para proteger os biomas mencionados resulta do curto período de convivência com a floresta.",
@@ -187,7 +173,7 @@
   },
   {
    "numero": 6,
-   "apoio": null,
+   "apoio": "texto-05",
    "enunciado": "Sobre os recursos gramaticais utilizados na construção do texto, é correto afirmar que",
    "alternativas": {
     "A": "os termos “porém” (v. 5), “pois” (v. 8) e “todavia” (v. 9) têm o mesmo sentido.",
@@ -205,7 +191,7 @@
   },
   {
    "numero": 7,
-   "apoio": null,
+   "apoio": "texto-05",
    "enunciado": "Na letra dessa canção, ocorre",
    "alternativas": {
     "A": "metáfora no trecho “contra trator, corrente, motosserra”, verso 03, pois os objetos listados simbolizam a superação da floresta contra as ameaças externas.",
@@ -898,11 +884,11 @@
    "apoio": "texto-39",
    "enunciado": "Suponha que um fruto caia de uma castanheira-do-brasil, a partir do repouso, de uma altura de 45 metros do chão, em uma queda livre de qualquer força dissipativa, e assuma que a aceleração gravitacional é igual a 10 m/s².\n\nPode-se determinar a sua velocidade ao atingir o chão por meio da equação v = √2 g H , em que a velocidade (v) depende da altura de queda (H) e da aceleração gravitacional (g).\n\nAssinale a alternativa que apresenta a velocidade, em m/s, com que o fruto de uma castanheira-do-brasil ⋅ ⋅ atingiria o chão.",
    "alternativas": {
-    "A": "30",
-    "B": "25",
-    "C": "10",
-    "D": "9",
-    "E": "3"
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": "",
+    "E": ""
    },
    "figuras": [
     {

@@ -478,9 +478,9 @@
    "apoio": null,
    "enunciado": "Um terreno triangular ABC será dividido em duas partes: o triângulo CDE e o trapézio ABED. Deseja-se construir uma cerca com três voltas de arame em torno do terreno CDE. Sabendo que DE é paralelo a AB, determine quantos metros de arame devem ser comprados.\n\nFonte: IFSP, 2021.",
    "alternativas": {
-    "A": "60",
-    "B": "40",
-    "C": "30",
+    "A": "",
+    "B": "",
+    "C": "",
     "D": "25 10 Processo seletivo para ingresso nos cursos técnicos - Edital nº 19/2024"
    },
    "figuras": [
@@ -576,9 +576,9 @@
    "apoio": null,
    "enunciado": "Um grupo de alunos do IFSP desenvolveu um robô que se move de acordo com os comandos dados por seu controlador através de uma placa contendo dois botões: **Translação** e **Rotação** . Ao manter pressionado o botão **Translação,** o robô se deslocará para a direção à sua frente. Ao manter pressionado o botão **Rotação,** o robô realizará uma mudança de 1/4 de volta, no sentido horário, em torno do seu centro. Os dois botões não podem ser pressionados ao mesmo tempo.\n\nPara testar o funcionamento desse robô, o grupo utilizou o labirinto conforme a figura abaixo. Fonte: IFSP, 2021. Para sair do ponto **A** e chegar até a posição **B** , qual menor número de vezes que o controlador aperta o botão **Rotação** ?",
    "alternativas": {
-    "A": "14",
-    "B": "15",
-    "C": "28",
+    "A": "",
+    "B": "",
+    "C": "",
     "D": "29 12 Processo seletivo para ingresso nos cursos técnicos - Edital nº 19/2024"
    },
    "figuras": [

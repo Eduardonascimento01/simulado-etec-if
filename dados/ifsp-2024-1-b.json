@@ -585,8 +585,8 @@
    "enunciado": "Ao aplicar o teorema de Pitágoras no triângulo retângulo ABC da figura a seguir, em que AC = 4 e AB = 12√ 7, um estudante obteve o seguinte resultado:\n\nFonte: IFSP, 2023. BC2 =4² + (12√ 7)2 = 16 + 1008 = 1024 Utilizando seus conhecimentos de fatoração, potenciação e radiciação, e considerando que o estudante determinou a medida de BC corretamente, deixando o resultado em forma de potência, qual valor foi obtido para a medida da hipotenusa BC ?",
    "alternativas": {
     "A": "210",
-    "B": "28",
-    "C": "25",
+    "B": "",
+    "C": "",
     "D": "220"
    },
    "figuras": [

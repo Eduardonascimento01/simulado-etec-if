@@ -106,7 +106,7 @@
   {
    "numero": 1,
    "apoio": null,
-   "enunciado": "Terra, como a produção de alimentos e de oxigênio. Além disso, são fontes de matéria-prima para a indústria, uma vez que são utilizadas para a produção de biocombustíveis e de remédios.\n\nOutro papel fundamental das plantas é o controle da dinâmica da água na Terra e da temperatura do planeta. Compreender suas funções vitais é importante para promover esforços de conservação do meio ambiente. Em relação ao cultivo de plantas, uma ação que devemos adotar é",
+   "enunciado": "As plantas proporcionam uma infinidade de benefícios que são essenciais para a manutenção da vida na Terra, como a produção de alimentos e de oxigênio. Além disso, são fontes de matéria-prima para a indústria, uma vez que são utilizadas para a produção de biocombustíveis e de remédios.\n\nOutro papel fundamental das plantas é o controle da dinâmica da água na Terra e da temperatura do planeta. Compreender suas funções vitais é importante para promover esforços de conservação do meio ambiente. Em relação ao cultivo de plantas, uma ação que devemos adotar é",
    "alternativas": {
     "A": "evitar adubar a terra, a fim de impedir o excesso de nutrientes tóxicos e a proliferação tanto de pragas quanto de plantas daninhas.",
     "B": "permitir que lesmas e caramujos cresçam entre as plantas, a fim de estimular a polinização das flores e a formação dos frutos.",
@@ -390,10 +390,10 @@
    "apoio": "texto-16",
    "enunciado": "Suponha que a rede de supermercados decida promover uma campanha de marketing para divulgar ainda mais essa nova forma de paquera. A campanha terá como chamariz uma sigla formada por 3 letras diferentes retiradas do nome da fruta utilizada para sinalizar disponibilidade.\n\nAssinale a alternativa que apresenta corretamente o total de siglas que podem ser formadas.",
    "alternativas": {
-    "A": "24",
-    "B": "35",
-    "C": "60",
-    "D": "98",
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": "",
     "E": "210"
    },
    "figuras": [],
@@ -768,9 +768,9 @@
    "apoio": "texto-35",
    "enunciado": "Considerando que a velocidade média de um trator movido a diesel é de 10 km/h, assinale a alternativa que apresenta o tempo necessário, em minutos, para que ele percorra o perímetro externo de uma plantação com formato quadrado de lado igual a 500 m.",
    "alternativas": {
-    "A": "3",
-    "B": "12",
-    "C": "20",
+    "A": "",
+    "B": "",
+    "C": "",
     "D": "200",
     "E": "250"
    },

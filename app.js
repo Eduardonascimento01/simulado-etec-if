@@ -845,8 +845,10 @@
     container.appendChild(rodape);
   }
 
-  function renderRevisao(res, tipo, veioDoHistorico) {
+  async function renderRevisao(res, tipo, veioDoHistorico) {
+    await carregarExplicacoes(provaAtual.codigo);
     container.innerHTML = '';
+    window.scrollTo(0, 0);
     const questoesFiltradas = res.lista.filter(item => {
       if (tipo === 'erros') return item.situacao === 'erro' || item.situacao === 'branco';
       return true;
@@ -905,17 +907,79 @@
         });
       }
 
+      // texto de apoio (fechado), para entender a questão de novo
+      if (textoApoio && textoApoio.texto) {
+        const det = el('details', { className: 'apoio-revisao' }, [el('summary', { text: '📄 Ver o texto da questão' })]);
+        Texto.paraNos(textoApoio.texto, document).forEach(n => det.appendChild(n));
+        cartaoQ.insertBefore(det, cartaoQ.children[1] || null);
+      }
+
+      // alternativas: a sua em vermelho (se errou), a certa em verde
+      const listaAlt = el('div', { className: 'revisao-alternativas' });
+      Object.keys(q.alternativas).sort().forEach(letra => {
+        const classes = ['revisao-alt'];
+        if (letra === item.certa) classes.push('revisao-certa');
+        else if (letra === item.sua) classes.push('revisao-errada');
+        const linha = el('div', { className: classes.join(' ') }, [el('span', { className: 'revisao-letra', text: letra })]);
+        const textoAlt = el('div', { className: 'revisao-texto' });
+        Texto.paraNos(q.alternativas[letra] || '', document).forEach(n => textoAlt.appendChild(n));
+        linha.appendChild(textoAlt);
+        if (letra === item.certa) linha.appendChild(el('span', { className: 'revisao-marca', text: '✓ certa' }));
+        else if (letra === item.sua) linha.appendChild(el('span', { className: 'revisao-marca', text: 'sua' }));
+        listaAlt.appendChild(linha);
+      });
+      cartaoQ.appendChild(listaAlt);
+
       cartaoQ.appendChild(el('div', { estilo: 'u-38' }, [
         el('span', { text: 'Sua resposta: ' }),
         el('strong', { text: item.sua || 'Nenhuma' }),
         el('span', { text: ` | Resposta certa: ` }),
-        el('strong', { text: item.certa })
+        el('strong', { text: item.certa === 'anulada' ? 'anulada' : item.certa })
       ]));
+
+      // explicação escrita (se já existir para esta prova) e resolução em vídeo
+      const exp = explicacoes && explicacoes[String(q.numero)];
+      if (exp) {
+        const caixa = el('div', { className: 'explicacao' }, [el('strong', { text: '💡 Por que é a ' + item.certa + '?' })]);
+        Texto.paraNos(exp, document).forEach(n => caixa.appendChild(n));
+        cartaoQ.appendChild(caixa);
+      }
+      cartaoQ.appendChild(el('a', {
+        className: 'botao botao-video',
+        href: linkVideo(q.numero),
+        target: '_blank',
+        rel: 'noopener noreferrer',
+        text: '▶️ Ver resolução em vídeo'
+      }));
 
       listaRev.appendChild(cartaoQ);
     });
 
     container.appendChild(listaRev);
+  }
+
+  // busca no YouTube pela resolução daquela questão (professores e cursinhos resolvem essas provas)
+  function linkVideo(numero) {
+    const meta = provaMeta || {};
+    const periodo = (meta.periodo || '').replace(/\s*\(gabarito preliminar\)/i, '');
+    const nome = meta.instituicao === 'etec' ? 'Vestibulinho ETEC' : `IFSP processo seletivo ${(meta.titulo || '').replace(/^IFSP\s*/, '')}`;
+    const busca = `${nome} ${periodo} questão ${numero} resolução`;
+    return 'https://www.youtube.com/results?search_query=' + encodeURIComponent(busca);
+  }
+
+  // explicações escritas ficam num arquivo separado por prova (dados/explicacoes/<codigo>.json);
+  // se ainda não existir para a prova, a revisão funciona só com o vídeo
+  let explicacoes = null;
+  let explicacoesDe = null;
+  async function carregarExplicacoes(codigo) {
+    if (explicacoesDe === codigo) return;
+    explicacoesDe = codigo;
+    explicacoes = null;
+    if (!/^[a-z0-9-]+$/.test(codigo)) return;
+    try {
+      const r = await fetch(`./dados/explicacoes/${codigo}.json`);
+      if (r.ok) explicacoes = await r.json();
+    } catch (e) {}
   }
 
   carregarCatalogo();

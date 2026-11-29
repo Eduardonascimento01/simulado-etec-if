@@ -20,6 +20,28 @@
    "figuras": []
   },
   {
+   "id": "texto-19",
+   "de": 19,
+   "ate": 20,
+   "chamada": "Leia os textos para responder às questões 19 e 20.",
+   "texto": "**Lenda do Peixe Tapa** Andava São Pedro passeando pelas praias de Ilhabela, em São Paulo, quando, preocupado com a maré, perguntou ao linguado: “a maré enche ou vaza?”.\n\nO linguado, em vez de responder direito, imitou São Pedro com voz fanhosa e boca torta.\n\nEntão, São Pedro deu-lhe um tapa e lhe falou: “com os olhos para trás hás de ficar”. É por isso que o linguado é chamado de peixe tapa, é chato, tem boca torta e os olhos “por cima” das costas em um lado só. <https://tinyurl.com/4kawxktv> Acesso em:15.04.2023. Adaptado.",
+   "figuras": [
+    {
+     "arquivo": "etec-2023-2-texto-19-08-0343.png",
+     "largura": 228,
+     "altura": 128
+    }
+   ]
+  },
+  {
+   "id": "texto-21",
+   "de": 21,
+   "ate": 23,
+   "chamada": "Leia os textos para responder às questões de 21 a 23.",
+   "texto": "Considerada a maior companhia de saneamento do Brasil, a Sabesp foi criada no ano de 1973 a partir da fusão de seis empresas privadas que atuavam na distribuição de água e na coleta de esgotos em várias regiões do estado de São Paulo.\n\nNos primeiros anos, a empresa chegou a receber a adesão de, em média, oito cidades por mês, alcançando rapidamente o patamar de centenas de municípios atendidos e conseguindo diminuir, cada vez mais, o índice de mortalidade infantil. Entre as conquistas que marcaram a história da Sabesp na década de 1970, estão as implantações do Sistema Cantareira, responsável pelo abastecimento de parcela significativa da Região Metropolitana de São Paulo, e, nos anos seguintes, dos sistemas integrados de distribuição de água e de coleta de esgotos.\n\n<https://tinyurl.com/zm7mht6k> Acesso em: 28.02.23. Adaptado. As estações de tratamento de água (ETAs) da Sabesp funcionam como verdadeiras fábricas para produzir água potável.\n\nAtualmente, são tratados, aproximadamente, 120 mil litros de água por segundo.\n\n<https://tinyurl.com/ycfrmbt5> Acesso em: 28.02.23. Adaptado.",
+   "figuras": []
+  },
+  {
    "id": "texto-29",
    "de": 29,
    "ate": 30,
@@ -398,15 +420,9 @@
     "B": "NaC , KC , MgC 2",
     "C": "NaC l , KC l , Mg2C l",
     "D": "C l Na, C l K, C l 2Mg",
-    "E": "C l Na, C l K, C l Mg **Leia os textos para responder às questões 19 e 20.** **Lenda do Peixe Tapa** Andava São Pedro passeando pelas praias de Ilhabela, em São Paulo, quando, preocupado com a maré, perguntou ao linguado: “a maré enche ou vaza?”. O linguado, em vez de responder direito, imitou São Pedro com voz fanhosa e boca torta. Então, São Pedro deu-lhe um tapa e lhe falou: “com os olhos para trás hás de ficar”. É por isso que o linguado é chamado de peixe tapa, é chato, tem boca torta e os olhos “por cima” das costas em um lado só. <https://tinyurl.com/4kawxktv> Acesso em:15.04.2023. Adaptado."
+    "E": "C l Na, C l K, C l Mg"
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2023-2-q18-08-0343.png",
-     "largura": 228,
-     "altura": 128
-    }
-   ],
+   "figuras": [],
    "paginas": [
     8
    ],
@@ -415,7 +431,7 @@
   },
   {
    "numero": 19,
-   "apoio": null,
+   "apoio": "texto-19",
    "enunciado": "O linguado é um animal bentônico, que vive sob areia e cascalho no fundo do mar, ficando apenas com os olhos para fora. Por isso, ele consegue visualizar o chão ao seu redor e imitar os locais onde vive, mudando sua própria cor.\n\nEssa importante adaptação do linguado, que lhe permite tornar-se praticamente invisível, recebe o nome de",
    "alternativas": {
     "A": "protocooperação.",
@@ -433,37 +449,31 @@
   },
   {
    "numero": 20,
-   "apoio": null,
-   "enunciado": "",
+   "apoio": "texto-19",
+   "enunciado": "Na lenda do Peixe Tapa é mencionado o fenômeno das marés, que consiste nas variações do nível do mar ao longo do dia. Esse fenômeno é uma decorrência da atração gravitacional entre a Terra e o Sol e, principalmente, entre a Terra e a Lua. Considere os quadrinhos.\n\n<https://tinyurl.com/ypuc8c79> Acesso em: 14.04.2023. Original colorido. Relacionando os quadrinhos com o fenômeno descrito, pode-se dizer que são formadas",
    "alternativas": {
-    "A": "",
-    "B": "",
-    "C": "",
-    "D": "",
-    "E": ""
+    "A": "marés baixas quando a Lua sai de sua órbita para se afastar da Terra.",
+    "B": "marés altas quando a Lua sai de sua órbita para se aproximar da Terra.",
+    "C": "marés altas nas regiões da Terra em que é dia, porque essas regiões estão mais próximas do Sol.",
+    "D": "marés baixas nas regiões da Terra em que é noite, porque essas regiões estão mais distantes do Sol.",
+    "E": "marés altas em regiões da Terra que estão mais próximas da Lua ao longo do movimento de rotação da Terra."
    },
    "figuras": [
     {
-     "arquivo": "etec-2023-2-q20-inteira-09l.png",
-     "largura": 283,
-     "altura": 691
-    },
-    {
-     "arquivo": "etec-2023-2-q20-inteira-09r.png",
-     "largura": 280,
-     "altura": 418
+     "arquivo": "etec-2023-2-q20-09-0156.png",
+     "largura": 273,
+     "altura": 331
     }
    ],
    "paginas": [
     9
    ],
    "resposta": "E",
-   "modo": "imagem",
    "competencia": "C4"
   },
   {
    "numero": 21,
-   "apoio": null,
+   "apoio": "texto-21",
    "enunciado": "De acordo com os textos, é correto afirmar que",
    "alternativas": {
     "A": "a Sabesp é produto da união entre empresas públicas e privadas que atuavam na coleta de esgotos.",
@@ -481,7 +491,7 @@
   },
   {
    "numero": 22,
-   "apoio": null,
+   "apoio": "texto-21",
    "enunciado": "Suponha que a média de adesão relatada no texto seja mantida e que a Sabesp hoje atenda 375 municípios. Entre as alternativas dadas, assinale a que apresenta o menor número inteiro que corresponde ao tempo necessário, em anos, para a empresa conseguir ultrapassar a adesão de mais da metade desses municípios.",
    "alternativas": {
     "A": "1,00",
@@ -499,7 +509,7 @@
   },
   {
    "numero": 23,
-   "apoio": null,
+   "apoio": "texto-21",
    "enunciado": "A vazão (z) é a rapidez com que o volume (v) de um determinado fluido escoa ao longo do tempo (t), v ou seja, z .\n\nt De acordo com o texto, podemos considerar que a vazão de água potável da Sabesp é de aproximadamente 1,2 105 L/s.\n\n× Para determinar o volume tratado em 1 minuto, temos que:\n\nv v 105 105 106 z → 1,2 105 → v = (1,2 × L/s) × 60 s → v = 72 × L = 7,2 × L.\n\n× L/s t 60s Dessa forma, ao fim de um dia, a Sabesp terá tratado um volume, em litros, de aproximadamente",
    "alternativas": {
     "A": "1,0 107. ×",

@@ -28,6 +28,14 @@
    "figuras": []
   },
   {
+   "id": "texto-21",
+   "de": 21,
+   "ate": 24,
+   "chamada": "Leia o trecho da canção Passaredo , de Chico Buarque de Hollanda e Francis Hime, para responder às questões de 21 a 24.",
+   "texto": "1 Ei, quero-quero Oi, tico-tico Anum, pardal, chapim Xô, cotovia Xô, ave-fria 6 Xô, pescador-martim Some, rolinha Anda, andorinha Te esconde, bem-te-vi Voa, bicudo 11 Voa, sanhaço Vai, juriti Bico calado Muito cuidado **Que** o homem vem aí 16 O homem vem aí O homem vem aí.\n\n<https://tinyurl.com/3ucpw292> Acesso em: 10.04.2025. Adaptado.",
+   "figuras": []
+  },
+  {
    "id": "texto-31",
    "de": 31,
    "ate": 32,
@@ -436,7 +444,7 @@
     "B": "Nordeste.",
     "C": "Sudoeste.",
     "D": "Sudeste.",
-    "E": "Leste. **Leia o trecho da canção Passaredo , de Chico Buarque de Hollanda e Francis Hime, para responder às questões de 21 a 24.** 1 Ei, quero-quero Oi, tico-tico Anum, pardal, chapim Xô, cotovia Xô, ave-fria 6 Xô, pescador-martim Some, rolinha Anda, andorinha Te esconde, bem-te-vi Voa, bicudo 11 Voa, sanhaço Vai, juriti Bico calado Muito cuidado **Que** o homem vem aí 16 O homem vem aí O homem vem aí. <https://tinyurl.com/3ucpw292> Acesso em: 10.04.2025. Adaptado."
+    "E": "Leste."
    },
    "figuras": [
     {
@@ -446,15 +454,14 @@
     }
    ],
    "paginas": [
-    11,
-    12
+    11
    ],
    "resposta": "C",
    "competencia": "C4"
   },
   {
    "numero": 21,
-   "apoio": null,
+   "apoio": "texto-21",
    "enunciado": "A letra da canção nos remete à",
    "alternativas": {
     "A": "ameaça que os pássaros representam aos seres humanos.",
@@ -472,7 +479,7 @@
   },
   {
    "numero": 22,
-   "apoio": null,
+   "apoio": "texto-21",
    "enunciado": "O título da canção apresentada se justifica pela",
    "alternativas": {
     "A": "ação de expulsão dos seres humanos do meio ambiente.",
@@ -490,7 +497,7 @@
   },
   {
    "numero": 23,
-   "apoio": null,
+   "apoio": "texto-21",
    "enunciado": "Assinale a alternativa que apresenta um sinônimo para o termo destacado em negrito na canção.",
    "alternativas": {
     "A": "**porque**",
@@ -508,7 +515,7 @@
   },
   {
    "numero": 24,
-   "apoio": null,
+   "apoio": "texto-21",
    "enunciado": "A canção apresentada se utiliza tanto de imperativos, como em “some”, “anda” e “te esconde”, quanto de vocativos, como em “rolinha”, “andorinha” e “ bem-te-vi”, com o objetivo de",
    "alternativas": {
     "A": "expressar as emoções vivenciadas pelo eu lírico diante do canto dos pássaros.",
@@ -990,15 +997,9 @@
     "B": "comprar produtos feitos de animais ameaçados ou em perigo de extinção, a fim de inibir o tráfico ilegal desses animais e a propagação de zoonoses.",
     "C": "combater ações de reflorestamento, a fim de impedir a migração de animais para ambientes ou habitats onde tenham espaço para se reproduzir.",
     "D": "estimular a comercialização de animais silvestres vítimas do tráfico ilegal para serem usados como cobaias em testes de laboratórios.",
-    "E": "denunciar o cativeiro ou os maus-tratos de animais, os desmatamentos e as queimadas ilegais às autoridades competentes."
+    "E": "denunciar o cativeiro ou os maus-tratos de animais, os desmatamentos e as queimadas ilegais às autoridades competentes. Vestibulinho 1o SEM/2026 Exame: 30/11/2025 (domingo), às 13h30"
    },
-   "figuras": [
-    {
-     "arquivo": "etec-2026-1-q50-24--019.png",
-     "largura": 451,
-     "altura": 115
-    }
-   ],
+   "figuras": [],
    "paginas": [
     23,
     24

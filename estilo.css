@@ -603,3 +603,22 @@ dialog[open]::backdrop {
 .botao-inativo { opacity: 0.5; cursor: not-allowed; }
 /* mapa da prova: 5 colunas cabem até em 320 px */
 .mapa-celula { min-width: 0; padding: 0.5rem 0; justify-content: center; font-variant-numeric: tabular-nums; }
+
+/* Revisão: alternativas com a sua (vermelho) e a certa (verde), texto de apoio, explicação e vídeo */
+.revisao-alternativas { display: grid; gap: 0.5rem; margin: 1rem 0 0.75rem; }
+.revisao-alt { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: start; gap: 0.6rem; padding: 0.6rem 0.75rem; border: 1px solid var(--borda); border-radius: 10px; background: var(--papel); }
+.revisao-alt p { margin: 0; }
+.revisao-letra { width: 1.8rem; height: 1.8rem; border-radius: 50%; display: grid; place-items: center; font-weight: 700; background: var(--fundo); }
+.revisao-texto { overflow-wrap: anywhere; line-height: 1.5; }
+.revisao-marca { font-size: 0.8rem; font-weight: 600; white-space: nowrap; align-self: center; }
+.revisao-certa { border-color: var(--ok); background: color-mix(in srgb, var(--ok) 10%, var(--papel)); }
+.revisao-certa .revisao-letra { background: var(--ok); color: #fff; }
+.revisao-certa .revisao-marca { color: var(--ok); }
+.revisao-errada { border-color: var(--erro); background: color-mix(in srgb, var(--erro) 8%, var(--papel)); }
+.revisao-errada .revisao-letra { background: var(--erro); color: #fff; }
+.revisao-errada .revisao-marca { color: var(--erro); }
+.apoio-revisao { margin: 0.75rem 0; padding: 0.6rem 0.85rem; border: 1px solid var(--borda); border-radius: 10px; background: var(--fundo); line-height: 1.6; }
+.apoio-revisao summary { cursor: pointer; font-weight: 600; color: var(--principal); }
+.explicacao { margin-top: 0.9rem; padding: 0.8rem 1rem; border-left: 4px solid var(--principal); border-radius: 8px; background: var(--azul-claro); line-height: 1.6; }
+.explicacao p { margin: 0.4rem 0 0; }
+.botao-video { display: inline-flex; margin-top: 0.75rem; text-decoration: none; }
