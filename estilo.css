@@ -622,3 +622,24 @@ dialog[open]::backdrop {
 .explicacao { margin-top: 0.9rem; padding: 0.8rem 1rem; border-left: 4px solid var(--principal); border-radius: 8px; background: var(--azul-claro); line-height: 1.6; }
 .explicacao p { margin: 0.4rem 0 0; }
 .botao-video { display: inline-flex; margin-top: 0.75rem; text-decoration: none; }
+
+/* Escolha de quando ver a explicação (tela da prova) e modo "na hora" */
+.escolha-modo { display: grid; gap: 0.5rem; margin: 0 0 1rem; }
+.escolha-modo-botoes { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.escolha-modo-botoes .opcao-modo { flex: 1 1 12rem; }
+.dica-modo { margin: 0; font-size: 0.9rem; color: var(--suave); }
+.alternativa.alt-certa { border-color: var(--ok); background: color-mix(in srgb, var(--ok) 12%, var(--papel)); }
+.alternativa.alt-certa .alternativa-letra { background: var(--ok); color: #fff; }
+.alternativa.alt-errada { border-color: var(--erro); background: color-mix(in srgb, var(--erro) 10%, var(--papel)); }
+.alternativa.alt-errada .alternativa-letra { background: var(--erro); color: #fff; }
+.alternativa.alt-certa, .alternativa.alt-errada { color: var(--texto); }
+.alternativa.alt-apagada { opacity: 0.6; }
+.alternativa:disabled { cursor: default; }
+.feedback-na-hora { margin-top: 1rem; padding: 0.8rem 1rem; border: 1px solid var(--borda); border-radius: 10px; }
+.feedback-acerto { border-color: var(--ok); }
+.feedback-erro { border-color: var(--erro); }
+.feedback-titulo { display: block; font-size: 1.05rem; }
+.feedback-acerto .feedback-titulo { color: var(--ok); }
+.feedback-erro .feedback-titulo { color: var(--erro); }
+.mapa-acerto { background: var(--ok); color: #fff; }
+.mapa-erro { background: var(--erro); color: #fff; }

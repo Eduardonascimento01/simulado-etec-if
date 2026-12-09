@@ -6,7 +6,10 @@ function criar(prova, opcoes = {}) {
     respostas: {},
     inicio: Date.now(),
     tempoAcumuladoMs: 0,
-    cronometro: !!opcoes.cronometro
+    cronometro: !!opcoes.cronometro,
+    // true = mostra se acertou e a explicação logo depois de responder cada questão;
+    // false = só no final, na revisão (como numa prova de verdade)
+    explicarNaHora: !!opcoes.explicarNaHora
   };
 }
 
