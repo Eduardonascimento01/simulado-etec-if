@@ -310,6 +310,7 @@
         el('input', { type: 'checkbox', id: 'check-cronometro', checked: 'true', estilo: 'u-12' }),
         el('label', { for: 'check-cronometro', estilo: 'u-13', text: 'Usar cronômetro' })
       ]),
+      criarEscolhaExplicacao(),
       el('div', { className: 'lista-provas', estilo: 'u-14' }, [
         el('button', {
           className: 'botao principal',
@@ -334,6 +335,39 @@
     container.appendChild(cartao);
   }
 
+  // Escolha de QUANDO ver a explicação: "na hora" (depois de cada questão) ou "no final" (na revisão).
+  // A última escolha fica guardada no aparelho, para não precisar escolher toda vez.
+  function lerModoExplicacao() {
+    try { return localStorage.getItem('simulado:modoExplicacao') === 'na-hora' ? 'na-hora' : 'final'; } catch (e) { return 'final'; }
+  }
+
+  function criarEscolhaExplicacao() {
+    let modo = lerModoExplicacao();
+    const btnNaHora = el('button', { type: 'button', className: 'botao opcao-modo', 'aria-pressed': 'false', text: '💡 Na hora, em cada questão' });
+    const btnFinal = el('button', { type: 'button', className: 'botao opcao-modo', 'aria-pressed': 'false', text: '🏁 Só no final' });
+    const dica = el('p', { className: 'dica-modo' });
+
+    function atualizar() {
+      btnNaHora.classList.toggle('principal', modo === 'na-hora');
+      btnFinal.classList.toggle('principal', modo === 'final');
+      btnNaHora.setAttribute('aria-pressed', String(modo === 'na-hora'));
+      btnFinal.setAttribute('aria-pressed', String(modo === 'final'));
+      dica.textContent = modo === 'na-hora'
+        ? 'Ao responder, você já vê se acertou e a explicação. A resposta fica travada.'
+        : 'Como na prova de verdade: você vê os acertos e as explicações depois de entregar.';
+      try { localStorage.setItem('simulado:modoExplicacao', modo); } catch (e) {}
+    }
+    btnNaHora.addEventListener('click', () => { modo = 'na-hora'; atualizar(); });
+    btnFinal.addEventListener('click', () => { modo = 'final'; atualizar(); });
+    atualizar();
+
+    return el('div', { className: 'escolha-modo' }, [
+      el('strong', { text: 'Quando ver a explicação das respostas?' }),
+      el('div', { className: 'escolha-modo-botoes' }, [btnNaHora, btnFinal]),
+      dica
+    ]);
+  }
+
   async function iniciarProva(pMeta, continuar) {
     try {
       const res = await fetch(`./dados/${pMeta.arquivo}`);
@@ -346,6 +380,7 @@
 
     const checkCron = document.getElementById('check-cronometro');
     const cronometroChecked = checkCron ? checkCron.checked : true;
+    estadoAtual = null;
 
     if (continuar) {
       try {
@@ -357,10 +392,17 @@
       } catch (e) {}
     }
 
+    const explicarNaHora = lerModoExplicacao() === 'na-hora';
     if (!estadoAtual) {
-      estadoAtual = Simulado.criar(provaAtual, { cronometro: cronometroChecked });
+      estadoAtual = Simulado.criar(provaAtual, { cronometro: cronometroChecked, explicarNaHora });
       tempoAcumuladoMs = 0;
+    } else {
+      // ao continuar uma prova salva, vale a escolha feita agora na tela da prova
+      estadoAtual.explicarNaHora = explicarNaHora;
     }
+
+    // no modo "na hora" as explicações precisam estar carregadas antes de mostrar a questão
+    if (estadoAtual.explicarNaHora) await carregarExplicacoes(provaAtual.codigo);
 
     questaoIndex = 0;
     inicioSessaoMs = Date.now();
@@ -405,6 +447,21 @@
 
     const marcada = !!(estadoAtual.marcadas && estadoAtual.marcadas[q.numero]);
     const respostaAtual = estadoAtual.respostas[q.numero] || null;
+    // modo "na hora": depois de responder, a questão é conferida e trava (não dá para trocar a resposta)
+    const certa = (q.resposta || '').toUpperCase();
+    const conferida = !!(estadoAtual.explicarNaHora && respostaAtual);
+    function responderQuestao(letra) {
+      if (conferida) return;
+      Simulado.responder(estadoAtual, q.numero, letra);
+      salvarAndamentoLocal();
+      renderProva();
+    }
+    function classesConferencia(letra) {
+      if (!conferida || certa === 'ANULADA') return '';
+      if (letra === certa) return ' alt-certa';
+      if (letra === respostaAtual) return ' alt-errada';
+      return ' alt-apagada';
+    }
 
     // Barra topo prova (cronômetro na mesma linha do botão Entregar)
     const topoDireita = el('div', { className: 'lista-provas', estilo: 'u-16' });
@@ -530,24 +587,18 @@
 
       if (modoImagem) {
         const altBtn = el('button', {
-          className: `alternativa alternativa-grid-item ${selecionada ? 'selecionada' : ''}`,
-          onClick: () => {
-            Simulado.responder(estadoAtual, q.numero, letra);
-            salvarAndamentoLocal();
-            renderProva();
-          }
+          className: `alternativa alternativa-grid-item ${selecionada ? 'selecionada' : ''}${classesConferencia(letra)}`,
+          disabled: conferida,
+          onClick: () => responderQuestao(letra)
         }, [
           el('div', { className: 'alternativa-letra', text: letra })
         ]);
         alternativasDiv.appendChild(altBtn);
       } else {
         const altBtn = el('button', {
-          className: `alternativa ${selecionada ? 'selecionada' : ''}`,
-          onClick: () => {
-            Simulado.responder(estadoAtual, q.numero, letra);
-            salvarAndamentoLocal();
-            renderProva();
-          }
+          className: `alternativa ${selecionada ? 'selecionada' : ''}${classesConferencia(letra)}`,
+          disabled: conferida,
+          onClick: () => responderQuestao(letra)
         }, [
           el('div', { className: 'alternativa-letra', text: letra })
         ]);
@@ -562,6 +613,12 @@
     });
 
     questaoCartao.appendChild(alternativasDiv);
+
+    // Modo "na hora": resultado da questão + explicação logo abaixo das alternativas
+    if (conferida) {
+      questaoCartao.appendChild(criarFeedbackNaHora(q, respostaAtual, certa));
+    }
+
     container.appendChild(questaoCartao);
 
     // Navegação inferior
@@ -615,12 +672,36 @@
           letraEscolhida = numeroParaLetra[e.key];
         }
         if (letraEscolhida && letrasPossiveis.includes(letraEscolhida)) {
-          Simulado.responder(estadoAtual, q.numero, letraEscolhida);
-          salvarAndamentoLocal();
-          renderProva();
+          responderQuestao(letraEscolhida);
         }
       }
     };
+  }
+
+  function criarFeedbackNaHora(q, sua, certa) {
+    let situacao = 'erro';
+    let titulo = `❌ Errou. A resposta certa é a ${certa}.`;
+    if (certa === 'ANULADA') { situacao = 'anulada'; titulo = '⚪ Esta questão foi anulada (não conta ponto).'; }
+    else if (sua === certa) { situacao = 'acerto'; titulo = '✅ Acertou!'; }
+
+    const caixa = el('div', { className: `feedback-na-hora feedback-${situacao}` }, [
+      el('strong', { className: 'feedback-titulo', text: titulo })
+    ]);
+
+    const exp = explicacoes && explicacoes[String(q.numero)];
+    if (exp && certa !== 'ANULADA') {
+      const explic = el('div', { className: 'explicacao' }, [el('strong', { text: '💡 Por que é a ' + certa + '?' })]);
+      Texto.paraNos(exp, document).forEach(n => explic.appendChild(n));
+      caixa.appendChild(explic);
+    }
+    caixa.appendChild(el('a', {
+      className: 'botao botao-video',
+      href: linkVideo(q.numero),
+      target: '_blank',
+      rel: 'noopener noreferrer',
+      text: '▶️ Ver resolução em vídeo'
+    }));
+    return caixa;
   }
 
   function abrirMapa() {
@@ -630,15 +711,22 @@
       el('button', { className: 'botao', estilo: 'u-23', onClick: () => dialog.close(), text: '✕' })
     ]);
     dialog.appendChild(topo);
-    dialog.appendChild(el('p', { estilo: 'u-24', text: 'Azul = respondida · Estrela = marcada · Cinza = em branco' }));
+    dialog.appendChild(el('p', { estilo: 'u-24', text: estadoAtual.explicarNaHora
+      ? 'Verde = acertou · Vermelho = errou · Estrela = marcada · Cinza = em branco'
+      : 'Azul = respondida · Estrela = marcada · Cinza = em branco' }));
 
     const grade = el('div', { estilo: 'u-25' });
     provaAtual.questoes.forEach((que, idx) => {
       const resp = estadoAtual.respostas[que.numero];
       const marc = estadoAtual.marcadas && estadoAtual.marcadas[que.numero];
+      let corNaHora = '';
+      if (estadoAtual.explicarNaHora && resp) {
+        const certaQ = (que.resposta || '').toUpperCase();
+        if (certaQ !== 'ANULADA') corNaHora = resp.toUpperCase() === certaQ ? ' mapa-acerto' : ' mapa-erro';
+      }
       const b = el('button', {
         className: 'botao',
-        estilo: `mapa-celula${resp ? ' mapa-respondida' : ''}${marc ? ' mapa-marcada' : ''}${idx === questaoIndex ? ' mapa-atual' : ''}`,
+        estilo: `mapa-celula${resp ? ' mapa-respondida' : ''}${corNaHora}${marc ? ' mapa-marcada' : ''}${idx === questaoIndex ? ' mapa-atual' : ''}`,
         text: que.numero,
         onClick: () => {
           questaoIndex = idx;

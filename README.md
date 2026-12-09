@@ -6,6 +6,7 @@ Meu site para treinar com as provas antigas do Vestibulinho ETEC e do processo s
 - Escolher ETEC ou IF e a prova (2023 até 2026)
 - Responder com cronômetro, mapa da prova e "revisar depois"
 - Ver no final quantos acertos e erros, por competência (ETEC) ou por matéria (IF)
+- Escolher se quero ver a explicação de cada questão na hora em que respondo ou só no final
 - Revisar as que errei, com a resposta certa
 - Guardar o histórico de todas as tentativas
 - Instalar no celular como app
